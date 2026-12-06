@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F7F5F0">
+  <title>The Wedding Edit</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#issue">Skip to the issue</a>
+  <header class="bar" id="bar">
+    <a class="bar__mark" href="#cover">The Wedding Edit</a>
+    <button type="button" class="bar__menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Issue"></nav>
+  </header>
+  <main id="issue"></main>
+  <dialog class="viewer" id="viewer" aria-label="Photograph">
+    <button type="button" class="viewer__close" id="viewer-close">Close</button>
+    <button type="button" class="viewer__nav viewer__nav--prev" data-step="-1">Previous</button>
+    <figure>
+      <img id="viewer-img" alt="">
+      <figcaption id="viewer-caption"></figcaption>
+    </figure>
+    <button type="button" class="viewer__nav viewer__nav--next" data-step="1">Next</button>
+  </dialog>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

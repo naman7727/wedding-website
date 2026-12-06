@@ -1,0 +1,18 @@
+{
+  "note": "Photographs are the licensed stand-in set already used in this project. They are not pictures of the sample family. Replace keys in config.js with the family's own files. Each photograph is used once. couple.jpg is only the groom portrait, and images.groom.crop is set because the set has no separate groom photograph. There is no video file and no family photograph. The palace, courtyard, mandap and garden are procedural geometry in this template's palette, not imported models.",
+  "images": [
+    { "file": "bride-veil.jpg", "purpose": "Bride portrait", "width": 1600, "height": 2400, "source": "Pexels 29160903 — Aayan Garg", "license": "Pexels Licence", "alt": "The bride in a red veil" },
+    { "file": "couple.jpg", "purpose": "Groom portrait, cropped to the person on the left", "width": 1600, "height": 2400, "source": "Pexels 34603145 — Fliqa India", "license": "Pexels Licence", "alt": "The groom in a white sherwani and turban" },
+    { "file": "amber-fort.jpg", "purpose": "Venue, shown in the mandap panel", "width": 1600, "height": 2846, "source": "Unsplash photo-1599661046289", "license": "Unsplash Licence", "alt": "Amber Fort above the water" },
+    { "file": "pheras.jpg", "purpose": "Closing photograph in the garden panel", "width": 1600, "height": 2400, "source": "Pexels 38656703 — Solon Das", "license": "Pexels Licence", "alt": "The couple and their families beside the wedding fire" },
+    { "file": "dancers.jpg", "purpose": "Gallery", "width": 1600, "height": 2000, "source": "Pexels 27677328 — Ayush Singh Thakur", "license": "Pexels Licence", "alt": "Folk dancers and a drum in a courtyard" },
+    { "file": "ritual-hands.jpg", "purpose": "Gallery", "width": 1600, "height": 1066, "source": "Pexels 38380928", "license": "Pexels Licence", "alt": "Hennaed hands during a wedding ritual" },
+    { "file": "hawa-mahal.jpg", "purpose": "Gallery", "width": 1600, "height": 1066, "source": "Unsplash photo-1477587458883", "license": "Unsplash Licence", "alt": "Hawa Mahal in Jaipur, with horses and carts below" },
+    { "file": "mehendi-lawn.jpg", "purpose": "Gallery", "width": 1600, "height": 1068, "source": "Pexels 12343967 — Santosh Bhagat", "license": "Pexels Licence", "alt": "An open courtyard hung with marigold garlands" },
+    { "file": "haldi.jpg", "purpose": "Gallery", "width": 1600, "height": 1065, "source": "Pexels 35508972 — Aalap Creation", "license": "Pexels Licence", "alt": "A haldi gathering in front of a marigold wall" },
+    { "file": "palace.jpg", "purpose": "Gallery", "width": 1600, "height": 1067, "source": "Pexels 33485965", "license": "Pexels Licence", "alt": "A palace courtyard with a flower mandap" },
+    { "file": "bride-jewels.jpg", "purpose": "Gallery", "width": 1600, "height": 1066, "source": "Pexels 38578964 — Gaurav Vishwakarma", "license": "Pexels Licence", "alt": "The bride in polki jewellery and mehndi" },
+    { "file": "nahargarh.jpg", "purpose": "Gallery", "width": 1600, "height": 2400, "source": "Pexels 3581368", "license": "Pexels Licence", "alt": "Jaipur seen from a hill fort" },
+    { "file": "mehndi-hands.jpg", "purpose": "Gallery", "width": 1600, "height": 1062, "source": "Unsplash photo-1597157639073", "license": "Pexels Licence", "alt": "Hands with mehndi, bangles, and a ring" }
+  ]
+}

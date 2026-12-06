@@ -1,0 +1,2 @@
+Noto Serif Devanagari, Noto Sans Devanagari, and Tiro Devanagari Hindi are loaded from Google Fonts for Hindi text.
+They are not stored in this folder.

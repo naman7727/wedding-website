@@ -1,0 +1,6 @@
+Cinematic Wedding Film uses two families, loaded from Google Fonts.
+
+Cormorant Garamond — cinematic headings, names, countdown figures, and italic quotes. Weights 500 and 600. Italic 500 is the emotional quote face.
+Manrope — body, navigation, labels, and the RSVP form. Weights 400 and 500.
+
+Fallbacks: Palatino and Times New Roman for the serif. Segoe UI for the sans.

@@ -1,0 +1,47 @@
+{
+  "id": "interactive-love-story",
+  "name": "Our Love Story",
+  "category": "Interactive Storytelling",
+  "description": "A romantic, illustrated and interactive journey through the couple's relationship.",
+  "preview": "templates/interactive-love-story/index.html",
+  "thumbnail": "templates/interactive-love-story/assets/thumbnail.svg",
+  "entry": "index.html",
+  "dataFile": "config.js",
+  "dataExport": "weddingData",
+  "rsvp": {
+    "endpointField": "rsvpEndpoint",
+    "method": "POST",
+    "contentType": "application/json",
+    "localStorageKey": "interactive-love-story-rsvp",
+    "fields": ["name", "email", "phone", "attendance", "attendees", "meal", "dietary", "message"]
+  },
+  "fields": [
+    "openingLine",
+    "marginNote",
+    "brideName",
+    "groomName",
+    "weddingDate",
+    "venue",
+    "venueAddress",
+    "mapQuery",
+    "invitationMessage",
+    "closingLine",
+    "closingMessage",
+    "rsvpEndpoint",
+    "rsvpDeadline",
+    "guestLimit",
+    "mealOptions",
+    "chapters",
+    "events",
+    "gallery",
+    "images"
+  ],
+  "chapters": {
+    "source": "weddingData.chapters",
+    "reorder": true,
+    "add": true,
+    "remove": true,
+    "scenes": ["met", "talk", "date", "map", "proposal", "families", "invitation", "events", "gallery", "ahead"],
+    "fallback": "An unknown scene renders as a heading, text, and optional photograph."
+  }
+}

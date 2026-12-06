@@ -1,0 +1,52 @@
+Genda Phool — image and asset notes
+=====================================
+
+Replace every photograph by editing the paths in config.js (weddingData.images).
+Keep the same filenames, or point jpg / webp / avif at your own files.
+The site already uses AVIF, a responsive WebP srcset, and a JPEG fallback.
+
+Stand-in photographs (free to use under the Unsplash or Pexels licence).
+They are not pictures of Priya and Arjun. Swap them before a real wedding.
+
+  couple.jpg          Pexels 34603145 — Fliqa India. Wedding portrait.
+  pheras.jpg          Pexels 38656703 — Solon Das. Ceremony in Jaipur.
+  haldi.jpg           Pexels 35508972 — Aalap Creation. Haldi and marigolds.
+  bride-jewels.jpg    Pexels 38578964 — Gaurav Vishwakarma. Bridal jewels.
+  bride-veil.jpg      Pexels 29160903 — Aayan Garg. Bridal portrait, Jaipur.
+  ritual-hands.jpg    Pexels 38380928. Mehndi during a ritual.
+  mehndi-hands.jpg    Unsplash photo-1597157639073. Henna and bangles.
+  palace.jpg          Pexels 33485965. Palace courtyard and mandap, Udaipur.
+  hawa-mahal.jpg      Unsplash photo-1477587458883. Hawa Mahal, Jaipur.
+  amber-fort.jpg      Unsplash photo-1599661046289. Amber Fort, Amer.
+  nahargarh.jpg       Pexels 3581368. Hill fort above Jaipur.
+  dancers.jpg         Pexels 27677328 — Ayush Singh Thakur. Courtyard dancers.
+  mehendi-lawn.jpg    Pexels 12343967 — Santosh Bhagat. Mehendi seating.
+
+Floral curtains, petals, henna linework, and the jali pattern are original SVG
+files in assets/flowers. The favicon is assets/icons/favicon.svg.
+
+Optional files
+--------------
+  assets/videos/      Set weddingData.heroVideo to a muted mp4, for example
+                      assets/videos/welcome.mp4. It plays only after the
+                      invitation is opened. Until then the palace photograph
+                      is the welcome background.
+  music               Set weddingData.musicUrl to an mp3 or ogg. If it is
+                      empty, a very quiet generated ambience plays after the
+                      guest clicks Open Invitation. Nothing plays before that
+                      click. Guests can pause it from the top bar.
+  RSVP                Leave weddingData.rsvpEndpoint empty to store replies
+                      in the browser (localStorage key genda-phool-rsvp).
+                      Set it to your own URL to POST JSON instead.
+
+Fonts
+-----
+Fraunces, Outfit, and Tiro Devanagari Hindi load from Google Fonts.
+Georgia and Segoe UI are the fallbacks. The palette is documented in
+design/COLOR-PALETTE.md. Photograph credits are in assets/image-manifest.json.
+
+What to edit
+------------
+All names, the wedding date, venues, story, events, dress code, sweets,
+and family greetings live in config.js. Chapter ids there must match the
+section ids in index.html.

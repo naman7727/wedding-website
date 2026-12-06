@@ -1,0 +1,131 @@
+{
+  "note": "Photographs are the licensed stand-in set already used in this project. They are not pictures of the sample couple. Replace keys in config.js with the couple's own files. Each photograph appears once. couple.jpg is only the closing portrait. The set has no family portraits and no video file, so those blocks stay empty until files are added. Illustrations are original SVG drawings in the story palette.",
+  "images": [
+    {
+      "file": "dancers.jpg",
+      "purpose": "Chapter, the day we met",
+      "width": 1600,
+      "height": 2000,
+      "source": "Pexels 27677328 — Ayush Singh Thakur",
+      "license": "Pexels Licence",
+      "alt": "Folk dancers and a drummer in a Jaipur courtyard"
+    },
+    {
+      "file": "ritual-hands.jpg",
+      "purpose": "Chapter, the first conversation",
+      "width": 1600,
+      "height": 1066,
+      "source": "Pexels 38380928",
+      "license": "Pexels Licence",
+      "alt": "Mehndi-covered hands during a wedding ritual"
+    },
+    {
+      "file": "hawa-mahal.jpg",
+      "purpose": "Chapter, the first date",
+      "width": 1600,
+      "height": 1066,
+      "source": "Unsplash photo-1477587458883",
+      "license": "Unsplash Licence",
+      "alt": "Hawa Mahal in Jaipur, with horses and painted carts below"
+    },
+    {
+      "file": "mehendi-lawn.jpg",
+      "purpose": "Adventure, the courtyard in spring",
+      "width": 1600,
+      "height": 1068,
+      "source": "Pexels 12343967 — Santosh Bhagat",
+      "license": "Pexels Licence",
+      "alt": "An outdoor celebration seating with marigold garlands"
+    },
+    {
+      "file": "haldi.jpg",
+      "purpose": "Adventure, marigold light",
+      "width": 1600,
+      "height": 1065,
+      "source": "Pexels 35508972 — Aalap Creation",
+      "license": "Pexels Licence",
+      "alt": "Haldi ceremony in front of a wall of marigold garlands"
+    },
+    {
+      "file": "palace.jpg",
+      "purpose": "Adventure, the house on the water",
+      "width": 1600,
+      "height": 1067,
+      "source": "Pexels 33485965",
+      "license": "Pexels Licence",
+      "alt": "A palace courtyard dressed with a floral wedding mandap"
+    },
+    {
+      "file": "bride-veil.jpg",
+      "purpose": "Chapter, the proposal",
+      "width": 1600,
+      "height": 2400,
+      "source": "Pexels 29160903 — Aayan Garg",
+      "license": "Pexels Licence",
+      "alt": "A bride beneath a red dupatta scattered with small mirrors"
+    },
+    {
+      "file": "amber-fort.jpg",
+      "purpose": "Chapter, the wedding invitation",
+      "width": 1600,
+      "height": 2846,
+      "source": "Unsplash photo-1599661046289",
+      "license": "Unsplash Licence",
+      "alt": "Amber Fort rising above the water in Amer, Jaipur"
+    },
+    {
+      "file": "bride-jewels.jpg",
+      "purpose": "Gallery",
+      "width": 1600,
+      "height": 1066,
+      "source": "Pexels 38578964 — Gaurav Vishwakarma",
+      "license": "Pexels Licence",
+      "alt": "Close portrait of a bride in red, with polki jewellery and mehndi"
+    },
+    {
+      "file": "nahargarh.jpg",
+      "purpose": "Gallery",
+      "width": 1600,
+      "height": 2400,
+      "source": "Pexels 3581368",
+      "license": "Pexels Licence",
+      "alt": "A hill fort looking over the city of Jaipur"
+    },
+    {
+      "file": "mehndi-hands.jpg",
+      "purpose": "Gallery",
+      "width": 1600,
+      "height": 1062,
+      "source": "Unsplash photo-1597157639073",
+      "license": "Unsplash Licence",
+      "alt": "The couple's hands, decorated with henna, bangles, and a wedding ring"
+    },
+    {
+      "file": "pheras.jpg",
+      "purpose": "Gallery",
+      "width": 1600,
+      "height": 2400,
+      "source": "Pexels 38656703 — Solon Das",
+      "license": "Pexels Licence",
+      "alt": "A bride and groom beside the wedding fire, with family around them"
+    },
+    {
+      "file": "couple.jpg",
+      "purpose": "Closing chapter only",
+      "width": 1600,
+      "height": 2400,
+      "source": "Pexels 34603145 — Fliqa India",
+      "license": "Pexels Licence",
+      "alt": "Bride in a red and gold lehenga beside a groom in an ivory sherwani"
+    }
+  ],
+  "illustrations": [
+    { "file": "illustrations/tree.svg", "purpose": "Opening and the first chapter", "source": "Original drawing for this template", "license": "Project original" },
+    { "file": "illustrations/flower.svg", "purpose": "Opening note and the first chapter", "source": "Original drawing for this template", "license": "Project original" },
+    { "file": "illustrations/cups.svg", "purpose": "First date", "source": "Original drawing for this template", "license": "Project original" },
+    { "file": "illustrations/house.svg", "purpose": "Both families", "source": "Original drawing for this template", "license": "Project original" },
+    { "file": "textures/paper.svg", "purpose": "Page texture", "source": "Original drawing for this template", "license": "Project original" },
+    { "file": "thumbnail.svg", "purpose": "Template picker", "source": "Original drawing for this template", "license": "Project original" },
+    { "file": "favicon.svg", "purpose": "Browser icon", "source": "Original drawing for this template", "license": "Project original" }
+  ]
+}

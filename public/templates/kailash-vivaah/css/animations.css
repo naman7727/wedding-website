@@ -1,0 +1,33 @@
+@keyframes sway {
+  0%, 100% { transform: rotate(-4deg); }
+  50% { transform: rotate(5deg); }
+}
+@keyframes flicker {
+  0%, 100% { transform: scaleY(1) scaleX(1); opacity: 0.92; }
+  50% { transform: scaleY(1.12) scaleX(0.92) translateY(-2px); opacity: 1; }
+}
+@keyframes spin-slow { to { transform: rotate(360deg); } }
+@keyframes gold-float {
+  to { transform: translate(var(--dx), var(--dy)); opacity: 0; }
+}
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(0.84); opacity: 0.72; }
+}
+@keyframes seal-pop {
+  from { transform: scale(0.92); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity var(--dur-section) var(--ease-enter), transform var(--dur-section) var(--ease-enter); }
+.reveal.is-in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+  .gate.is-opening .door--left, .gate.is-opening .door--right { transform: none; opacity: 0; }
+  #snow, .gold-burst, .bells { display: none; }
+}

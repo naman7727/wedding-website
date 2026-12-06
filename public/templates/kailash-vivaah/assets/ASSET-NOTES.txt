@@ -1,0 +1,12 @@
+Kailash Vivaah uses original SVG illustrations for the gate, mountains, mandala, bells and ritual icons.
+
+Photographs are stock stand-ins from Pexels, not pictures of Priya and Arjun. Replace the files in assets/images, keeping the same filenames (jpg, webp, -800.webp and avif), or point the image keys in config.js at new files.
+
+Optional:
+- musicUrl: an mp3 or ogg. Until one is set, a quiet tone plays only after Open Invitation.
+- videoId: a YouTube id. The memories chapter loads it when a guest presses Play.
+- rsvpEndpoint: a URL that accepts POST JSON. Until one is set, replies stay in this browser under the key kailash-vivaah-rsvp.
+
+Edit names, dates, events, families and copy only in config.js.
+
+The color system is design/COLOR-PALETTE.md. Photograph records are assets/image-manifest.json.

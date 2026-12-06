@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Royal Palace</title>
+  <meta name="description" content="A royal palace wedding invitation, opened as a hardcover book.">
+  <meta name="theme-color" content="#35111D">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="room">
+    <header class="chrome">
+      <p class="chrome__mark">Royal Palace</p>
+      <button type="button" class="text-btn" id="sound" aria-pressed="false">Sound off</button>
+    </header>
+
+    <main class="room__main">
+      <div class="viewport is-shut" id="viewport">
+        <div class="scene" id="scene">
+          <div id="book"></div>
+          <div class="cover-rig" id="cover-rig">
+            <div class="cover3d" id="cover3d">
+              <div class="cover3d__face cover3d__face--front" id="cover-front"></div>
+              <div class="cover3d__face cover3d__face--back" id="cover-back"></div>
+              <div class="cover3d__edge" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="page-label" id="page-label" aria-live="polite">You're invited</p>
+      <div class="controls">
+        <button type="button" class="text-btn" id="prev">Previous</button>
+        <button type="button" class="text-btn" id="next">Next</button>
+        <button type="button" class="text-btn" id="close-book">Close invitation</button>
+      </div>
+    </main>
+  </div>
+
+  <dialog class="lightbox" id="lightbox">
+    <button type="button" class="text-btn lightbox__close" id="lightbox-close">Close</button>
+    <figure>
+      <img id="lightbox-img" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </dialog>
+
+  <script src="config.js"></script>
+  <script src="assets/js/page-flip.browser.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

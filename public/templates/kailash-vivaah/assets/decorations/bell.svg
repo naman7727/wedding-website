@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 72">
+  <defs>
+    <linearGradient id="bellgold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4DFA5"/>
+      <stop offset="1" stop-color="#A7843E"/>
+    </linearGradient>
+  </defs>
+  <path d="M24 2v10" stroke="#D6B46A" stroke-width="2"/>
+  <circle cx="24" cy="14" r="3" fill="#F4DFA5"/>
+  <path d="M10 34c0-12 28-12 28 0v12c0 8-6 12-14 12S10 54 10 46Z" fill="url(#bellgold)"/>
+  <path d="M12 44h24" stroke="#8A6730" stroke-opacity=".45"/>
+  <circle cx="24" cy="62" r="4.5" fill="#F4DFA5"/>
+</svg>

@@ -1,0 +1,1 @@
+Optional. Set weddingData.heroVideo to a file in this folder, for example assets/videos/welcome.mp4. The site uses the palace photograph until a video is provided.

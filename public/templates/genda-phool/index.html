@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7A2430">
+  <meta name="description" content="Priya Sharma and Arjun Mehta invite you to their wedding celebration in Jaipur on 15 February 2027.">
+  <meta property="og:title" content="Priya &amp; Arjun · Jaipur">
+  <meta property="og:description" content="Together with their families. A wedding celebration at Amber Palace Courtyard, Jaipur.">
+  <meta property="og:image" content="assets/images/couple.jpg">
+  <title>Priya &amp; Arjun · Wedding Invitation</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&amp;family=Outfit:wght@400;500;600&amp;family=Tiro+Devanagari+Hindi&amp;display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/flowers/garland-v.svg">
+  <link rel="preload" as="image" href="assets/images/couple.webp" type="image/webp">
+  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/components.css?v=5">
+  <link rel="stylesheet" href="css/animations.css?v=5">
+  <link rel="stylesheet" href="css/responsive.css?v=6">
+  <script>
+    (function () {
+      var back = false;
+      try { back = sessionStorage.getItem("genda-phool-opened") === "1"; } catch (e) {}
+      document.documentElement.classList.add(back ? "is-returning" : "is-sealed");
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" id="skip-link" href="#open-invitation">Skip to open the invitation</a>
+  <div class="visually-hidden" id="live-region" aria-live="polite"></div>
+
+  <div class="opening" id="opening" role="dialog" aria-modal="true" aria-labelledby="opening-title">
+    <div class="curtain curtain--left" data-curtain="left">
+      <div class="curtain__swag" aria-hidden="true"></div>
+      <div class="curtain__garland" aria-hidden="true"></div>
+    </div>
+    <div class="curtain curtain--right" data-curtain="right">
+      <div class="curtain__swag" aria-hidden="true"></div>
+      <div class="curtain__garland" aria-hidden="true"></div>
+    </div>
+    <div class="opening__center">
+      <div class="opening__panel">
+        <p class="deva" lang="hi">गेंदा फूल</p>
+        <p class="eyebrow" data-bind="invitationMessage">Together with their families</p>
+        <p class="opening__names" id="opening-title">
+          <span data-bind="brideName">Priya</span>
+          <em>&amp;</em>
+          <span data-bind="groomName">Arjun</span>
+        </p>
+        <p class="opening__line" data-bind="invitationSubtitle">Request the pleasure of your company</p>
+        <p class="opening__line" data-bind="tagline">On their wedding celebration</p>
+        <p class="opening__date">15 February 2027 · Jaipur</p>
+        <button class="open-btn" id="open-invitation" type="button">
+          <span>Open invitation</span>
+        </button>
+        <noscript>
+          <p class="noscript-note">This invitation opens with JavaScript. Priya Sharma and Arjun Mehta welcome you on Monday, 15 February 2027, at Amber Palace Courtyard, Jaipur.</p>
+        </noscript>
+      </div>
+    </div>
+  </div>
+
+  <div class="petal-layer" id="petal-layer" aria-hidden="true"></div>
+
+  <div id="chrome">
+    <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+    <header class="nav">
+      <a class="brand" href="#welcome">P <em>&amp;</em> A</a>
+      <p class="nav__here" id="nav-here">Welcome</p>
+      <div class="nav__actions">
+        <button class="music-toggle" id="music-toggle" type="button" aria-pressed="false">
+          <i aria-hidden="true"></i>
+          <span id="music-label">Play music</span>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Chapters</button>
+      </div>
+    </header>
+    <nav class="dots" id="dots" aria-label="Chapter progress"></nav>
+    <div class="menu" id="menu" hidden>
+      <button class="menu__close" id="menu-close" type="button">Close</button>
+      <ol class="menu__list" id="menu-list"></ol>
+    </div>
+  </div>
+
+  <main id="site">
+    <section class="chapter chapter--welcome" id="welcome" data-label="Welcome">
+      <div class="welcome__bg kenburns" data-parallax="0.08" aria-hidden="true">
+        <picture data-picture="palace">
+          <source type="image/avif" srcset="assets/images/palace.avif">
+          <source type="image/webp" srcset="assets/images/palace-800.webp 800w, assets/images/palace.webp 1600w" sizes="100vw">
+          <img src="assets/images/palace.jpg" alt="" width="1600" height="1067" decoding="async" style="object-position:center 60%">
+        </picture>
+        <video class="welcome__video" muted loop playsinline preload="none"></video>
+      </div>
+      <div class="welcome__shade" aria-hidden="true"></div>
+      <div class="wrap welcome__layout">
+        <div class="welcome__copy reveal">
+          <p class="chapter-index" data-chapter-index="welcome">I</p>
+          <p class="eyebrow" data-bind="invitationMessage">Together with their families</p>
+          <h1 class="welcome__names" id="welcome-title" tabindex="-1"><span data-bind="brideName">Priya</span> <em>&amp;</em> <span data-bind="groomName">Arjun</span></h1>
+          <p class="lede" data-bind="welcomeLede">Request the pleasure of your company on their wedding celebration in Jaipur.</p>
+          <p class="welcome__when"><time id="welcome-date" datetime="2027-02-15T19:00:00+05:30">Monday, 15 February 2027</time></p>
+          <div class="countdown" id="countdown" aria-hidden="true">
+            <div class="countdown__unit"><span class="countdown__num" id="count-days">00</span><span class="countdown__label">Days</span></div>
+            <div class="countdown__unit"><span class="countdown__num" id="count-hours">00</span><span class="countdown__label">Hours</span></div>
+            <div class="countdown__unit"><span class="countdown__num" id="count-minutes">00</span><span class="countdown__label">Minutes</span></div>
+            <div class="countdown__unit"><span class="countdown__num" id="count-seconds">00</span><span class="countdown__label">Seconds</span></div>
+          </div>
+          <p class="countdown-note" id="countdown-note" hidden>The wedding day is here.</p>
+          <p style="margin-top:1rem"><a class="btn btn--ghost" id="calendar-link" href="https://calendar.google.com" target="_blank" rel="noopener noreferrer">Add to your calendar</a></p>
+          <p class="scroll-hint">Scroll the story</p>
+        </div>
+        <figure class="arch reveal">
+          <picture data-picture="couple">
+            <source type="image/avif" srcset="assets/images/couple.avif">
+            <source type="image/webp" srcset="assets/images/couple-800.webp 800w, assets/images/couple.webp 1600w" sizes="(max-width: 900px) 88vw, 42vw">
+            <img src="assets/images/couple.jpg" alt="Bride in a red and gold lehenga beside a groom in an ivory sherwani" width="1600" height="2400" decoding="async" fetchpriority="high" style="object-position:center 16%">
+          </picture>
+          <img class="float-flower float-flower--left" src="assets/flowers/marigold.svg" alt="">
+          <img class="float-flower float-flower--right" src="assets/flowers/marigold.svg" alt="">
+          <figcaption>The wedding portrait</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="chapter chapter--story" id="story" data-label="Our Story">
+      <div class="wrap story__intro reveal">
+        <p class="chapter-index" data-chapter-index="story">II</p>
+        <p class="eyebrow" data-bind="story.kicker">Our story</p>
+        <h2 data-bind="story.title">A song in the rain</h2>
+        <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+        <div class="story__body">
+          <p data-bind="story.paragraphs.0">They met at a cousin's sangeet in Udaipur, when the monsoon had silvered the courtyard and the band kept returning to an old film song. Priya was translating a line for a friend. Arjun, a stranger with a notebook of lyrics, offered the next verse from memory.</p>
+          <p data-bind="story.paragraphs.1">Neither of them sat down again until the last song. He wrote from Mumbai. She answered from Jaipur, sometimes with a pressed marigold in the envelope. In the spring of 2025 he came back to that courtyard with a basket of genda phool and a question.</p>
+          <p data-bind="story.paragraphs.2">They chose Jaipur for the wedding: her city, his favourite road, and a palace court large enough for both families.</p>
+        </div>
+      </div>
+      <div class="wrap">
+        <ol class="timeline" id="story-timeline"></ol>
+      </div>
+    </section>
+
+    <section class="chapter chapter--invitation" id="invitation" data-label="Invitation">
+      <div class="wrap">
+        <header class="chapter-head reveal" style="margin-inline:auto;text-align:center">
+          <p class="chapter-index" data-chapter-index="invitation">III</p>
+          <p class="eyebrow">The card</p>
+          <h2>A formal invitation</h2>
+          <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+        </header>
+        <div class="card3d reveal" id="invite-card">
+          <div class="card3d__inner">
+            <button class="card3d__face card3d__face--front" id="invite-open" type="button" aria-expanded="false" aria-controls="invite-inside">
+              <span class="deva" lang="hi">गेंदा फूल</span>
+              <span class="card-kicker">The wedding of</span>
+              <span class="card-names"><span data-bind="brideName">Priya</span><em>&amp;</em><span data-bind="groomName">Arjun</span></span>
+              <span class="seal" aria-hidden="true"><img src="assets/flowers/marigold.svg" alt=""></span>
+              <span class="card-hint">Open the card</span>
+            </button>
+            <div class="card3d__face card3d__face--back" id="invite-inside" aria-hidden="true" inert>
+              <p class="card-hosts" data-bind="card.hostsLine">Meera &amp; Rajesh Sharma · Anjali &amp; Vikram Mehta</p>
+              <p class="card-request" data-bind="card.request">request the honour of your presence at the marriage of their children</p>
+              <p class="card-names card-names--inside"><span data-bind="brideFullName">Priya Sharma</span><em>&amp;</em><span data-bind="groomFullName">Arjun Mehta</span></p>
+              <p data-bind="card.when">Monday, the fifteenth of February, two thousand and twenty-seven</p>
+              <p data-bind="card.time">at seven in the evening</p>
+              <p data-bind="card.where">Amber Palace Courtyard, Amer, Jaipur</p>
+              <p class="card-close-line" data-bind="card.closing">Dinner and blessings follow beneath the palace lights.</p>
+              <button class="card-close" id="invite-close" type="button">Close the card</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="invite-note reveal">
+          <p class="eyebrow">A taste of the celebrations</p>
+          <h2>Choose a sweet</h2>
+          <p class="lede">Each sweet opens a different hour of the wedding weekend.</p>
+        </div>
+        <div class="sweets" id="sweets">
+          <button class="sweet" type="button" data-sweet="ladoo" aria-pressed="false">
+            <span class="sweet__art" aria-hidden="true">
+              <svg viewBox="0 0 88 88"><ellipse cx="44" cy="74" rx="24" ry="5" fill="rgba(255,248,231,.18)"/><defs><radialGradient id="ladooGrad" cx="38%" cy="32%"><stop offset="0" stop-color="#FDE68A"/><stop offset=".55" stop-color="#F59E0B"/><stop offset="1" stop-color="#C2410C"/></radialGradient></defs><circle cx="44" cy="40" r="26" fill="url(#ladooGrad)"/><circle cx="33" cy="30" r="2" fill="#FFF4C2"/><circle cx="50" cy="27" r="1.5" fill="#FFF4C2"/><circle cx="40" cy="48" r="1.5" fill="#9A3412"/><circle cx="55" cy="42" r="1.3" fill="#9A3412"/></svg>
+            </span>
+            <span class="sweet__name" data-bind="sweets.0.name">Ladoo</span>
+            <span class="sweet__hindi" lang="hi" data-bind="sweets.0.hindi">लड्डू</span>
+          </button>
+          <button class="sweet" type="button" data-sweet="katli" aria-pressed="false">
+            <span class="sweet__art" aria-hidden="true">
+              <svg viewBox="0 0 88 88"><ellipse cx="44" cy="76" rx="24" ry="5" fill="rgba(255,248,231,.18)"/><defs><linearGradient id="kajuGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF8E7"/><stop offset="1" stop-color="#E4C98A"/></linearGradient></defs><polygon points="44,12 74,44 44,76 14,44" fill="url(#kajuGrad)" stroke="#D4AF37" stroke-width="1.4"/><polygon points="44,24 64,44 44,64 24,44" fill="none" stroke="rgba(255,255,255,.85)"/></svg>
+            </span>
+            <span class="sweet__name" data-bind="sweets.1.name">Kaju Katli</span>
+            <span class="sweet__hindi" lang="hi" data-bind="sweets.1.hindi">काजू कतली</span>
+          </button>
+          <button class="sweet" type="button" data-sweet="jalebi" aria-pressed="false">
+            <span class="sweet__art" aria-hidden="true">
+              <svg viewBox="0 0 88 88"><ellipse cx="44" cy="74" rx="24" ry="5" fill="rgba(255,248,231,.18)"/><path d="M46 50c-8 0-14-6-14-13s6-12 13-12 11 5 11 10-4 8-9 8-7-2-7-6 2-5 6-5" fill="none" stroke="#EA580C" stroke-width="6" stroke-linecap="round"/><circle cx="28" cy="58" r="3.2" fill="#F59E0B"/></svg>
+            </span>
+            <span class="sweet__name" data-bind="sweets.2.name">Jalebi</span>
+            <span class="sweet__hindi" lang="hi" data-bind="sweets.2.hindi">जलेबी</span>
+          </button>
+          <button class="sweet" type="button" data-sweet="barfi" aria-pressed="false">
+            <span class="sweet__art" aria-hidden="true">
+              <svg viewBox="0 0 88 88"><ellipse cx="44" cy="76" rx="24" ry="5" fill="rgba(255,248,231,.18)"/><rect x="20" y="20" width="48" height="48" rx="4" fill="#F3C1C4"/><rect x="26" y="26" width="36" height="36" rx="3" fill="#FFF8E7"/><rect x="32" y="34" width="14" height="8" rx="1" fill="#476B38"/><path d="M30 52h28" stroke="#D4AF37" stroke-width="1"/></svg>
+            </span>
+            <span class="sweet__name" data-bind="sweets.3.name">Barfi</span>
+            <span class="sweet__hindi" lang="hi" data-bind="sweets.3.hindi">बर्फी</span>
+          </button>
+        </div>
+        <div class="sweet-detail" id="sweet-detail" hidden>
+          <div class="sweet-detail__inner">
+            <div class="sweet-detail__panel">
+              <p class="eyebrow" id="sweet-kicker"></p>
+              <h3 id="sweet-title"></h3>
+              <p id="sweet-copy"></p>
+              <p style="margin-top:0.8rem"><a class="btn btn--ghost" id="sweet-link" href="#haldi">Continue</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter chapter--haldi" id="haldi" data-label="Haldi">
+      <div class="splashes" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="wrap split split--media">
+        <div class="split__copy reveal">
+          <p class="chapter-index" data-chapter-index="haldi">IV</p>
+          <p class="eyebrow" data-event-eyebrow="haldi">The turmeric morning</p>
+          <h2 data-event-name="haldi">Haldi</h2>
+          <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+          <p class="lede" data-event-summary="haldi">A morning for turmeric, old jokes, and clothes that are glad to turn gold. Come hungry, and wear yellow if it pleases you.</p>
+          <dl class="facts" data-facts="haldi"></dl>
+        </div>
+        <figure class="split__media frame reveal">
+          <picture data-picture="haldi">
+            <source type="image/avif" srcset="assets/images/haldi.avif">
+            <source type="image/webp" srcset="assets/images/haldi-800.webp 800w, assets/images/haldi.webp 1600w" sizes="(max-width: 900px) 92vw, 46vw">
+            <img src="assets/images/haldi.jpg" alt="Haldi ceremony in front of a wall of marigold garlands" width="1600" height="1065" loading="lazy" decoding="async" style="object-position:center 45%">
+          </picture>
+          <figcaption>Marigolds behind the haldi</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="chapter chapter--mehendi" id="mehendi" data-label="Mehendi">
+      <img class="henna-watermark henna-watermark--left" src="assets/flowers/henna.svg" alt="">
+      <img class="henna-watermark henna-watermark--right" src="assets/flowers/henna.svg" alt="">
+      <div class="wrap split">
+        <div class="split__copy reveal">
+          <p class="chapter-index" data-chapter-index="mehendi">V</p>
+          <p class="eyebrow" data-event-eyebrow="mehendi">The green hour</p>
+          <h2 data-event-name="mehendi">Mehendi</h2>
+          <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+          <p class="lede" data-event-summary="mehendi">Henna artists, film songs, and a garden that will not stay quiet. The colour will deepen by the time we reach the fire.</p>
+          <dl class="facts" data-facts="mehendi"></dl>
+        </div>
+        <div class="split__media reveal">
+          <div class="henna-ring">
+            <picture data-picture="mehndi-hands">
+              <source type="image/avif" srcset="assets/images/mehndi-hands.avif">
+              <source type="image/webp" srcset="assets/images/mehndi-hands-800.webp 800w, assets/images/mehndi-hands.webp 1600w" sizes="(max-width: 900px) 80vw, 380px">
+              <img src="assets/images/mehndi-hands.jpg" alt="The couple's hands, decorated with henna, bangles, and a wedding ring" width="1600" height="1062" loading="lazy" decoding="async">
+            </picture>
+          </div>
+        </div>
+      </div>
+      <div class="wrap wide-photo reveal">
+        <picture data-picture="mehendi-lawn">
+          <source type="image/avif" srcset="assets/images/mehendi-lawn.avif">
+          <source type="image/webp" srcset="assets/images/mehendi-lawn-800.webp 800w, assets/images/mehendi-lawn.webp 1600w" sizes="(max-width: 900px) 92vw, 1100px">
+          <img src="assets/images/mehendi-lawn.jpg" alt="An outdoor mehendi seating with marigold garlands" width="1600" height="1068" loading="lazy" decoding="async">
+        </picture>
+        <p class="caption">The garden is set before the guests arrive.</p>
+      </div>
+    </section>
+
+    <section class="chapter chapter--sangeet" id="sangeet" data-label="Sangeet">
+      <div class="bokeh" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="wrap split">
+        <div class="split__copy reveal">
+          <p class="chapter-index" data-chapter-index="sangeet">VI</p>
+          <p class="eyebrow" data-event-eyebrow="sangeet">After dark</p>
+          <h2 data-event-name="sangeet">Sangeet</h2>
+          <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+          <p class="lede" data-event-summary="sangeet">The orchestra has been warned that this family does not sit for long. Expect dancing, a few speeches that become songs, and lamps along the fort wall.</p>
+          <dl class="facts" data-facts="sangeet"></dl>
+        </div>
+        <figure class="split__media frame reveal">
+          <picture data-picture="dancers">
+            <source type="image/avif" srcset="assets/images/dancers.avif">
+            <source type="image/webp" srcset="assets/images/dancers-800.webp 800w, assets/images/dancers.webp 1600w" sizes="(max-width: 900px) 92vw, 46vw">
+            <img src="assets/images/dancers.jpg" alt="Folk dancers and a drummer in a Jaipur courtyard" width="1600" height="2000" loading="lazy" decoding="async" style="object-position:center 18%">
+          </picture>
+          <figcaption>Music in the courtyard</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="chapter chapter--wedding" id="wedding" data-label="Wedding">
+      <div class="wrap wedding-grid">
+        <div class="reveal">
+          <p class="chapter-index" data-chapter-index="wedding">VII</p>
+          <p class="eyebrow" data-event-eyebrow="wedding">The seven steps</p>
+          <h2 data-event-name="wedding">Wedding Ceremony</h2>
+          <p class="big-date">
+            <span class="big-date__num" data-date-part="day">15</span>
+            <span class="big-date__rest"><span data-date-part="month">February</span><span data-date-part="year">2027</span></span>
+          </p>
+          <p class="lede" data-event-summary="wedding">The baraat arrives at the palace gate. Garlands are exchanged, and the seven pheras are taken around the sacred fire. This is the hour we hope you will witness.</p>
+          <dl class="facts" data-facts="wedding"></dl>
+          <ol class="rituals" id="rituals"></ol>
+        </div>
+        <figure class="mandap reveal">
+          <picture data-picture="pheras">
+            <source type="image/avif" srcset="assets/images/pheras.avif">
+            <source type="image/webp" srcset="assets/images/pheras-800.webp 800w, assets/images/pheras.webp 1600w" sizes="(max-width: 900px) 92vw, 50vw">
+            <img src="assets/images/pheras.jpg" alt="A bride and groom beside the wedding fire, with family around them" width="1600" height="2400" loading="lazy" decoding="async" style="object-position:center 72%">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <section class="chapter chapter--reception" id="reception" data-label="Reception">
+      <div class="wrap reception-grid">
+        <div class="reveal">
+          <p class="chapter-index" data-chapter-index="reception">VIII</p>
+          <p class="eyebrow" data-event-eyebrow="reception">The evening after</p>
+          <h2 data-event-name="reception">Reception</h2>
+          <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+          <p class="lede" data-event-summary="reception">A seated dinner the following evening, for conversation, blessings, and one more dance before Jaipur lets us go.</p>
+          <dl class="facts" data-facts="reception"></dl>
+        </div>
+        <div class="fan-wrap reveal">
+          <button class="fan" id="dress-fan" type="button" aria-expanded="false" aria-controls="dress-code">
+            <span class="fan__rotor" aria-hidden="true">
+              <span class="fan__blade"></span><span class="fan__blade"></span><span class="fan__blade"></span>
+              <span class="fan__blade"></span><span class="fan__blade"></span><span class="fan__blade"></span>
+              <span class="fan__blade"></span><span class="fan__blade"></span><span class="fan__blade"></span>
+            </span>
+            <span class="fan__pivot" aria-hidden="true"></span>
+            <span class="fan__label">Open the fan</span>
+          </button>
+          <p class="dress-code" id="dress-code" hidden>
+            <span data-bind="dressCode">Marigold, ivory, emerald, and heritage jewel tones. Kindly leave white and black for another evening.</span>
+            <span class="dress-code__note" data-bind="dressCodeNote">A light shawl is a kindness on the terrace after sunset.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter chapter--family" id="family" data-label="Families">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <p class="chapter-index" data-chapter-index="family">IX</p>
+          <p class="eyebrow">The houses</p>
+          <h2>Two families, one blessing</h2>
+          <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+        </header>
+        <div class="crests">
+          <article class="crest reveal">
+            <p class="eyebrow" data-bind="families.bride.title">The bride's family</p>
+            <h3 class="crest__house" data-bind="families.bride.house">Sharma</h3>
+            <p class="crest__parents" data-bind="families.bride.parents">Meera &amp; Rajesh Sharma</p>
+            <p data-bind="families.bride.place">Jaipur</p>
+            <ul data-members="bride"></ul>
+            <p class="greeting" data-bind="families.bride.greeting">With full hearts we invite you to bless our daughter Priya as she begins her home with Arjun.</p>
+          </article>
+          <article class="crest reveal">
+            <p class="eyebrow" data-bind="families.groom.title">The groom's family</p>
+            <h3 class="crest__house" data-bind="families.groom.house">Mehta</h3>
+            <p class="crest__parents" data-bind="families.groom.parents">Anjali &amp; Vikram Mehta</p>
+            <p data-bind="families.groom.place">Mumbai</p>
+            <ul data-members="groom"></ul>
+            <p class="greeting" data-bind="families.groom.greeting">It is our joy to welcome Priya into the Mehta family, and to welcome you to Jaipur.</p>
+          </article>
+        </div>
+        <figure class="family-band reveal">
+          <picture data-picture="pheras">
+            <source type="image/avif" srcset="assets/images/pheras.avif">
+            <source type="image/webp" srcset="assets/images/pheras-800.webp 800w, assets/images/pheras.webp 1600w" sizes="(max-width: 900px) 92vw, 1100px">
+            <img src="assets/images/pheras.jpg" alt="Families gathered beside the wedding fire" width="1600" height="2400" loading="lazy" decoding="async" style="object-position:center 72%">
+          </picture>
+          <figcaption>Both families beside the sacred fire</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="chapter chapter--gallery" id="gallery" data-label="Gallery">
+      <div class="wrap wrap--wide">
+        <header class="chapter-head reveal">
+          <p class="chapter-index" data-chapter-index="gallery">X</p>
+          <p class="eyebrow">Photographs</p>
+          <h2>The wedding gallery</h2>
+          <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+          <p class="lede">A few hours from the wedding weekend, gathered in one place.</p>
+        </header>
+        <div class="masonry" id="gallery-grid" style="margin-top:1.6rem"></div>
+      </div>
+    </section>
+
+    <section class="chapter chapter--venue" id="venue" data-label="Venue">
+      <div class="wrap venue-grid">
+        <div class="reveal">
+          <p class="chapter-index" data-chapter-index="venue">XI</p>
+          <p class="eyebrow">Jaipur</p>
+          <h2>Where to find us</h2>
+          <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+          <div class="venue-photo">
+            <picture data-picture="amber">
+              <source type="image/avif" srcset="assets/images/amber-fort.avif">
+              <source type="image/webp" srcset="assets/images/amber-fort-800.webp 800w, assets/images/amber-fort.webp 1600w" sizes="(max-width: 900px) 92vw, 60vw">
+              <img src="assets/images/amber-fort.jpg" alt="Amber Fort rising above the water in Amer, Jaipur" width="1600" height="2846" loading="lazy" decoding="async" style="object-position:center 42%; max-height:520px">
+            </picture>
+          </div>
+          <div class="venue-photo">
+            <picture data-picture="hawa-mahal">
+              <source type="image/avif" srcset="assets/images/hawa-mahal.avif">
+              <source type="image/webp" srcset="assets/images/hawa-mahal-800.webp 800w, assets/images/hawa-mahal.webp 1600w" sizes="(max-width: 900px) 92vw, 60vw">
+              <img src="assets/images/hawa-mahal.jpg" alt="Hawa Mahal, the Palace of Winds, in Jaipur" width="1600" height="1066" loading="lazy" decoding="async">
+            </picture>
+          </div>
+        </div>
+        <aside class="venue-card reveal">
+          <p class="eyebrow">Ceremony</p>
+          <h3 data-bind="venue">Amber Palace Courtyard, Jaipur</h3>
+          <p id="venue-address" data-bind="venueAddress">Amber Fort, Amer, Jaipur, Rajasthan 302028, India</p>
+          <p style="margin:1rem 0"><a class="btn" id="directions-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Amber%20Fort%20Jaipur" target="_blank" rel="noopener noreferrer">Get directions</a></p>
+          <iframe class="map-frame" id="map-frame" title="Map showing the wedding venue" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </aside>
+      </div>
+    </section>
+
+    <section class="chapter chapter--rsvp" id="rsvp" data-label="RSVP">
+      <div class="wrap" style="max-width:760px">
+        <header class="chapter-head reveal" style="text-align:center;margin-inline:auto">
+          <p class="chapter-index" data-chapter-index="rsvp">XII</p>
+          <p class="eyebrow">Your reply</p>
+          <h2>RSVP</h2>
+          <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+          <p class="lede">Tell us you are coming. A seat at the table is the only gift we are asking for.</p>
+        </header>
+        <div class="rsvp-card reveal">
+          <form id="rsvp-form" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="guest-name">Guest name</label>
+                <input id="guest-name" name="guestName" type="text" autocomplete="name" required>
+                <p class="field__error" data-error-for="guestName"></p>
+              </div>
+              <div class="field">
+                <label for="guest-phone">Phone number</label>
+                <input id="guest-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+91 98765 43210">
+                <p class="field__error" data-error-for="phone"></p>
+              </div>
+              <div class="field">
+                <label for="guest-count">Number of attendees</label>
+                <input id="guest-count" name="attendees" type="number" inputmode="numeric" min="0" max="10" value="1">
+                <p class="field__error" data-error-for="attendees"></p>
+              </div>
+              <div class="field">
+                <label for="guest-diet">Dietary preference</label>
+                <select id="guest-diet" name="dietary">
+                  <option value="">Choose one</option>
+                  <option>Vegetarian</option>
+                  <option>Jain</option>
+                  <option>Vegan</option>
+                  <option>Eggetarian</option>
+                  <option>No preference</option>
+                </select>
+                <p class="field__error" data-error-for="dietary"></p>
+              </div>
+              <fieldset class="field field--full">
+                <legend class="choice-legend">Attendance</legend>
+                <div class="choices">
+                  <label class="choice"><input type="radio" name="attendance" value="yes" required> Joyfully accepts</label>
+                  <label class="choice"><input type="radio" name="attendance" value="no"> Regretfully declines</label>
+                </div>
+                <p class="field__error" data-error-for="attendance"></p>
+              </fieldset>
+              <div class="form-actions">
+                <p class="field__error" id="rsvp-error" data-error-for="form"></p>
+                <button class="btn" type="submit">Send your reply</button>
+              </div>
+            </div>
+          </form>
+          <div class="rsvp-success" id="rsvp-success" hidden>
+            <div class="seal" aria-hidden="true"><img src="assets/flowers/marigold.svg" alt=""></div>
+            <h3>It is written</h3>
+            <p class="lede" id="rsvp-success-copy"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="wrap">
+        <strong><span data-bind="brideName">Priya</span> &amp; <span data-bind="groomName">Arjun</span></strong>
+        <p data-bind="hashtag">#PriyaWedsArjun</p>
+        <p>15 February 2027 · Jaipur</p>
+        <button type="button" id="replay-entrance">Replay the entrance</button>
+        <small>Photographs from Unsplash and Pexels, used as stand-ins until the couple's own pictures are added.</small>
+      </div>
+    </footer>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photograph">
+    <button class="lightbox__close" type="button" aria-label="Close gallery"></button>
+    <button class="lightbox__prev" type="button" aria-label="Previous photograph"></button>
+    <figure class="lightbox__figure">
+      <img id="lightbox-img" alt="" width="1600" height="1600">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox__next" type="button" aria-label="Next photograph"></button>
+    <p class="lightbox__count" id="lightbox-count"></p>
+  </div>
+
+  <script src="config.js?v=3" defer></script>
+  <script src="js/petals.js" defer></script>
+  <script src="js/curtain.js" defer></script>
+  <script src="js/countdown.js" defer></script>
+  <script src="js/invitation.js" defer></script>
+  <script src="js/chapters.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+  <script src="js/interactions.js" defer></script>
+  <script src="js/rsvp.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

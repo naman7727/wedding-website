@@ -1,0 +1,86 @@
+{
+  "template": "prem-express",
+  "note": "These JPEG files are byte-for-byte the same photographs as Kailash Vivaah, except peaks.jpg, which this template does not use. They are licensed stand-ins already in the project. Dimensions below were measured from the files and now match config.js. Do not point this template at a remote URL.",
+  "images": [
+    {
+      "filename": "couple.jpg",
+      "purpose": "First station portrait and gallery",
+      "dimensions": "1600x2400",
+      "source": "Same file as kailash-vivaah/assets/images/couple.jpg",
+      "license": "Pexels License stand-in. Photographer id was not recorded in this template.",
+      "alt": "A bride and groom in red and ivory wedding clothes"
+    },
+    {
+      "filename": "haldi.jpg",
+      "purpose": "Haldi halt",
+      "dimensions": "1600x1065",
+      "source": "Same file as kailash-vivaah/assets/images/haldi.jpg",
+      "license": "Pexels License stand-in. Photographer id was not recorded in this template.",
+      "alt": "A bride and groom seated beneath a curtain of yellow marigolds"
+    },
+    {
+      "filename": "mehndi-hands.jpg",
+      "purpose": "Mehendi halt",
+      "dimensions": "1600x1062",
+      "source": "Same file as kailash-vivaah/assets/images/mehndi-hands.jpg",
+      "license": "Pexels License stand-in. Photographer id was not recorded in this template.",
+      "alt": "Hands decorated with dark henna and gold bangles"
+    },
+    {
+      "filename": "dancers.jpg",
+      "purpose": "Celebration halt",
+      "dimensions": "1600x2000",
+      "source": "Same file as kailash-vivaah/assets/images/dancers.jpg",
+      "license": "Pexels License stand-in. Photographer id was not recorded in this template.",
+      "alt": "Dancers in bright clothes under warm wedding lights"
+    },
+    {
+      "filename": "pheras.jpg",
+      "purpose": "Vows halt",
+      "dimensions": "1600x2400",
+      "source": "Same file as kailash-vivaah/assets/images/pheras.jpg",
+      "license": "Pexels License stand-in. Photographer id was not recorded in this template.",
+      "alt": "A couple seated for a wedding ritual in red and gold"
+    },
+    {
+      "filename": "bride-veil.jpg",
+      "purpose": "Gallery",
+      "dimensions": "1600x2400",
+      "source": "Same file as kailash-vivaah/assets/images/bride-veil.jpg",
+      "license": "Pexels License stand-in. Photographer id was not recorded in this template.",
+      "alt": "A bride in a red veil and gold jewellery"
+    },
+    {
+      "filename": "bride-jewels.jpg",
+      "purpose": "Gallery",
+      "dimensions": "1600x1066",
+      "source": "Same file as kailash-vivaah/assets/images/bride-jewels.jpg",
+      "license": "Pexels License stand-in. Photographer id was not recorded in this template.",
+      "alt": "Gold wedding jewellery arranged on red fabric"
+    },
+    {
+      "filename": "ritual-hands.jpg",
+      "purpose": "Gallery",
+      "dimensions": "1600x1066",
+      "source": "Same file as kailash-vivaah/assets/images/ritual-hands.jpg",
+      "license": "Pexels License stand-in. Photographer id was not recorded in this template.",
+      "alt": "Two pairs of hands in a wedding ritual"
+    },
+    {
+      "filename": "ridge.jpg",
+      "purpose": "Night landscape station",
+      "dimensions": "1600x1033",
+      "source": "Same file as kailash-vivaah/assets/images/ridge.jpg",
+      "license": "Pexels License stand-in. Photographer id was not recorded in this template.",
+      "alt": "A starry night over snow-covered mountains"
+    },
+    {
+      "filename": "chalet.jpg",
+      "purpose": "Stay beside the loop",
+      "dimensions": "1600x1068",
+      "source": "Same file as kailash-vivaah/assets/images/chalet.jpg",
+      "license": "Pexels License stand-in. Photographer id was not recorded in this template.",
+      "alt": "A wooden house among snowy cedars"
+    }
+  ]
+}

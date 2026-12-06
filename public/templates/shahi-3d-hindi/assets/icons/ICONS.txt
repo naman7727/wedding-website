@@ -1,0 +1,1 @@
+Decorative marks are original SVG drawings in assets/ornaments and assets/patterns.

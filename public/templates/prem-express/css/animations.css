@@ -1,0 +1,22 @@
+@keyframes roll { to { transform: rotate(360deg); } }
+@keyframes bob { 50% { transform: translateY(3px); } }
+@keyframes drift { from { transform: translateX(-12vw); } to { transform: translateX(28vw); } }
+@keyframes fly { from { transform: translate3d(-15vw, 0, 0); } to { transform: translate3d(110vw, -16px, 0); } }
+@keyframes sway { 50% { transform: rotate(1.6deg); } }
+@keyframes flicker { 50% { transform: scaleY(0.8) translateY(1px); opacity: 0.8; } }
+@keyframes float-note { 50% { transform: translateY(-10px); } }
+@keyframes unfold {
+  from { opacity: 0; transform: rotateX(12deg) translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes stamp { from { transform: rotate(-8deg) scale(1.12); opacity: 0; } to { transform: rotate(-8deg) scale(1); opacity: 1; } }
+@keyframes flash { 50% { filter: brightness(1.65); } }
+@keyframes pulse { 50% { opacity: 0.55; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .cloud, .bird, .sway, .flag, .lantern, .note, .diya:before, .wheel, .train.is-idle .train__body, .music-toggle.is-on i {
+    animation: none !important;
+  }
+  .sky, .range, .sun, .moon, .stars, #platform.is-departing { transition: none !important; }
+  .sheet { animation: none; }
+}

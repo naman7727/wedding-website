@@ -1,0 +1,110 @@
+{
+  "template": "genda-phool",
+  "note": "Stand-in photographs. They are not Priya and Arjun. Each subject is a JPEG plus a WebP, an 800px WebP, and an AVIF under the same stem. Replace by keeping the filename or by editing weddingData.images in config.js.",
+  "images": [
+    {
+      "filename": "couple.jpg",
+      "purpose": "Welcome portrait and gallery",
+      "dimensions": "1600x2400",
+      "source": "Pexels 34603145 — Fliqa India",
+      "license": "Pexels License",
+      "alt": "Bride in a red and gold lehenga beside a groom in an ivory sherwani"
+    },
+    {
+      "filename": "pheras.jpg",
+      "purpose": "Wedding ceremony and gallery",
+      "dimensions": "1600x2400",
+      "source": "Pexels 38656703 — Solon Das. Ceremony in Jaipur",
+      "license": "Pexels License",
+      "alt": "A bride and groom beside the wedding fire, with family around them"
+    },
+    {
+      "filename": "haldi.jpg",
+      "purpose": "Haldi chapter and gallery",
+      "dimensions": "1600x1065",
+      "source": "Pexels 35508972 — Aalap Creation",
+      "license": "Pexels License",
+      "alt": "Haldi ceremony in front of a wall of marigold garlands"
+    },
+    {
+      "filename": "bride-jewels.jpg",
+      "purpose": "Gallery portrait",
+      "dimensions": "1600x1066",
+      "source": "Pexels 38578964 — Gaurav Vishwakarma",
+      "license": "Pexels License",
+      "alt": "Close portrait of a bride in red, with polki jewellery and mehndi"
+    },
+    {
+      "filename": "bride-veil.jpg",
+      "purpose": "Gallery portrait",
+      "dimensions": "1600x2400",
+      "source": "Pexels 29160903 — Aayan Garg. Jaipur",
+      "license": "Pexels License",
+      "alt": "A bride beneath a red dupatta scattered with small mirrors"
+    },
+    {
+      "filename": "ritual-hands.jpg",
+      "purpose": "Gallery detail",
+      "dimensions": "1600x1066",
+      "source": "Pexels 38380928",
+      "license": "Pexels License",
+      "alt": "Mehndi-covered hands during a wedding ritual"
+    },
+    {
+      "filename": "mehndi-hands.jpg",
+      "purpose": "Mehendi chapter and gallery",
+      "dimensions": "1600x1062",
+      "source": "Unsplash photo-1597157639073",
+      "license": "Unsplash License",
+      "alt": "The couple's hands, decorated with henna, bangles, and a wedding ring"
+    },
+    {
+      "filename": "palace.jpg",
+      "purpose": "Venue and welcome still",
+      "dimensions": "1600x1067",
+      "source": "Pexels 33485965. Udaipur courtyard",
+      "license": "Pexels License",
+      "alt": "A palace courtyard dressed with a floral wedding mandap"
+    },
+    {
+      "filename": "hawa-mahal.jpg",
+      "purpose": "Venue",
+      "dimensions": "1600x1066",
+      "source": "Unsplash photo-1477587458883",
+      "license": "Unsplash License",
+      "alt": "Hawa Mahal, the Palace of Winds, in Jaipur"
+    },
+    {
+      "filename": "amber-fort.jpg",
+      "purpose": "Venue and gallery",
+      "dimensions": "1600x2846",
+      "source": "Unsplash photo-1599661046289",
+      "license": "Unsplash License",
+      "alt": "Amber Fort rising above the water in Amer, Jaipur"
+    },
+    {
+      "filename": "nahargarh.jpg",
+      "purpose": "Gallery",
+      "dimensions": "1600x2400",
+      "source": "Pexels 3581368",
+      "license": "Pexels License",
+      "alt": "A hill fort looking over the city of Jaipur"
+    },
+    {
+      "filename": "dancers.jpg",
+      "purpose": "Sangeet and gallery",
+      "dimensions": "1600x2000",
+      "source": "Pexels 27677328 — Ayush Singh Thakur",
+      "license": "Pexels License",
+      "alt": "Folk dancers and a drummer in a Jaipur courtyard"
+    },
+    {
+      "filename": "mehendi-lawn.jpg",
+      "purpose": "Mehendi and gallery",
+      "dimensions": "1600x1068",
+      "source": "Pexels 12343967 — Santosh Bhagat",
+      "license": "Pexels License",
+      "alt": "An outdoor mehendi seating with marigold garlands"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vivahverse</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+  <div id="loading">
+    <p class="bless">Welcome</p>
+    <p>The palace is being prepared...</p>
+    <div class="track" aria-hidden="true"><span id="load-bar"></span></div>
+    <p id="load-live">0%</p>
+  </div>
+  <canvas id="world"></canvas>
+  <div id="labels" hidden></div>
+  <div id="gate" hidden></div>
+  <header id="nav" hidden></header>
+  <aside id="panel" hidden></aside>
+  <main id="fallback" hidden></main>
+  <dialog id="viewer">
+    <button type="button" id="viewer-prev">Previous</button>
+    <img alt="" hidden>
+    <video controls hidden></video>
+    <p id="viewer-caption"></p>
+    <button type="button" id="viewer-next">Next</button>
+    <button type="button" id="viewer-close">Close</button>
+  </dialog>
+  <script src="config.js"></script>
+  <script src="script.js?v=5"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" preserveAspectRatio="none">
+  <path fill="#061020" d="M0 320V255L120 210 220 245 340 175 470 230 620 160 760 220 920 155 1080 215 1240 175 1440 210V320Z"/>
+  <g fill="#0C2418">
+    <path d="M90 268l14-36 14 36Z"/><path d="M150 276l12-30 12 30Z"/><path d="M1188 262l16-40 16 40Z"/><path d="M1288 270l14-34 14 34Z"/>
+  </g>
+</svg>

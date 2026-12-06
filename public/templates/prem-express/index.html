@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prem Express</title>
+  <meta name="description" content="A wedding invitation aboard the Prem Express.">
+  <meta name="theme-color" content="#6E2C38">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/landscape.css">
+  <link rel="stylesheet" href="css/train.css">
+  <link rel="stylesheet" href="css/stations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>
+    (function () {
+      try {
+        if (sessionStorage.getItem("prem-express-boarded")) document.documentElement.classList.add("is-returning");
+        else document.documentElement.classList.add("is-at-station");
+      } catch (error) {
+        document.documentElement.classList.add("is-at-station");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#board">Skip to the invitation</a>
+  <p id="live" class="visually-hidden" aria-live="polite"></p>
+  <p id="count-spoken" class="visually-hidden" aria-live="polite"></p>
+
+  <div id="platform" data-theme="morning">
+    <div id="platform-sky" class="sky"></div>
+    <div id="platform-art"></div>
+    <div class="nameboard"><b data-bind="invitationTitle"></b></div>
+    <section class="plaque">
+      <p class="plaque__welcome" data-bind="ui.welcome"></p>
+      <p class="plaque__script" data-bind="invitationTitle"></p>
+      <p class="plaque__lede" data-bind="journeySubtitle"></p>
+      <h1 id="platform-names"></h1>
+      <p id="journey-year" class="plaque__year"></p>
+      <button type="button" id="board" class="btn btn--gold" data-bind="ui.board"></button>
+      <div class="plaque__row">
+        <button type="button" id="platform-pass" class="btn" data-bind="ui.yourTicket"></button>
+        <button type="button" id="platform-whistle" class="btn" data-bind="ui.whistle"></button>
+      </div>
+    </section>
+    <div id="platform-train" class="train"><div class="train__body"></div></div>
+  </div>
+
+  <div id="stage" data-theme="morning">
+    <div id="sky" class="sky">
+      <div class="sun"></div>
+      <div class="moon"></div>
+      <div class="stars"></div>
+      <div id="clouds"></div>
+      <div id="birds"></div>
+    </div>
+    <div id="range-far" class="range"></div>
+    <div id="range-mid" class="range"></div>
+    <div id="range-near" class="range"></div>
+    <div id="world">
+      <div id="preface"></div>
+      <div id="halts"></div>
+    </div>
+    <div class="track" aria-hidden="true">
+      <div class="ballast"></div>
+      <div class="sleepers"></div>
+      <div class="rail"></div>
+    </div>
+    <div id="journey-train" class="train"><div class="train__body"></div></div>
+    <header class="hud">
+      <button type="button" id="pass-open" class="icon-btn" data-bind="ui.yourTicket"></button>
+      <nav id="route" class="route" aria-label="Journey"></nav>
+      <div class="hud__tools">
+        <button type="button" id="whistle" class="icon-btn" data-bind="ui.whistle"></button>
+        <button type="button" id="music" class="icon-btn music-toggle" aria-pressed="false"><i></i><span id="music-label" data-bind="ui.playMusic"></span></button>
+      </div>
+      <div id="countdown" aria-hidden="true"></div>
+      <button type="button" id="prev-stop" class="icon-btn" data-bind="ui.prev"></button>
+      <button type="button" id="next-stop" class="icon-btn" data-bind="ui.next"></button>
+    </header>
+  </div>
+
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div id="ticket" class="overlay" hidden role="dialog" aria-modal="true"></div>
+  <div id="pass" class="overlay" hidden role="dialog" aria-modal="true"></div>
+  <div id="compartment" class="overlay" hidden role="dialog" aria-modal="true"></div>
+  <div id="rsvp-holder" hidden></div>
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photograph">
+    <button type="button" id="lightbox-close" class="lightbox__close">Close</button>
+    <button type="button" id="lightbox-prev" class="lightbox__nav" aria-label="Previous photograph">Prev</button>
+    <figure>
+      <img id="lightbox-img" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" id="lightbox-next" class="lightbox__nav" aria-label="Next photograph">Next</button>
+  </div>
+
+  <template id="train-template">
+    <svg class="train-svg" viewBox="0 0 1080 280" aria-hidden="true">
+      <rect x="258" y="146" width="26" height="10" rx="2" fill="#3A2A22"/>
+      <rect x="516" y="146" width="26" height="10" rx="2" fill="#3A2A22"/>
+      <g>
+        <rect x="36" y="88" width="222" height="108" rx="12" fill="#F4EFE2" stroke="#E4D3A8" stroke-width="2"/>
+        <path d="M36 100 Q147 86 258 100 V116 H36Z" fill="#6E2430"/>
+        <rect x="54" y="128" width="42" height="34" rx="4" fill="#C5E4F2" stroke="#D7B36A" stroke-width="2"/>
+        <rect x="108" y="128" width="42" height="34" rx="4" fill="#C5E4F2" stroke="#D7B36A" stroke-width="2"/>
+        <rect x="162" y="128" width="42" height="34" rx="4" fill="#C5E4F2" stroke="#D7B36A" stroke-width="2"/>
+        <path d="M48 122 Q147 150 246 122" fill="none" stroke="#D7B36A" stroke-width="3"/>
+        <circle cx="92" cy="136" r="4" fill="#D98B9C"/>
+        <circle cx="147" cy="142" r="4" fill="#F6C86B"/>
+        <circle cx="202" cy="136" r="4" fill="#D98B9C"/>
+      </g>
+      <g class="wheel"><circle cx="86" cy="214" r="22" fill="#1C2430"/><circle cx="86" cy="214" r="8" fill="#D7B36A"/><path d="M86 194 V234 M66 214 H106 M72 200 L100 228 M72 228 L100 200" stroke="#F6E9C6" stroke-width="2" fill="none"/></g>
+      <g class="wheel"><circle cx="208" cy="214" r="22" fill="#1C2430"/><circle cx="208" cy="214" r="8" fill="#D7B36A"/><path d="M208 194 V234 M188 214 H228 M194 200 L222 228 M194 228 L222 200" stroke="#F6E9C6" stroke-width="2" fill="none"/></g>
+      <g>
+        <rect x="286" y="88" width="230" height="108" rx="12" fill="#F4EFE2" stroke="#E4D3A8" stroke-width="2"/>
+        <path d="M286 100 Q401 86 516 100 V116 H286Z" fill="#6E2430"/>
+        <rect x="304" y="128" width="48" height="36" rx="4" fill="#C5E4F2" stroke="#D7B36A" stroke-width="2"/>
+        <rect x="364" y="124" width="34" height="50" rx="3" fill="#7A2E3B"/>
+        <rect x="370" y="132" width="22" height="16" rx="2" fill="#F6E9C6"/>
+        <rect x="410" y="128" width="48" height="36" rx="4" fill="#C5E4F2" stroke="#D7B36A" stroke-width="2"/>
+        <rect x="468" y="128" width="32" height="36" rx="4" fill="#C5E4F2" stroke="#D7B36A" stroke-width="2"/>
+        <path d="M300 120 Q401 152 502 120" fill="none" stroke="#D7B36A" stroke-width="3"/>
+      </g>
+      <g class="wheel"><circle cx="338" cy="214" r="22" fill="#1C2430"/><circle cx="338" cy="214" r="8" fill="#D7B36A"/><path d="M338 194 V234 M318 214 H358 M324 200 L352 228 M324 228 L352 200" stroke="#F6E9C6" stroke-width="2" fill="none"/></g>
+      <g class="wheel"><circle cx="470" cy="214" r="22" fill="#1C2430"/><circle cx="470" cy="214" r="8" fill="#D7B36A"/><path d="M470 194 V234 M450 214 H490 M456 200 L484 228 M456 228 L484 200" stroke="#F6E9C6" stroke-width="2" fill="none"/></g>
+      <g>
+        <polygon points="620,196 650,168 1008,168 1036,196" fill="#3A2A22"/>
+        <rect x="640" y="112" width="280" height="78" rx="36" fill="#8E2F3A"/>
+        <rect x="640" y="140" width="250" height="10" fill="#D7B36A"/>
+        <rect x="860" y="78" width="132" height="112" rx="8" fill="#7A2430"/>
+        <rect x="884" y="96" width="52" height="38" rx="4" fill="#F6E9C6" stroke="#D7B36A" stroke-width="2"/>
+        <rect x="948" y="96" width="28" height="38" rx="4" fill="#C5E4F2"/>
+        <rect x="748" y="92" width="42" height="22" rx="10" fill="#6E2430"/>
+        <polygon points="1004,160 1062,174 1062,200 1004,190" fill="#3A2A22"/>
+        <circle class="headlamp" cx="1048" cy="168" r="11" fill="#F6E9C6" stroke="#D7B36A" stroke-width="3"/>
+      </g>
+      <g class="chimney"><rect x="676" y="64" width="28" height="50" rx="4" fill="#5C1E28"/><ellipse cx="690" cy="62" rx="20" ry="9" fill="#6E2430"/></g>
+      <g class="wheel"><circle cx="690" cy="214" r="24" fill="#1C2430"/><circle cx="690" cy="214" r="8" fill="#D7B36A"/><path d="M690 192 V236 M668 214 H712 M674 198 L706 230 M674 230 L706 198" stroke="#F6E9C6" stroke-width="2" fill="none"/></g>
+      <g class="wheel"><circle cx="820" cy="214" r="24" fill="#1C2430"/><circle cx="820" cy="214" r="8" fill="#D7B36A"/><path d="M820 192 V236 M798 214 H842 M804 198 L836 230 M804 230 L836 198" stroke="#F6E9C6" stroke-width="2" fill="none"/></g>
+      <g class="wheel"><circle cx="960" cy="214" r="24" fill="#1C2430"/><circle cx="960" cy="214" r="8" fill="#D7B36A"/><path d="M960 192 V236 M938 214 H982 M944 198 L976 230 M944 230 L976 198" stroke="#F6E9C6" stroke-width="2" fill="none"/></g>
+    </svg>
+  </template>
+
+  <noscript><p>Enable JavaScript to board the Prem Express.</p></noscript>
+  <script src="config.js" defer></script>
+  <script src="js/particles.js" defer></script>
+  <script src="js/landscape.js" defer></script>
+  <script src="js/camera.js" defer></script>
+  <script src="js/train-engine.js" defer></script>
+  <script src="js/station-manager.js" defer></script>
+  <script src="js/station-interactions.js" defer></script>
+  <script src="js/ticket-animation.js" defer></script>
+  <script src="js/countdown.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+  <script src="js/music.js" defer></script>
+  <script src="js/rsvp.js" defer></script>
+  <script src="js/train-movement.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

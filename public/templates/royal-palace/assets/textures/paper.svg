@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180">
+  <g fill="none" stroke="#78685B" stroke-width="0.4" opacity="0.35">
+    <path d="M0 18 H180"/>
+    <path d="M0 54 H180"/>
+    <path d="M0 97 H180"/>
+    <path d="M0 141 H180"/>
+    <path d="M22 0 V180"/>
+    <path d="M88 0 V180"/>
+    <path d="M150 0 V180"/>
+  </g>
+</svg>

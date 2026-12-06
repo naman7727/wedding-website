@@ -1,0 +1,1 @@
+Bodoni Moda (headings), DM Sans (text and navigation), and Cormorant Garamond Italic (pull quotes and the ampersand) are loaded from Google Fonts in index.html. No font files are vendored here.

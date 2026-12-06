@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" role="img" aria-label="Royal Palace template">
+  <rect width="400" height="520" fill="#35111D"/>
+  <rect x="36" y="28" width="328" height="464" fill="#641E32"/>
+  <rect x="18" y="28" width="22" height="464" fill="#2A1018"/>
+  <rect x="364" y="40" width="8" height="440" fill="#F4EBDD"/>
+  <rect x="372" y="46" width="5" height="428" fill="#E7DCC4"/>
+  <rect x="58" y="48" width="284" height="424" fill="none" stroke="#A77B38"/>
+  <rect x="70" y="60" width="260" height="400" fill="none" stroke="#D8C7A0" stroke-width="0.6"/>
+  <text x="200" y="210" text-anchor="middle" fill="#D8C7A0" font-family="Palatino, Georgia, serif" font-size="15" letter-spacing="4">YOU'RE INVITED</text>
+  <text x="200" y="268" text-anchor="middle" fill="#F4EBDD" font-family="Georgia, serif" font-size="34">Royal</text>
+  <text x="200" y="312" text-anchor="middle" fill="#F4EBDD" font-family="Georgia, serif" font-size="34">Palace</text>
+</svg>

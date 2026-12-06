@@ -1,0 +1,1 @@
+Chapter marks are drawn in CSS. Illustrated symbols live in assets/illustrations.

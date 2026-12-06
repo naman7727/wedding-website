@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#641526">
+  <title>शुभ विवाह</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Serif+Devanagari:wght@500;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+  <a class="skip" href="#scene-invite">निमंत्रण पर जाएँ</a>
+  <canvas id="world" aria-hidden="true"></canvas>
+  <nav class="journey-nav" id="nav" aria-label="विवाह यात्रा" hidden></nav>
+  <main id="journey"></main>
+  <dialog class="viewer" id="viewer" aria-label="झलक">
+    <button type="button" class="viewer__close" id="viewer-close">बंद करें</button>
+    <button type="button" class="viewer__nav" id="viewer-prev">पिछली</button>
+    <figure>
+      <img id="viewer-img" alt="">
+      <video id="viewer-video" controls playsinline hidden></video>
+      <figcaption id="viewer-caption"></figcaption>
+    </figure>
+    <button type="button" class="viewer__nav" id="viewer-next">अगली</button>
+  </dialog>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

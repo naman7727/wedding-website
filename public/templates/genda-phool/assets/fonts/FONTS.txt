@@ -1,0 +1,1 @@
+Fraunces (display and italic text), Outfit (interface and body), and Tiro Devanagari Hindi (short Hindi lines) load from Google Fonts. Georgia and Segoe UI are the fallbacks.

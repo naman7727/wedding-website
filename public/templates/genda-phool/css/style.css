@@ -1,0 +1,887 @@
+:root {
+  /* Marigold lacquer. Sandstone paper, sindoor, antique gold. */
+  --color-primary: #7A2430;
+  --color-primary-hover: #641E28;
+  --color-secondary: #C4842A;
+  --color-accent: #7D5E2E;
+  --color-accent-line: #C6A56A;
+  --color-background: #F6F0E4;
+  --color-surface: #FBF7F0;
+  --color-text: #2C1C16;
+  --color-muted: #5C4A40;
+  --color-border: #E3D3BE;
+  --color-inverse: #241412;
+  --color-overlay: rgba(28, 12, 14, 0.62);
+
+  --marigold: var(--color-secondary);
+  --deep-orange: #A85A22;
+  --cream: var(--color-background);
+  --cream-deep: #EADFCB;
+  --red: var(--color-primary);
+  --red-deep: #4C151C;
+  --gold: var(--color-accent-line);
+  --gold-ink: var(--color-accent);
+  --gold-soft: #E6D3A8;
+  --leaf: #3E5C3A;
+  --leaf-deep: #1E3A2C;
+  --ink: var(--color-text);
+  --ink-soft: var(--color-muted);
+  --night: var(--color-inverse);
+
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-decor: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Outfit", "Segoe UI", sans-serif;
+  --font-deva: "Tiro Devanagari Hindi", serif;
+
+  --shadow: 0 18px 40px rgba(44, 28, 22, 0.12);
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-enter: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-micro: 150ms;
+  --dur-button: 180ms;
+  --dur-ui: 280ms;
+  --dur-image: 420ms;
+  --dur-section: 620ms;
+  --dur-cine: 900ms;
+  --dur-page: 1080ms;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+  --measure: 1120px;
+  --measure-wide: 1240px;
+  --section-y: clamp(4rem, 8vw, 6.5rem);
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(900px 420px at 0% -10%, rgba(196, 132, 42, 0.1), transparent 52%),
+    var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+html.is-sealed,
+html.is-sealed body {
+  overflow: hidden;
+  height: 100%;
+}
+
+html.is-locked { overflow: hidden; }
+
+img, svg, video { display: block; max-width: 100%; }
+
+button, input, select, textarea { font: inherit; color: inherit; }
+
+h1, h2, h3, h4, p { margin: 0; }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-optical-sizing: auto;
+  line-height: 1.08;
+  letter-spacing: 0;
+}
+
+a { color: inherit; }
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--gold-soft);
+  color: var(--ink);
+}
+
+.wrap {
+  width: min(var(--measure), calc(100% - var(--space-6)));
+  margin-inline: auto;
+}
+
+.wrap--wide {
+  width: min(var(--measure-wide), calc(100% - var(--space-6)));
+}
+
+.eyebrow,
+.chapter-index {
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.chapter-index {
+  color: var(--gold-ink);
+  margin-bottom: 0.45rem;
+}
+
+.chapter--invitation .chapter-index,
+.chapter--mehendi .chapter-index,
+.chapter--sangeet .chapter-index,
+.chapter--reception .chapter-index,
+.chapter--rsvp .chapter-index {
+  color: var(--gold);
+}
+
+.deva {
+  font-family: var(--font-deva);
+  font-size: 1.35rem;
+  color: var(--gold-ink);
+}
+
+.opening .deva { color: var(--gold); }
+
+.lede {
+  font-family: var(--font-decor);
+  font-style: italic;
+  font-size: clamp(1.25rem, 2.4vw, 1.7rem);
+  line-height: 1.45;
+  max-width: 38rem;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity var(--dur-section) var(--ease-enter),
+    transform var(--dur-section) var(--ease-enter);
+}
+
+.reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+html.is-returning .reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.chapter {
+  position: relative;
+  padding: var(--section-y) 0;
+  scroll-margin-top: 4.4rem;
+}
+
+.chapter-head { max-width: 40rem; }
+
+.chapter-head h2,
+.welcome__names,
+.opening__names {
+  font-size: clamp(2.8rem, 8vw, 5.4rem);
+}
+
+.frame {
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  background: var(--cream-deep);
+}
+
+.frame img,
+.arch picture img,
+.mandap picture img,
+.venue-photo img,
+.wide-photo img,
+.family-band img,
+.split .frame img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.arch picture,
+.mandap picture {
+  position: absolute;
+  inset: 0;
+  display: block;
+  height: 100%;
+}
+
+.arch picture img,
+.mandap picture img { height: 100%; }
+
+.frame img,
+.split .frame img,
+.wide-photo img,
+.family-band img,
+.venue-photo img { height: 460px; }
+
+.frame img,
+.shot img,
+.arch picture img,
+.mandap picture img,
+.venue-photo img,
+.wide-photo img,
+.family-band img,
+.timeline__item img,
+.henna-ring img {
+  filter: contrast(1.03) saturate(0.98);
+}
+
+.arch .float-flower { width: 64px; height: 64px; }
+.arch .float-flower--right { width: 48px; height: 48px; }
+
+.arch figcaption {
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: 0;
+  padding: 2.2rem 1rem 0.9rem;
+  color: var(--color-surface);
+  background: linear-gradient(transparent, var(--color-overlay));
+}
+
+.henna-ring picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.story__body { margin-top: 1.1rem; }
+.story__body p + p { margin-top: 0.85rem; }
+
+.timeline__item img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.chapter--mehendi .caption,
+.chapter--mehendi figcaption,
+.chapter--sangeet figcaption,
+.chapter--invitation .caption { color: var(--gold-soft); }
+
+.arch {
+  border-radius: 180px 180px 16px 16px;
+  overflow: hidden;
+  border: 1px solid rgba(198, 165, 106, 0.9);
+  aspect-ratio: 3 / 4;
+  position: relative;
+  box-shadow: var(--shadow);
+}
+
+.float-flower {
+  position: absolute;
+  width: 68px;
+  height: 68px;
+  z-index: 2;
+  animation: floaty 6.5s ease-in-out infinite;
+  filter: drop-shadow(0 8px 8px rgba(56, 37, 28, 0.25));
+  pointer-events: none;
+}
+
+.float-flower--left { top: 10%; left: 10px; }
+.float-flower--right { right: 12px; bottom: 18%; animation-delay: -2s; }
+
+figcaption,
+.caption {
+  margin-top: 0.55rem;
+  font-family: var(--font-decor);
+  font-style: italic;
+  font-size: 1.08rem;
+  color: var(--ink-soft);
+}
+
+.opening {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  color: var(--cream);
+}
+
+.opening.is-done {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+html.is-returning .opening { display: none; }
+
+.opening::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 50% 45%, rgba(198, 165, 106, 0.2), transparent 42%),
+    var(--red-deep);
+}
+
+.curtain {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: calc(50% + 14px);
+  z-index: 1;
+  overflow: hidden;
+  background-color: var(--color-primary);
+  background-image:
+    radial-gradient(circle at 30% 18%, rgba(198, 165, 106, 0.18), transparent 32%),
+    url("../assets/flowers/jali.svg");
+  background-size: auto, 130px;
+  transition: transform var(--dur-page) var(--ease-enter);
+}
+
+.curtain--left { left: 0; box-shadow: inset -20px 0 30px rgba(0, 0, 0, 0.22); }
+.curtain--right { right: 0; box-shadow: inset 20px 0 30px rgba(0, 0, 0, 0.22); transition-delay: 0.08s; }
+
+.opening.is-opening .curtain--left { transform: translate3d(-105%, 0, 0); }
+.opening.is-opening .curtain--right { transform: translate3d(105%, 0, 0); }
+
+.curtain__swag {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 96px;
+  background: url("../assets/flowers/garland-h.svg") left top / auto 96px repeat-x;
+}
+
+.curtain__garland {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 78px;
+  background: url("../assets/flowers/garland-v.svg") top center / 78px auto repeat-y;
+  transform-origin: top center;
+  animation: sway 5.8s ease-in-out infinite;
+}
+
+.curtain--left .curtain__garland { right: 6%; }
+.curtain--right .curtain__garland { left: 6%; animation-delay: -2s; }
+
+.opening__center {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  padding: 1.2rem;
+  transition: opacity var(--dur-ui) var(--ease-enter);
+}
+
+.opening.is-opening .opening__center {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.opening__panel {
+  width: min(560px, calc(100% - 4.6rem));
+  text-align: center;
+  padding: clamp(1.3rem, 4vw, 2.5rem) clamp(0.9rem, 3vw, 2.2rem);
+  background: rgba(36, 12, 16, 0.62);
+  border: 1px solid rgba(198, 165, 106, 0.78);
+  box-shadow:
+    0 0 0 7px rgba(76, 21, 28, 0.28),
+    0 0 0 8px rgba(198, 165, 106, 0.45),
+    0 30px 70px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(7px);
+}
+
+.opening__names {
+  display: grid;
+  justify-items: center;
+  margin: 0.25rem 0 0.45rem;
+  line-height: 0.88;
+}
+
+.opening__names em {
+  font-family: var(--font-decor);
+  font-style: italic;
+  color: var(--gold);
+  font-size: 0.42em;
+  line-height: 1;
+  margin: 0.08em 0;
+}
+
+.opening__line,
+.opening__date {
+  font-family: var(--font-decor);
+  font-style: italic;
+  font-size: clamp(1.15rem, 2.5vw, 1.55rem);
+}
+
+.opening__date { margin-top: 0.35rem; color: var(--gold-soft); }
+
+.petal-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 15;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.petal {
+  position: absolute;
+  top: -8vh;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  animation-name: petal-fall;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+  pointer-events: none;
+}
+
+.petal--1 { background-image: url("../assets/flowers/petal-1.svg"); }
+.petal--2 { background-image: url("../assets/flowers/petal-2.svg"); }
+.petal--3 { background-image: url("../assets/flowers/petal-3.svg"); }
+
+.chapter--welcome {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  align-items: end;
+  padding-top: 5.5rem;
+  padding-bottom: 2.5rem;
+  background: var(--cream);
+}
+
+.welcome__bg,
+.welcome__shade { display: none; }
+
+.welcome__layout {
+  display: grid;
+  gap: 1.6rem;
+  align-items: center;
+}
+
+.welcome__names { color: var(--red); }
+
+.welcome__names em {
+  font-family: var(--font-decor);
+  font-style: italic;
+  color: var(--gold-ink);
+  padding: 0 0.12em;
+}
+
+.welcome__when {
+  margin-top: 0.75rem;
+  font-family: var(--font-decor);
+  font-style: italic;
+  font-size: 1.3rem;
+}
+
+.chapter--story { background: var(--cream); }
+
+.story__intro p + p { margin-top: 0.9rem; }
+
+.timeline {
+  list-style: none;
+  margin: 2.2rem 0 0;
+  padding: 0;
+  position: relative;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(var(--gold-ink), rgba(125, 94, 46, 0.18));
+}
+
+.timeline__item {
+  position: relative;
+  display: grid;
+  gap: 0.8rem;
+  padding: 0 0 2.2rem 1.8rem;
+}
+
+.timeline__item::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 0.35rem;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--marigold);
+  box-shadow: 0 0 0 4px var(--cream), 0 0 0 5px var(--gold);
+}
+
+.timeline__when {
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.68rem;
+  color: var(--red);
+}
+
+.timeline__item h3 { font-size: 1.8rem; margin-bottom: 0.25rem; }
+
+.timeline__item img {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+.chapter--invitation {
+  background:
+    radial-gradient(circle at 50% 18%, rgba(198, 165, 106, 0.16), transparent 34%),
+    var(--red-deep);
+  color: var(--cream);
+}
+
+.chapter--invitation .lede,
+.chapter--mehendi .lede,
+.chapter--sangeet .lede,
+.chapter--reception .lede { color: var(--gold-soft); }
+
+.chapter--invitation .btn--ghost,
+.chapter--mehendi .btn--ghost,
+.chapter--sangeet .btn--ghost,
+.chapter--reception .btn--ghost {
+  color: var(--cream);
+}
+
+.chapter--haldi .facts dt,
+.chapter--wedding .facts dt,
+.chapter--family .facts dt,
+.chapter--venue .facts dt,
+.chapter--story .facts dt,
+.chapter--gallery .facts dt { color: var(--gold-ink); }
+
+.chapter--invitation .facts dt,
+.chapter--mehendi .facts dt,
+.chapter--sangeet .facts dt,
+.chapter--reception .facts dt,
+.chapter--rsvp .facts dt { color: var(--gold); }
+
+.chapter--welcome .btn--ghost { color: var(--red); }
+
+.invite-note {
+  text-align: center;
+  margin: 1.5rem auto 0;
+  max-width: 36rem;
+}
+
+.chapter--haldi {
+  background:
+    radial-gradient(circle at 0% 0%, rgba(196, 132, 42, 0.14), transparent 38%),
+    var(--color-surface);
+  overflow: hidden;
+}
+
+.splashes { position: absolute; inset: 0; pointer-events: none; }
+
+.splashes span {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(168, 90, 34, 0.14);
+  animation: splash 8s ease-in-out infinite;
+}
+
+.splashes span:nth-child(1) { width: 180px; height: 180px; left: -40px; top: 12%; }
+.splashes span:nth-child(2) { width: 120px; height: 120px; right: 8%; top: 28%; animation-delay: -2s; }
+.splashes span:nth-child(3) { width: 220px; height: 90px; left: 20%; bottom: 6%; animation-delay: -4s; }
+
+.split,
+.venue-grid,
+.reception-grid,
+.wedding-grid { display: grid; gap: 1.6rem; align-items: center; }
+
+.chapter--mehendi {
+  background:
+    radial-gradient(circle at 90% 0%, rgba(198, 165, 106, 0.16), transparent 32%),
+    var(--leaf-deep);
+  color: var(--cream);
+  overflow: hidden;
+}
+
+.henna-watermark {
+  position: absolute;
+  width: min(280px, 60vw);
+  opacity: 0.28;
+  pointer-events: none;
+}
+
+.henna-watermark--left { left: -40px; bottom: -20px; }
+.henna-watermark--right { right: -50px; top: 10%; }
+
+.henna-ring {
+  width: min(420px, 86vw);
+  aspect-ratio: 1;
+  margin-inline: auto;
+  padding: 12px;
+  border-radius: 50%;
+  background: conic-gradient(from 20deg, var(--gold), transparent 18%, var(--gold) 36%, transparent 54%, var(--gold) 72%, transparent 90%, var(--gold));
+  animation: spin-slow 36s linear infinite;
+}
+
+.henna-ring img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  animation: spin-slow 36s linear infinite reverse;
+}
+
+.wide-photo { margin-top: 1.8rem; }
+
+.wide-photo img {
+  width: 100%;
+  max-height: 460px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.chapter--sangeet {
+  background: var(--night);
+  color: var(--cream);
+  overflow: hidden;
+}
+
+.bokeh { position: absolute; inset: 0; pointer-events: none; }
+
+.bokeh i {
+  position: absolute;
+  width: var(--s);
+  height: var(--s);
+  left: var(--x);
+  top: var(--y);
+  border-radius: 50%;
+  background: rgba(230, 211, 168, 0.72);
+  filter: blur(0.5px);
+  animation: twinkle 4.8s ease-in-out infinite;
+  animation-delay: var(--d);
+}
+
+.bokeh i:nth-child(1) { --x: 8%; --y: 18%; --s: 8px; --d: 0s; }
+.bokeh i:nth-child(2) { --x: 18%; --y: 62%; --s: 14px; --d: -1s; }
+.bokeh i:nth-child(3) { --x: 72%; --y: 16%; --s: 10px; --d: -2s; }
+.bokeh i:nth-child(4) { --x: 84%; --y: 48%; --s: 18px; --d: -0.6s; }
+.bokeh i:nth-child(5) { --x: 46%; --y: 10%; --s: 7px; --d: -3s; }
+.bokeh i:nth-child(6) { --x: 60%; --y: 74%; --s: 12px; --d: -1.6s; }
+.bokeh i:nth-child(7) { --x: 30%; --y: 34%; --s: 9px; --d: -2.4s; }
+.bokeh i:nth-child(8) { --x: 90%; --y: 78%; --s: 8px; --d: -0.2s; }
+
+.chapter--wedding { background: var(--cream); }
+
+.mandap {
+  position: relative;
+  border-radius: 200px 200px 16px 16px;
+  overflow: hidden;
+  border: 1px solid rgba(198, 165, 106, 0.85);
+  aspect-ratio: 3 / 4;
+  box-shadow: var(--shadow);
+}
+
+.mandap::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 84px;
+  background: url("../assets/flowers/garland-h.svg") center top / auto 84px repeat-x;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.big-date {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 0.6rem 0 0.8rem;
+}
+
+.big-date__num {
+  font-family: var(--font-display);
+  font-size: clamp(5rem, 16vw, 8.5rem);
+  line-height: 0.8;
+  color: var(--red);
+}
+
+.big-date__rest {
+  display: grid;
+  font-family: var(--font-decor);
+  font-style: italic;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  line-height: 1.15;
+}
+
+.rituals {
+  list-style: none;
+  margin: 1.2rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.rituals li {
+  display: grid;
+  grid-template-columns: 6.2rem 1fr;
+  gap: 0.7rem;
+  align-items: baseline;
+}
+
+.rituals strong {
+  font-family: var(--font-display);
+  font-weight: 500;
+  color: var(--red);
+}
+
+.chapter--reception {
+  background:
+    radial-gradient(circle at 50% 0%, rgba(198, 165, 106, 0.16), transparent 42%),
+    var(--color-inverse);
+  color: var(--cream);
+}
+
+.chapter--family { background: var(--color-surface); }
+
+.crests {
+  display: grid;
+  gap: 1rem;
+}
+
+.crest {
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  padding: 1.3rem 1.15rem 1.2rem;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(196, 132, 42, 0.1), transparent 42%),
+    var(--cream);
+  text-align: center;
+}
+
+.crest__house {
+  font-size: clamp(2.4rem, 6vw, 3.4rem);
+  color: var(--red);
+}
+
+.crest__parents {
+  font-family: var(--font-decor);
+  font-style: italic;
+  font-size: 1.45rem;
+}
+
+.crest ul {
+  list-style: none;
+  margin: 0.7rem 0 0;
+  padding: 0;
+  color: var(--ink-soft);
+}
+
+.greeting {
+  margin-top: 0.75rem;
+  font-family: var(--font-decor);
+  font-style: italic;
+  font-size: 1.2rem;
+}
+
+.family-band { margin-top: 1.4rem; }
+
+.family-band img {
+  width: 100%;
+  max-height: 520px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.chapter--gallery { background: var(--color-background); }
+
+.chapter--venue { background: var(--cream); }
+
+.venue-photo + .venue-photo { margin-top: 0.75rem; }
+
+.venue-photo {
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.venue-photo img { width: 100%; max-height: 460px; object-fit: cover; }
+
+.venue-card {
+  background: var(--cream);
+  border: 1px solid var(--color-border);
+  border-radius: 18px;
+  padding: 1.2rem;
+  box-shadow: var(--shadow);
+}
+
+.venue-card h3 {
+  font-size: 2rem;
+  margin-bottom: 0.4rem;
+}
+
+.chapter--rsvp {
+  background:
+    url("../assets/flowers/jali.svg"),
+    var(--color-primary);
+  background-size: 150px, auto;
+  color: var(--cream);
+}
+
+.footer {
+  padding: 2rem 0 2.6rem;
+  text-align: center;
+  background: var(--color-inverse);
+  color: var(--gold-soft);
+}
+
+.footer strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: var(--cream);
+}
+
+.footer button {
+  margin-top: 0.8rem;
+  background: transparent;
+  border: 0;
+  color: var(--gold);
+  cursor: pointer;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.68rem;
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.footer small {
+  display: block;
+  margin-top: 0.8rem;
+  color: rgba(232, 213, 163, 0.7);
+}
+
+.noscript-note {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+}
+
+@media print {
+  .opening, .nav, .dots, .menu, .petal-layer, .progress, .footer button, .bokeh, .splashes {
+    display: none !important;
+  }
+
+  .reveal { opacity: 1 !important; transform: none !important; }
+  .chapter { break-inside: avoid; }
+  body { background: white; color: black; }
+}

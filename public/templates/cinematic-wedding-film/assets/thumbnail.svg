@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" role="img" aria-label="Cinematic Wedding Film">
+  <rect width="400" height="520" fill="#101010"/>
+  <rect x="28" y="36" width="344" height="448" fill="none" stroke="rgba(255,255,255,0.2)"/>
+  <text x="200" y="188" text-anchor="middle" fill="#C9C2B9" font-family="Georgia, serif" font-size="13" letter-spacing="4">THE WEDDING FILM</text>
+  <text x="200" y="268" text-anchor="middle" fill="#F5F0E8" font-family="Georgia, serif" font-size="42">Our</text>
+  <text x="200" y="318" text-anchor="middle" fill="#F5F0E8" font-family="Georgia, serif" font-size="42">Wedding</text>
+  <text x="200" y="390" text-anchor="middle" fill="#C3A477" font-family="Georgia, serif" font-size="16" letter-spacing="3">A FILM</text>
+</svg>

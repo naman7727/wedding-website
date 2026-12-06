@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800">
+  <rect width="640" height="800" fill="#F8F2E8"/>
+  <rect y="360" width="640" height="440" fill="#B9C3A9"/>
+  <path d="M0 520 C 160 460, 280 560, 420 480 C 520 430, 580 500, 640 470 L 640 800 L 0 800 Z" fill="#7D8B72"/>
+  <circle cx="470" cy="180" r="54" fill="#C98282"/>
+  <path d="M90 760 C 180 640, 250 680, 330 560" fill="none" stroke="#66534B" stroke-width="8" stroke-linecap="round"/>
+  <text x="70" y="250" font-family="Georgia, serif" font-size="42" fill="#332D2A">Every love story</text>
+  <text x="70" y="300" font-family="Georgia, serif" font-size="42" fill="#332D2A">has a beginning</text>
+</svg>

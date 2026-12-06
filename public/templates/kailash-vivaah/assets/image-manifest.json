@@ -1,0 +1,94 @@
+{
+  "template": "kailash-vivaah",
+  "note": "Stand-in photographs shipped in assets/images. ASSET-NOTES records them as Pexels stock, not pictures of the couple. Individual photographer ids were not written into this template, so they are not invented here. Measured from the JPEG files.",
+  "images": [
+    {
+      "filename": "couple.jpg",
+      "purpose": "Story portrait, gallery, film strip",
+      "dimensions": "1600x2400",
+      "source": "Pexels stand-in already in this template. Photographer id not recorded.",
+      "license": "Pexels License, as stated in ASSET-NOTES.txt",
+      "alt": "A bride and groom in wedding clothes"
+    },
+    {
+      "filename": "pheras.jpg",
+      "purpose": "Rites and gallery",
+      "dimensions": "1600x2400",
+      "source": "Pexels stand-in already in this template. Photographer id not recorded.",
+      "license": "Pexels License, as stated in ASSET-NOTES.txt",
+      "alt": "A bride and groom beside the wedding fire"
+    },
+    {
+      "filename": "haldi.jpg",
+      "purpose": "Haldi rite and gallery",
+      "dimensions": "1600x1065",
+      "source": "Pexels stand-in already in this template. Photographer id not recorded.",
+      "license": "Pexels License, as stated in ASSET-NOTES.txt",
+      "alt": "A haldi ceremony among marigolds"
+    },
+    {
+      "filename": "mehndi-hands.jpg",
+      "purpose": "Mehendi rite and gallery",
+      "dimensions": "1600x1062",
+      "source": "Pexels stand-in already in this template. Photographer id not recorded.",
+      "license": "Pexels License, as stated in ASSET-NOTES.txt",
+      "alt": "Hands painted with bridal mehendi"
+    },
+    {
+      "filename": "dancers.jpg",
+      "purpose": "Celebration rite and gallery",
+      "dimensions": "1600x2000",
+      "source": "Pexels stand-in already in this template. Photographer id not recorded.",
+      "license": "Pexels License, as stated in ASSET-NOTES.txt",
+      "alt": "Dancers at a wedding celebration"
+    },
+    {
+      "filename": "bride-jewels.jpg",
+      "purpose": "Rite and gallery",
+      "dimensions": "1600x1066",
+      "source": "Pexels stand-in already in this template. Photographer id not recorded.",
+      "license": "Pexels License, as stated in ASSET-NOTES.txt",
+      "alt": "A bride in traditional gold jewellery"
+    },
+    {
+      "filename": "bride-veil.jpg",
+      "purpose": "Story opening portrait and gallery",
+      "dimensions": "1600x2400",
+      "source": "Pexels stand-in already in this template. Photographer id not recorded.",
+      "license": "Pexels License, as stated in ASSET-NOTES.txt",
+      "alt": "A bride in a red veil"
+    },
+    {
+      "filename": "ritual-hands.jpg",
+      "purpose": "Blessing rite and gallery",
+      "dimensions": "1600x1066",
+      "source": "Pexels stand-in already in this template. Photographer id not recorded.",
+      "license": "Pexels License, as stated in ASSET-NOTES.txt",
+      "alt": "Hands joined for a wedding blessing"
+    },
+    {
+      "filename": "ridge.jpg",
+      "purpose": "Venue hero, gallery, film",
+      "dimensions": "1600x1033",
+      "source": "Pexels stand-in already in this template. Photographer id not recorded.",
+      "license": "Pexels License, as stated in ASSET-NOTES.txt",
+      "alt": "Stars above a snow-covered mountain range"
+    },
+    {
+      "filename": "peaks.jpg",
+      "purpose": "Gallery and film. Unique to this template.",
+      "dimensions": "1600x2400",
+      "source": "Pexels stand-in already in this template. Photographer id not recorded.",
+      "license": "Pexels License, as stated in ASSET-NOTES.txt",
+      "alt": "Snow on a high mountain ridge"
+    },
+    {
+      "filename": "chalet.jpg",
+      "purpose": "Where to stay",
+      "dimensions": "1600x1068",
+      "source": "Pexels stand-in already in this template. Photographer id not recorded.",
+      "license": "Pexels License, as stated in ASSET-NOTES.txt",
+      "alt": "A wooden house among snowy cedars"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Prem Express reads every name, date, station, and photograph from config.js.
+
+Replace a photograph by keeping the same filename (jpg, webp, -800.webp, and avif), or change the image key on that station or gallery item.
+
+Set music to an mp3 path, such as assets/audio/wedding-music.mp3, when you have a track. Until then the site uses a very quiet tone, and only after a click.
+
+Set rsvpEndpoint to a URL that accepts a JSON POST when you want replies sent to a server. Until then they stay in this browser under the key prem-express-rsvp.
+
+The train the page animates is inlined from assets/train/train.svg so the wheels can turn without a network request. If you redraw the train, update both the file and the template in index.html.
+
+The color system is design/COLOR-PALETTE.md. Photograph records are assets/image-manifest.json.

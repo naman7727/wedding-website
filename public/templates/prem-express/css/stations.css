@@ -1,0 +1,85 @@
+.halt__scene {
+  position: absolute;
+  right: 7%;
+  bottom: 86px;
+  width: min(520px, 46vw);
+  min-height: 220px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 0.3rem;
+}
+.building { width: min(280px, 34vw); height: auto; }
+.mandap { width: min(250px, 32vw); height: auto; }
+.buffer { width: 90px; height: auto; align-self: flex-end; margin-bottom: 8px; }
+.lantern-row, .flag-row, .flower-row {
+  position: absolute;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+}
+.flower-row { bottom: 70px; padding: 0 8%; }
+.flag-row { top: 38%; padding: 0 10%; }
+.flag {
+  width: 12px;
+  height: 18px;
+  background: var(--sun);
+  clip-path: polygon(0 0, 100% 0, 100% 62%, 50% 100%, 0 62%);
+  animation: sway 3.2s ease-in-out infinite;
+}
+.flag:nth-child(odd) { background: var(--orange); animation-delay: -0.6s; }
+.lantern-row { top: 30%; padding: 0 12%; }
+.lantern { width: 22px; height: auto; animation: sway 3.8s ease-in-out infinite; filter: drop-shadow(0 0 6px rgba(228, 194, 122, 0.55)); }
+.notes { position: absolute; right: 18%; top: 22%; width: 90px; overflow: visible; }
+.note { animation: float-note 3.2s ease-in-out infinite; }
+.note:nth-child(2) { animation-delay: -1s; }
+.diya {
+  width: 18px;
+  height: 10px;
+  border-radius: 0 0 12px 12px;
+  background: var(--gold);
+  position: relative;
+  align-self: flex-end;
+  margin-bottom: 18px;
+}
+.diya:before {
+  content: "";
+  position: absolute;
+  left: 5px;
+  bottom: 8px;
+  width: 8px;
+  height: 14px;
+  border-radius: 50% 50% 50% 50%;
+  background: radial-gradient(circle, #fff6d0, var(--orange) 70%, transparent 72%);
+  animation: flicker 1.25s ease-in-out infinite;
+}
+
+.board {
+  position: absolute;
+  top: 15%;
+  right: 8%;
+  width: min(280px, 30vw);
+  padding: 0.9rem 1rem 0.8rem;
+  text-align: left;
+  background: var(--forest);
+  color: var(--cloud);
+  border: 3px solid var(--gold);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+.board span {
+  display: block;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-size: 0.66rem;
+  color: var(--gold);
+}
+.board strong {
+  display: block;
+  margin-top: 0.2rem;
+  font-family: var(--font-serif);
+  font-size: 1.7rem;
+  font-weight: 400;
+}
+.halt.is-current .board { box-shadow: 0 0 0 4px rgba(196, 163, 106, 0.35), 0 12px 30px rgba(0, 0, 0, 0.18); }

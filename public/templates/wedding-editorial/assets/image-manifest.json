@@ -1,0 +1,122 @@
+{
+  "note": "Stand-in photographs from the licensed set already used in this project. They are not pictures of the sample couple. Replace paths in config.js with the couple's own files. couple.jpg is used three times on purpose: the cover, a cropped groom frame (the set has no separate groom portrait), and the closing page. No other file is repeated. No video file is included.",
+  "images": [
+    {
+      "file": "couple.jpg",
+      "purpose": "Cover, cropped groom frame, closing page",
+      "width": 1600,
+      "height": 2400,
+      "source": "Pexels 34603145 — Fliqa India",
+      "license": "Pexels Licence",
+      "alt": "Bride in a red and gold lehenga beside a groom in an ivory sherwani"
+    },
+    {
+      "file": "bride-veil.jpg",
+      "purpose": "Couple section, oversized portrait",
+      "width": 1600,
+      "height": 2400,
+      "source": "Pexels 29160903 — Aayan Garg",
+      "license": "Pexels Licence",
+      "alt": "A bride beneath a red dupatta scattered with small mirrors"
+    },
+    {
+      "file": "bride-jewels.jpg",
+      "purpose": "Couple section, detail portrait",
+      "width": 1600,
+      "height": 1066,
+      "source": "Pexels 38578964 — Gaurav Vishwakarma",
+      "license": "Pexels Licence",
+      "alt": "Close portrait of a bride in red, with polki jewellery and mehndi"
+    },
+    {
+      "file": "dancers.jpg",
+      "purpose": "Story, how we met",
+      "width": 1600,
+      "height": 2000,
+      "source": "Pexels 27677328 — Ayush Singh Thakur",
+      "license": "Pexels Licence",
+      "alt": "Folk dancers and a drummer in a Jaipur courtyard"
+    },
+    {
+      "file": "ritual-hands.jpg",
+      "purpose": "Editor's letter",
+      "width": 1600,
+      "height": 1066,
+      "source": "Pexels 38380928",
+      "license": "Pexels Licence",
+      "alt": "Mehndi-covered hands during a wedding ritual"
+    },
+    {
+      "file": "hawa-mahal.jpg",
+      "purpose": "Story, first date",
+      "width": 1600,
+      "height": 1066,
+      "source": "Unsplash photo-1477587458883",
+      "license": "Unsplash Licence",
+      "alt": "Hawa Mahal, the Palace of Winds, in Jaipur"
+    },
+    {
+      "file": "mehendi-lawn.jpg",
+      "purpose": "Story, the proposal",
+      "width": 1600,
+      "height": 1068,
+      "source": "Pexels 12343967 — Santosh Bhagat",
+      "license": "Pexels Licence",
+      "alt": "An outdoor celebration seating with marigold garlands"
+    },
+    {
+      "file": "pheras.jpg",
+      "purpose": "Story, the journey",
+      "width": 1600,
+      "height": 2400,
+      "source": "Pexels 38656703 — Solon Das",
+      "license": "Pexels Licence",
+      "alt": "A bride and groom beside the wedding fire, with family around them"
+    },
+    {
+      "file": "haldi.jpg",
+      "purpose": "Gallery",
+      "width": 1600,
+      "height": 1065,
+      "source": "Pexels 35508972 — Aalap Creation",
+      "license": "Pexels Licence",
+      "alt": "Haldi ceremony in front of a wall of marigold garlands"
+    },
+    {
+      "file": "palace.jpg",
+      "purpose": "Gallery, opening photograph",
+      "width": 1600,
+      "height": 1067,
+      "source": "Pexels 33485965",
+      "license": "Pexels Licence",
+      "alt": "A palace courtyard dressed with a floral wedding mandap"
+    },
+    {
+      "file": "nahargarh.jpg",
+      "purpose": "Gallery, tall frame",
+      "width": 1600,
+      "height": 2400,
+      "source": "Pexels 3581368",
+      "license": "Pexels Licence",
+      "alt": "A hill fort looking over the city of Jaipur"
+    },
+    {
+      "file": "mehndi-hands.jpg",
+      "purpose": "Gallery",
+      "width": 1600,
+      "height": 1062,
+      "source": "Unsplash photo-1597157639073",
+      "license": "Unsplash Licence",
+      "alt": "The couple's hands, decorated with henna, bangles, and a wedding ring"
+    },
+    {
+      "file": "amber-fort.jpg",
+      "purpose": "Venue",
+      "width": 1600,
+      "height": 2846,
+      "source": "Unsplash photo-1599661046289",
+      "license": "Unsplash Licence",
+      "alt": "Amber Fort rising above the water in Amer, Jaipur"
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kailash Vivaah</title>
+  <meta name="description" content="A celestial Himalayan wedding invitation.">
+  <meta name="theme-color" content="#081426">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&amp;family=Outfit:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/chapters.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>
+    try {
+      if (sessionStorage.getItem("kailash-vivaah-opened") === "1") {
+        document.documentElement.classList.add("is-returning");
+      } else {
+        document.documentElement.classList.add("is-sealed");
+      }
+    } catch (error) {
+      document.documentElement.classList.add("is-sealed");
+    }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#welcome">Skip to the invitation</a>
+  <div id="live-region" class="visually-hidden" aria-live="polite"></div>
+
+  <div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+    <div class="sky" id="gate-stars"></div>
+    <div class="ridge" aria-hidden="true">
+      <img class="ridge__far" src="assets/mountains/far.svg" alt="">
+      <img class="ridge__mid" src="assets/mountains/mid.svg" alt="">
+      <img class="ridge__near" src="assets/mountains/near.svg" alt="">
+    </div>
+    <div class="torana" id="torana">
+      <img class="lintel" src="assets/decorations/lintel.svg" alt="">
+      <div class="bells" aria-hidden="true">
+        <img src="assets/decorations/bell.svg" alt="" style="left:8%">
+        <img src="assets/decorations/bell.svg" alt="" style="left:18%;animation-delay:.4s">
+        <img src="assets/decorations/bell.svg" alt="" style="right:18%;animation-delay:.2s">
+        <img src="assets/decorations/bell.svg" alt="" style="right:8%;animation-delay:.6s">
+      </div>
+      <div class="doorway">
+        <div class="glow" aria-hidden="true"></div>
+        <div class="door door--left"><img src="assets/decorations/door.svg" alt=""></div>
+        <div class="door door--right"><img src="assets/decorations/door.svg" alt=""></div>
+      </div>
+    </div>
+    <div class="plaque">
+      <p class="invoke" data-bind="invocation"></p>
+      <p class="plaque__line" data-bind="invitationMessage"></p>
+      <h1 id="gate-title"><span data-bind="brideName"></span> <em>&amp;</em> <span data-bind="groomName"></span></h1>
+      <p class="plaque__request" data-bind="requestLine"></p>
+      <p class="plaque__request" data-bind="celebrationLine"></p>
+      <time id="gate-date"></time>
+      <button class="btn" id="open-invitation" type="button">Open invitation</button>
+    </div>
+    <noscript>
+      <p class="noscript">JavaScript is required to open the gate. The celebration is set for 15 February 2027 at Kailash Courtyard, Mukteshwar.</p>
+    </noscript>
+  </div>
+
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div id="gold-burst" class="gold-burst" aria-hidden="true"></div>
+
+  <div id="chrome">
+    <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+    <header class="nav">
+      <a class="brand" href="#welcome">K <em>&amp;</em> V</a>
+      <p class="nav__here" id="nav-here">Home</p>
+      <nav class="nav__links" id="nav-links" aria-label="Invitation"></nav>
+      <div class="nav__actions">
+        <button class="music-toggle" id="music-toggle" type="button" aria-pressed="false">
+          <i aria-hidden="true"></i>
+          <span id="music-label">Play music</span>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      </div>
+    </header>
+    <div class="menu" id="menu" hidden>
+      <button class="menu__close" id="menu-close" type="button">Close</button>
+      <ol class="menu__list" id="menu-list"></ol>
+    </div>
+  </div>
+
+  <main id="site">
+    <section class="chapter chapter--welcome" id="welcome" data-chapter="Home">
+      <div class="sky sky--welcome" id="welcome-stars"></div>
+      <div class="ridge ridge--welcome" aria-hidden="true">
+        <img data-depth="0.08" src="assets/mountains/far.svg" alt="">
+        <img data-depth="0.16" src="assets/mountains/mid.svg" alt="">
+        <img data-depth="0.28" src="assets/mountains/near.svg" alt="">
+      </div>
+      <div class="frame reveal">
+        <p class="kicker" data-bind="chapters.welcome.kicker"></p>
+        <h2 class="names" id="welcome-title" tabindex="-1"><span data-bind="brideName"></span> <em>&amp;</em> <span data-bind="groomName"></span></h2>
+        <p class="lede" data-bind="chapters.welcome.title"></p>
+        <time id="welcome-date"></time>
+        <p class="place" data-bind="venue.name"></p>
+      </div>
+    </section>
+
+    <section class="chapter chapter--blessings" id="blessings" data-chapter="Blessings">
+      <img class="mandala" src="assets/decorations/mandala.svg" alt="">
+      <div class="wrap reveal">
+        <p class="kicker" data-bind="chapters.blessings.kicker"></p>
+        <h2 data-bind="chapters.blessings.title"></h2>
+        <p class="invoke" data-bind="invocation"></p>
+        <p class="blessing" data-bind="blessing"></p>
+        <p class="blessing__note" data-bind="blessingNote"></p>
+      </div>
+      <div class="diya" aria-hidden="true">
+        <span class="flame"></span>
+        <span class="diya__bowl"></span>
+      </div>
+    </section>
+
+    <section class="chapter chapter--story" id="story" data-chapter="Our Story">
+      <div class="wrap">
+        <p class="kicker reveal" data-bind="chapters.story.kicker"></p>
+        <h2 class="reveal" data-bind="chapters.story.title"></h2>
+        <div class="story-grid">
+          <div class="story-copy reveal">
+            <p data-bind="story.intro"></p>
+            <p data-bind="story.body"></p>
+            <p data-bind="story.close"></p>
+          </div>
+          <figure class="portrait reveal" id="story-portrait"></figure>
+        </div>
+        <ol class="timeline" id="story-timeline"></ol>
+      </div>
+    </section>
+
+    <section class="chapter chapter--families" id="families" data-chapter="Families">
+      <div class="wrap">
+        <p class="kicker reveal" data-bind="chapters.families.kicker"></p>
+        <h2 class="reveal" data-bind="chapters.families.title"></h2>
+        <div class="family-grid" id="family-grid"></div>
+      </div>
+    </section>
+
+    <section class="chapter chapter--rites" id="ceremonies" data-chapter="Ceremonies">
+      <div class="wrap">
+        <p class="kicker reveal" data-bind="chapters.ceremonies.kicker"></p>
+        <h2 class="reveal" data-bind="chapters.ceremonies.title"></h2>
+      </div>
+      <div id="event-list"></div>
+    </section>
+
+    <section class="chapter chapter--vows" id="rituals" data-chapter="Sacred Rituals">
+      <div class="wrap">
+        <p class="kicker reveal" data-bind="chapters.rituals.kicker"></p>
+        <h2 class="reveal" data-bind="chapters.rituals.title"></h2>
+        <div class="vow-list" id="ritual-list"></div>
+      </div>
+    </section>
+
+    <section class="chapter chapter--date" id="save-the-date" data-chapter="Save the Date">
+      <div class="wrap date-board reveal">
+        <p class="kicker" data-bind="chapters.date.kicker"></p>
+        <h2 data-bind="chapters.date.title"></h2>
+        <p class="date-board__day" id="big-day" aria-hidden="true"></p>
+        <time id="formal-date"></time>
+        <div class="countdown" id="countdown" aria-hidden="true">
+          <span><b id="count-days">00</b><small>Days</small></span>
+          <span><b id="count-hours">00</b><small>Hours</small></span>
+          <span><b id="count-minutes">00</b><small>Minutes</small></span>
+          <span><b id="count-seconds">00</b><small>Seconds</small></span>
+        </div>
+        <p id="countdown-note" hidden></p>
+        <a class="btn" id="calendar-link" href="#">Add to your calendar</a>
+      </div>
+    </section>
+
+    <section class="chapter chapter--gallery" id="gallery" data-chapter="Gallery">
+      <div class="wrap">
+        <p class="kicker reveal" data-bind="chapters.gallery.kicker"></p>
+        <h2 class="reveal" data-bind="chapters.gallery.title"></h2>
+        <div class="slider-wrap">
+          <button class="slider-btn slider-btn--prev" id="gallery-prev" type="button" aria-label="Previous photograph"></button>
+          <div class="slider" id="gallery-track" tabindex="0" aria-label="Wedding photographs"></div>
+          <button class="slider-btn slider-btn--next" id="gallery-next" type="button" aria-label="Next photograph"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter chapter--film" id="memories" data-chapter="Memories">
+      <div class="wrap">
+        <p class="kicker reveal" data-bind="chapters.memories.kicker"></p>
+        <h2 class="reveal" data-bind="chapters.memories.title"></h2>
+        <p class="lede reveal" data-bind="memories.lead"></p>
+        <div class="film" id="film-frame">
+          <button class="film__play" id="film-play" type="button">Play the film</button>
+        </div>
+        <div class="film-strip" id="memory-strip"></div>
+      </div>
+    </section>
+
+    <section class="chapter chapter--venue" id="venue" data-chapter="Venue">
+      <div class="wrap venue-grid">
+        <figure class="venue-photo reveal" id="venue-photo"></figure>
+        <div class="reveal">
+          <p class="kicker" data-bind="chapters.venue.kicker"></p>
+          <h2 data-bind="chapters.venue.title"></h2>
+          <h3 data-bind="venue.name"></h3>
+          <p data-bind="venue.place"></p>
+          <address id="venue-address" data-bind="venue.address"></address>
+          <p data-bind="venue.note"></p>
+          <time id="venue-when"></time>
+          <div class="actions">
+            <a class="btn" id="directions-link" href="#">Get directions</a>
+          </div>
+        </div>
+      </div>
+      <div class="map-wrap">
+        <iframe id="map-frame" title="Map of the wedding venue" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+
+    <section class="chapter chapter--stay" id="stay" data-chapter="Stay">
+      <div class="wrap">
+        <p class="kicker reveal" data-bind="chapters.stay.kicker"></p>
+        <h2 class="reveal" data-bind="chapters.stay.title"></h2>
+        <div class="stay-list" id="stay-list"></div>
+      </div>
+    </section>
+
+    <section class="chapter chapter--rsvp" id="rsvp" data-chapter="RSVP">
+      <div class="wrap rsvp-layout">
+        <div class="reveal">
+          <p class="kicker" data-bind="chapters.rsvp.kicker"></p>
+          <h2 data-bind="chapters.rsvp.title"></h2>
+          <p class="lede">Tell us whether the road will bring you up to the ridge.</p>
+        </div>
+        <form class="rsvp-card reveal" id="rsvp-form" novalidate>
+          <label class="field">Guest name
+            <input name="guestName" autocomplete="name" required>
+            <span class="field__error" data-error-for="guestName"></span>
+          </label>
+          <label class="field">Phone number
+            <input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+91 98765 43210" required>
+            <span class="field__error" data-error-for="phone"></span>
+          </label>
+          <fieldset class="field field--full">
+            <legend>Attendance</legend>
+            <label class="choice"><input type="radio" name="attendance" value="yes" required> Attending</label>
+            <label class="choice"><input type="radio" name="attendance" value="maybe"> Maybe attending</label>
+            <label class="choice"><input type="radio" name="attendance" value="no"> Not attending</label>
+            <span class="field__error" data-error-for="attendance"></span>
+          </fieldset>
+          <label class="field">Number of guests
+            <input name="guests" type="number" min="0" max="10" value="1">
+            <span class="field__error" data-error-for="guests"></span>
+          </label>
+          <label class="field">Selected ceremony
+            <select name="ceremony" id="ceremony-select">
+              <option value="">Choose one</option>
+            </select>
+            <span class="field__error" data-error-for="ceremony"></span>
+          </label>
+          <label class="field field--full">Personal message
+            <textarea name="message" rows="4" maxlength="500"></textarea>
+          </label>
+          <p class="field__error" id="rsvp-error" data-error-for="form"></p>
+          <button class="btn" type="submit">Send your reply</button>
+        </form>
+        <div class="rsvp-success" id="rsvp-success" hidden>
+          <div class="seal" aria-hidden="true"></div>
+          <h3>It is written</h3>
+          <p id="rsvp-success-copy"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="names"><span data-bind="brideName"></span> <em>&amp;</em> <span data-bind="groomName"></span></p>
+    <p data-bind="hashtag"></p>
+    <p id="footer-when"></p>
+    <button class="text-btn" id="replay-entrance" type="button">Replay the entrance</button>
+    <p class="credit">Photographs from Pexels, used as stand-ins until the couple's own pictures are added. Illustrations are original.</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photograph">
+    <button class="lightbox__close" id="lightbox-close" type="button" aria-label="Close gallery"></button>
+    <button class="lightbox__prev" id="lightbox-prev" type="button" aria-label="Previous photograph"></button>
+    <figure class="lightbox__figure">
+      <img id="lightbox-img" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+      <p class="lightbox__count" id="lightbox-count"></p>
+    </figure>
+    <button class="lightbox__next" id="lightbox-next" type="button" aria-label="Next photograph"></button>
+  </div>
+
+  <script src="config.js" defer></script>
+  <script src="js/snowfall.js" defer></script>
+  <script src="js/gate-animation.js" defer></script>
+  <script src="js/mountain-parallax.js" defer></script>
+  <script src="js/chapter-navigation.js" defer></script>
+  <script src="js/wedding-events.js" defer></script>
+  <script src="js/sacred-rituals.js" defer></script>
+  <script src="js/countdown.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+  <script src="js/music.js" defer></script>
+  <script src="js/rsvp.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

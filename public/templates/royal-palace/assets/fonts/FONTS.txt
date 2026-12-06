@@ -1,0 +1,7 @@
+Royal Palace uses three families, loaded from Google Fonts.
+
+Cormorant Garamond — display. Names in headings, dates, and page titles. Weights 500 and 600. Italic 500 for the ampersand.
+Lato — body, labels, buttons, and form fields. Weights 400 and 700. Body size 1rem, line-height 1.65.
+Great Vibes — couple names on the cover, the invitation, and the back cover only. Weight 400. Never used for paragraphs.
+
+Fallbacks: Palatino Linotype, Palatino, Times New Roman, serif. Lato falls back to Segoe UI, sans-serif.

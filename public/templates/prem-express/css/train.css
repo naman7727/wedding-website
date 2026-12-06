@@ -1,0 +1,35 @@
+.train {
+  position: absolute;
+  z-index: 4;
+  left: 4%;
+  bottom: 8px;
+  width: min(680px, 62vw);
+  pointer-events: none;
+}
+.train__body { position: relative; }
+.train-svg { width: 100%; height: auto; display: block; overflow: visible; }
+.wheel { transform-box: fill-box; transform-origin: center; }
+.train.is-rolling .wheel { animation: roll var(--spin, 0.55s) linear infinite; }
+.train.is-idle .train__body { animation: bob 2.8s ease-in-out infinite; }
+.headlamp { transform-box: fill-box; transform-origin: center; }
+.train.is-whistling .headlamp { animation: flash 180ms linear 3; }
+.coach-hit {
+  pointer-events: auto;
+  position: absolute;
+  left: 34%;
+  top: 8%;
+  transform: translateX(-50%);
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  min-height: 36px;
+  padding: 0.35rem 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.66rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+#platform .train { z-index: 6; left: 28%; bottom: 8px; width: min(640px, 52vw); }
+#platform.is-boarding .train.is-rolling .wheel { animation-duration: 0.28s; }

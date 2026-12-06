@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <g stroke="#C49A4A" stroke-width="1.4">
+    <circle cx="200" cy="200" r="28"/>
+    <circle cx="200" cy="200" r="58"/>
+    <circle cx="200" cy="200" r="96"/>
+    <circle cx="200" cy="200" r="138"/>
+    <circle cx="200" cy="200" r="176"/>
+  </g>
+  <g stroke="#E5CD91" stroke-width="1.2" fill="none">
+    <ellipse cx="200" cy="78" rx="14" ry="32" transform="rotate(0 200 200)"/>
+    <ellipse cx="200" cy="78" rx="14" ry="32" transform="rotate(30 200 200)"/>
+    <ellipse cx="200" cy="78" rx="14" ry="32" transform="rotate(60 200 200)"/>
+    <ellipse cx="200" cy="78" rx="14" ry="32" transform="rotate(90 200 200)"/>
+    <ellipse cx="200" cy="78" rx="14" ry="32" transform="rotate(120 200 200)"/>
+    <ellipse cx="200" cy="78" rx="14" ry="32" transform="rotate(150 200 200)"/>
+    <ellipse cx="200" cy="78" rx="14" ry="32" transform="rotate(180 200 200)"/>
+    <ellipse cx="200" cy="78" rx="14" ry="32" transform="rotate(210 200 200)"/>
+    <ellipse cx="200" cy="78" rx="14" ry="32" transform="rotate(240 200 200)"/>
+    <ellipse cx="200" cy="78" rx="14" ry="32" transform="rotate(270 200 200)"/>
+    <ellipse cx="200" cy="78" rx="14" ry="32" transform="rotate(300 200 200)"/>
+    <ellipse cx="200" cy="78" rx="14" ry="32" transform="rotate(330 200 200)"/>
+  </g>
+  <g stroke="#C49A4A" stroke-width="1.2" fill="none">
+    <path d="M200 48 L208 70 L200 64 L192 70 Z" transform="rotate(0 200 200)"/>
+    <path d="M200 48 L208 70 L200 64 L192 70 Z" transform="rotate(45 200 200)"/>
+    <path d="M200 48 L208 70 L200 64 L192 70 Z" transform="rotate(90 200 200)"/>
+    <path d="M200 48 L208 70 L200 64 L192 70 Z" transform="rotate(135 200 200)"/>
+    <path d="M200 48 L208 70 L200 64 L192 70 Z" transform="rotate(180 200 200)"/>
+    <path d="M200 48 L208 70 L200 64 L192 70 Z" transform="rotate(225 200 200)"/>
+    <path d="M200 48 L208 70 L200 64 L192 70 Z" transform="rotate(270 200 200)"/>
+    <path d="M200 48 L208 70 L200 64 L192 70 Z" transform="rotate(315 200 200)"/>
+  </g>
+  <circle cx="200" cy="200" r="10" fill="#E5CD91"/>
+</svg>

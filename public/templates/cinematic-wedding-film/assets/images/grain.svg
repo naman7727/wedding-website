@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140">
+  <g fill="#ffffff">
+    <circle cx="6" cy="12" r="0.5" opacity="0.45"/>
+    <circle cx="28" cy="8" r="0.4" opacity="0.3"/>
+    <circle cx="52" cy="18" r="0.6" opacity="0.4"/>
+    <circle cx="80" cy="6" r="0.4" opacity="0.35"/>
+    <circle cx="112" cy="16" r="0.5" opacity="0.4"/>
+    <circle cx="18" cy="36" r="0.4" opacity="0.3"/>
+    <circle cx="44" cy="42" r="0.5" opacity="0.45"/>
+    <circle cx="70" cy="34" r="0.4" opacity="0.25"/>
+    <circle cx="98" cy="40" r="0.6" opacity="0.35"/>
+    <circle cx="126" cy="32" r="0.4" opacity="0.4"/>
+    <circle cx="10" cy="64" r="0.5" opacity="0.3"/>
+    <circle cx="36" cy="70" r="0.4" opacity="0.45"/>
+    <circle cx="62" cy="58" r="0.5" opacity="0.3"/>
+    <circle cx="90" cy="66" r="0.4" opacity="0.4"/>
+    <circle cx="118" cy="60" r="0.5" opacity="0.25"/>
+    <circle cx="22" cy="92" r="0.4" opacity="0.4"/>
+    <circle cx="48" cy="98" r="0.6" opacity="0.3"/>
+    <circle cx="76" cy="88" r="0.4" opacity="0.45"/>
+    <circle cx="104" cy="96" r="0.5" opacity="0.3"/>
+    <circle cx="132" cy="86" r="0.4" opacity="0.35"/>
+    <circle cx="14" cy="120" r="0.5" opacity="0.3"/>
+    <circle cx="40" cy="128" r="0.4" opacity="0.4"/>
+    <circle cx="68" cy="118" r="0.5" opacity="0.25"/>
+    <circle cx="96" cy="126" r="0.4" opacity="0.45"/>
+    <circle cx="122" cy="114" r="0.5" opacity="0.3"/>
+  </g>
+</svg>

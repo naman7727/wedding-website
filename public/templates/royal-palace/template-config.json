@@ -1,0 +1,42 @@
+{
+  "id": "royal-palace",
+  "name": "Royal Palace",
+  "category": "Luxury Indian Wedding Invitation",
+  "description": "A closed hardcover invitation that opens into a two-page book with realistic page turns.",
+  "preview": "templates/royal-palace/index.html",
+  "thumbnail": "templates/royal-palace/assets/thumbnail.svg",
+  "entry": "index.html",
+  "dataFile": "config.js",
+  "dataExport": "weddingData",
+  "rsvp": {
+    "endpointField": "rsvpEndpoint",
+    "method": "POST",
+    "contentType": "application/json",
+    "localStorageKey": "royal-palace-rsvp",
+    "fields": ["name", "email", "phone", "attendees", "attendance", "message"]
+  },
+  "fields": [
+    "brideName",
+    "groomName",
+    "brideFullName",
+    "groomFullName",
+    "weddingDate",
+    "venue",
+    "venueAddress",
+    "mapQuery",
+    "invitationMessage",
+    "invitationSubtitle",
+    "card",
+    "closingNote",
+    "story",
+    "moments",
+    "events",
+    "families",
+    "images",
+    "gallery",
+    "musicUrl",
+    "dressCode",
+    "hashtag",
+    "rsvpEndpoint"
+  ]
+}

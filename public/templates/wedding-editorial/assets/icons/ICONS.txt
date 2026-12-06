@@ -1,0 +1,1 @@
+Navigation marks are drawn in CSS. This folder is reserved for any icons added later.

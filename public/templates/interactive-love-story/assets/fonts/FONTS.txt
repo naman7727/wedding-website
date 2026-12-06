@@ -1,0 +1,1 @@
+Cormorant Garamond, Nunito Sans, and Caveat are loaded from Google Fonts in index.html. No font files are vendored here.
