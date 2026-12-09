@@ -1,0 +1,20 @@
+{
+  "name": "Naman weds Aaradhya",
+  "short_name": "N & A",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#140812",
+  "theme_color": "#4A1026",
+  "icons": [
+    {
+      "src": "/templates/royal-wedding/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/templates/royal-wedding/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
