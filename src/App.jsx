@@ -131,7 +131,35 @@ function App() {
           <div className="hero"><div><div className="eyebrow">YOUR WEDDING WEBSITE</div><h1>Build something <i>worth remembering.</i></h1><p>Choose a beautiful wedding template, make it yours, and share your story with every guest.</p></div><div className="hero-shape"><div className="shape-card shape-one"></div><div className="shape-card shape-two">N</div><div className="shape-card shape-three"></div></div></div>
           <div className="toolbar"><div className="search-box"><Icon name="search" /><input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search templates" /></div><div className="filter-list">{categories.map((item) => <button className={category === item ? 'filter active-filter' : 'filter'} onClick={() => setCategory(item)} key={item}>{item}</button>)}</div><button className="sort">Featured <Icon name="chevron" /></button></div>
           <div className="section-heading"><div><h2>Explore templates <span>{filtered.length}</span></h2><p>A flexible foundation for your next chapter.</p></div><button className="view-all">View all <Icon name="arrow" /></button></div>
-          <div className="template-grid" id="wedding-templates">{filtered.map((template) => <article className="template-card" key={template.id}><div className="template-preview"><iframe className="template-image" src={template.previewUrl || `/templates/${template.id}/index.html`} title={`${template.name} template preview`} loading="lazy" /><div className="preview-overlay"><button onClick={() => window.open(template.previewUrl || `/templates/${template.id}/index.html`, '_blank')}><Icon name="external" /> Preview</button></div></div><div className="card-body"><div><h3>{template.name}</h3><span className="category-pill">{template.category}</span></div><p>{template.description}</p><div className="card-footer"><div className="card-details"><strong className="template-price">{templatePrice}</strong><span>{template.stats}</span></div><button className="use-button" onClick={() => openForm(template)}>Use template <Icon name="arrow" /></button></div></div></article>)}</div>
+          <div className="template-grid" id="wedding-templates">
+            {filtered.map((template, index) => {
+              const previewUrl = template.previewUrl || `/templates/${template.id}/index.html`
+              return (
+                <article className="template-card" key={template.id}>
+                  <a className="template-preview" href={previewUrl} target="_blank" rel="noopener noreferrer" aria-label={`Preview ${template.name} (opens in a new tab)`}>
+                    <img
+                      className="template-image"
+                      src={`/template-screenshots/${template.id}.webp`}
+                      alt=""
+                      width={960}
+                      height={540}
+                      loading={index < 3 ? 'eager' : 'lazy'}
+                      decoding="async"
+                    />
+                    <span className="preview-label"><Icon name="external" /> Preview</span>
+                  </a>
+                  <div className="card-body">
+                    <div><h3>{template.name}</h3><span className="category-pill">{template.category}</span></div>
+                    <p>{template.description}</p>
+                    <div className="card-footer">
+                      <div className="card-details"><strong className="template-price">{templatePrice}</strong><span>{template.stats}</span></div>
+                      <button className="use-button" onClick={() => openForm(template)}>Use template <Icon name="arrow" /></button>
+                    </div>
+                  </div>
+                </article>
+              )
+            })}
+          </div>
           {filtered.length === 0 && <div className="empty">No templates match your search.</div>}
           <div className="load-more"><span>Showing {filtered.length} of {templates.length} templates</span><button>Load more <Icon name="plus" /></button></div>
         </section> : active === 'Bandwidth calculator' ? <Calculator calc={calc} updateCalc={updateCalc} totalKb={totalKb} visitorKb={visitorKb} monthlyGb={monthlyGb} usedPercent={usedPercent} /> : <Monitor active={active} />}
