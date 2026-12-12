@@ -10,3 +10,14 @@
 @media(max-width:620px){.site-navbar{height:auto;min-height:70px;flex-wrap:wrap;padding:14px 18px;gap:14px}.top-nav{order:3;flex-basis:100%;height:38px;overflow-x:auto}.top-nav-item{font-size:10px;padding-inline:8px}.brand{margin-right:auto}.navbar-actions{gap:7px}.navbar-actions .icon-button{display:none}}
 .wedding-cta{display:flex;align-items:center;justify-content:space-between;gap:30px;background:#eee3dc;border-radius:8px;padding:34px 40px;margin-bottom:42px;overflow:hidden}.wedding-cta h2{max-width:620px;font-size:32px;line-height:1.12;letter-spacing:-1px;font-weight:500;margin:0 0 10px}.wedding-cta h2 i{font-family:'Playfair Display',serif;font-weight:500}.wedding-cta p{max-width:520px;color:#777a78;font-size:13px;line-height:1.6;margin:0 0 20px}.wedding-cta .primary-button{display:inline-flex}.wedding-cta-badge{width:125px;height:125px;flex:0 0 auto;border:1px solid #c9aaa0;border-radius:50%;display:grid;place-content:center;text-align:center;color:#8f5d53;transform:rotate(8deg)}.wedding-cta-badge strong{font:48px 'Playfair Display';line-height:.9}.wedding-cta-badge span{font:8px 'DM Mono';letter-spacing:1px;line-height:1.4;margin-top:8px}@media(max-width:620px){.wedding-cta{align-items:flex-start;padding:28px 24px}.wedding-cta h2{font-size:27px}.wedding-cta-badge{width:90px;height:90px}.wedding-cta-badge strong{font-size:34px}.wedding-cta-badge span{font-size:7px}}
 .selected-files{display:block;margin-top:8px;color:var(--muted);font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+
+.card-details {
+  display: grid;
+  gap: 4px;
+  padding-right: 8px;
+}
+
+.template-price {
+  color: #343735;
+  font: 700 16px 'DM Sans', sans-serif;
+}

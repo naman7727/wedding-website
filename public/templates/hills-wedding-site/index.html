@@ -1,0 +1,1196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naman & Aaradhya — A Wedding in the Hills</title>
+<meta name="claude:search" content="A cinematic Himalayan hill-station wedding website in chapters: a sunrise opening over layered peaks, the couple, families, story, the hills, haldi, mehendi, a bonfire sangeet, the pheras, an interactive mandap, reception, travel tips, gallery and RSVP. Pine green, snow white, misty blue and marigold, with falling snow, drifting mist and real wedding photographs. Also called a mountain destination wedding invitation or shaadi microsite.">
+<meta name="description" content="Naman & Aaradhya invite you to their wedding in the hills of Mussoorie, February 2027.">
+<meta name="theme-color" content="#1F3A33">
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cinzel:wght@400;500&family=Pinyon+Script&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<style>
+/* VOICE: hushed, crisp, romantic — a wedding letter written at a hill-station window at dawn.
+   IDEA: a film that climbs a mountain: night → sunrise → mist → bonfire → lanterns; each chapter a new altitude.
+   PICTURE: real wedding photographs framed by layered peaks, deodar pines, drifting mist and falling snow.
+   COLOUR+TYPE: pine green, snow white, mist blue, slate night; marigold and rhododendron red as the warmth; Cormorant + Pinyon Script names + Cinzel numerals over DM Sans.
+   LAYOUT: full-bleed chapters with a numbered chapter rail; content ≤1240px. */
+:root{color-scheme:light;--pine:#1F3A33;--pine2:#2E5249;--slate:#14202B;--snow:#F7F5F0;--mist:#DCE4E6;--mist2:#9FB3BB;--sky:#C9D6E0;--sun:#F2B880;--mari:#E9A23B;--rhodo:#B3263E;--gold:#C6A15B;--wood:#5A3E2B;--ink:#1E2629;--soft:#56646A;
+--serif:"Cormorant Garamond",Georgia,serif;--script:"Pinyon Script","Cormorant Garamond",cursive;--cin:"Cinzel",Georgia,serif;--sans:"DM Sans",system-ui,sans-serif;--deva:"Tiro Devanagari Hindi",serif;
+--art:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' preserveAspectRatio='xMidYMax slice'%3E%3Cpath d='M0 190 L60 140 L110 170 L170 95 L230 160 L290 110 L350 150 L400 120 V300 H0Z' fill='%23fff' fill-opacity='.10'/%3E%3Cpath d='M160 104 L170 95 L182 108 L172 104Z M282 118 L290 110 L300 120 L291 116Z' fill='%23fff' fill-opacity='.5'/%3E%3Cpath d='M0 235 L80 195 L150 225 L230 185 L300 225 L400 195 V300 H0Z' fill='%23fff' fill-opacity='.14'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px;overflow-x:clip}
+body{margin:0;background:var(--snow);color:var(--ink);font:300 16.5px/1.7 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+body.is-opening{overflow:hidden}
+h1,h2,h3{font-weight:500;margin:0;line-height:1.05;text-wrap:balance}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+img{display:block;max-width:100%}
+[hidden]{display:none!important}
+.ch{position:relative;padding:clamp(72px,10vw,140px) max(5vw,18px)}
+.wrap{max-width:1240px;margin:0 auto;position:relative}
+.num{display:flex;align-items:center;gap:12px;font:500 12.5px/1 var(--cin);letter-spacing:.28em;color:var(--pine2);margin:0 0 18px}
+.num::before{content:"";width:30px;height:1px;background:currentColor}
+p.num{max-width:none}
+.dark .num,.num.l{color:var(--sun)}
+.title{font:500 clamp(38px,5.6vw,60px)/1.03 var(--serif);color:var(--pine);margin-bottom:14px}
+.dark .title{color:var(--snow)}
+.sub{font:italic 400 clamp(19px,2vw,22px)/1.5 var(--serif);color:var(--soft)}
+.dark .sub{color:rgba(247,245,240,.75)}
+.script{font-family:var(--script);font-weight:400}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:11px 22px;border-radius:999px;border:1px solid var(--pine);background:var(--pine);color:var(--snow);font:500 14px var(--sans);text-decoration:none;cursor:pointer;transition:transform .3s,background .3s,color .3s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--pine)}
+.btn.ghost:hover{background:var(--pine);color:var(--snow)}
+.dark .btn.ghost,.btn.ghost.l{color:var(--snow);border-color:rgba(247,245,240,.6)}
+.dark .btn.ghost:hover,.btn.ghost.l:hover{background:var(--snow);color:var(--pine)}
+.btn.warm{background:var(--mari);border-color:var(--mari);color:#2a1a05}
+.btn.sm{min-height:44px;padding:8px 16px;font-size:13.5px}
+:focus-visible{outline:2px solid var(--mari);outline-offset:3px}
+/* photos: real photographs, with an illustrated mountain fallback underneath */
+.ph{position:relative;margin:0;overflow:hidden;background:var(--art) bottom/100% auto no-repeat,linear-gradient(170deg,#55716f,#1F3A33);border-radius:3px}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease,transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.ph img.ok{opacity:1}
+.cr{position:absolute;right:8px;bottom:6px;z-index:2;font:400 11px var(--sans);color:rgba(255,255,255,.85);text-shadow:0 1px 3px rgba(0,0,0,.6);max-width:90%;text-align:right}
+.cr a{text-decoration:none}
+.meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px;margin:26px 0 22px;padding:20px 0;border-top:1px solid rgba(31,58,51,.2);border-bottom:1px solid rgba(31,58,51,.2)}
+.dark .meta{border-color:rgba(247,245,240,.2)}
+.meta dt{font:500 11.5px var(--cin);letter-spacing:.22em;color:var(--pine2);margin-bottom:2px}
+.dark .meta dt{color:var(--sun)}
+.meta dd{margin:0;font:500 19px/1.35 var(--serif)}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.js .rv{opacity:0;transform:translateY(34px)}
+.rv.in{opacity:1!important;transform:none!important;transition:opacity 1.1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
+@media (max-width:600px){.meta{grid-template-columns:1fr}}
+</style>
+</head>
+<body class="is-opening">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="pine" viewBox="0 0 40 100"><path d="M20 0L33 28H26L37 52H28L40 80H23V100H17V80H0L12 52H3L14 28H7Z"/></symbol>
+ <symbol id="flake" viewBox="0 0 20 20"><path d="M10 1v18M2.2 5.5l15.6 9M2.2 14.5l15.6-9M10 4l-2-2M10 4l2-2M10 16l-2 2M10 16l2 2" stroke="currentColor" stroke-width="1.2" fill="none" stroke-linecap="round"/></symbol>
+ <symbol id="ridge" viewBox="0 0 1440 400" preserveAspectRatio="none"><path d="M0 220L120 150L220 190L330 90L430 160L530 60L630 140L720 100L800 30L890 110L990 70L1090 150L1190 90L1300 170L1440 110V400H0Z"/></symbol>
+</svg>
+
+<!-- OPENING: night → sunrise over the peaks → mist parts → enter -->
+<style>
+.opening{position:fixed;inset:0;z-index:100;overflow:hidden;background:#0d1621;color:var(--snow);display:grid;place-items:center;text-align:center}
+.opening.gone{display:none}
+.op-dawn{position:absolute;inset:0;background:linear-gradient(180deg,#2a3f63 0%,#c98b8b 45%,#f2b880 62%,#f7dcb5 75%)}
+.op-stars{position:absolute;inset:0 0 40%;background-image:radial-gradient(1.4px 1.4px at 10% 20%,#fff,transparent),radial-gradient(1px 1px at 30% 8%,#fff,transparent),radial-gradient(1.2px 1.2px at 55% 26%,#fff,transparent),radial-gradient(1px 1px at 70% 12%,#fff,transparent),radial-gradient(1.5px 1.5px at 88% 30%,#fff,transparent),radial-gradient(1px 1px at 18% 40%,#fff,transparent),radial-gradient(1.2px 1.2px at 46% 6%,#fff,transparent),radial-gradient(1px 1px at 80% 44%,#fff,transparent)}
+.op-sun{position:absolute;left:50%;top:52%;width:min(34vw,300px);aspect-ratio:1;margin-left:calc(min(34vw,300px)/-2);border-radius:50%;background:radial-gradient(circle,#fff6e0 0,#ffd9a0 40%,rgba(255,190,120,0) 70%)}
+.op-m{position:absolute;left:-2%;right:-2%;bottom:0;width:104%}
+.op-m svg{display:block;width:100%;height:100%}
+.m1{height:50%;color:#b9c9d6}.m2{height:46%;color:#8aa0ae}.m3{height:34%;color:#4e6b6a}.m4{height:22%;color:var(--pine)}
+.op-m svg path{fill:currentColor}
+.m1 .snow{fill:#fff}
+.op-mist{position:absolute;bottom:14%;width:80vw;height:30vh;border-radius:50%;background:radial-gradient(ellipse,rgba(255,255,255,.75),rgba(255,255,255,0) 65%);filter:blur(10px);pointer-events:none}
+.op-mist.a{left:-30vw}.op-mist.b{right:-30vw;bottom:24%}
+.op-copy{position:relative;z-index:3;padding:24px;max-width:760px;margin-top:-16vh}
+.op-bless{font:400 19px var(--deva);color:#fff3dc;margin-bottom:14px}
+.op-dear{font:italic 400 22px var(--serif);margin-bottom:6px}
+.op-t{font:500 13px var(--cin);letter-spacing:.42em;color:#fff3dc}
+.op-names{font:400 clamp(58px,11vw,132px)/1.05 var(--script);color:#fff;text-shadow:0 4px 30px rgba(20,32,43,.35);margin:10px 0 4px}
+.op-names i{font:italic 400 .36em var(--serif);color:#ffe7c2;padding:0 .2em}
+.op-date{font:500 14px var(--cin);letter-spacing:.3em;margin-bottom:30px;color:#fff3dc}
+.op-acts{display:flex;flex-direction:column;align-items:center;gap:10px}
+.op-acts .btn{background:rgba(255,255,255,.92);color:var(--pine);border-color:#fff;min-width:240px}
+.linkbtn{background:none;border:0;color:#fff;font:400 14px var(--sans);text-decoration:underline;text-underline-offset:4px;cursor:pointer;min-height:44px;padding:0 10px}
+.op-skip{position:absolute;right:18px;top:18px;z-index:4}
+@media (max-width:600px){.op-names i{display:block;font-size:.4em;line-height:1.2}.op-copy{margin-top:-22vh}}
+.toran{position:absolute;top:0;left:0;right:0;height:90px;z-index:2;pointer-events:none}
+</style>
+<div class="opening" role="dialog" aria-modal="true" aria-labelledby="opNames">
+ <div class="op-dawn" aria-hidden="true"></div>
+ <div class="op-stars" aria-hidden="true"></div>
+ <div class="op-sun" aria-hidden="true"></div>
+ <div class="op-m m1" aria-hidden="true"><svg viewBox="0 0 1440 400" preserveAspectRatio="none"><path d="M0 220L120 150L220 190L330 90L430 160L530 60L630 140L720 100L800 30L890 110L990 70L1090 150L1190 90L1300 170L1440 110V400H0Z"/><path class="snow" d="M800 30L826 56L812 52L800 62L788 52L776 54ZM530 60L552 82L540 80L530 88L520 80L510 82ZM330 90L348 108L338 106L330 113L322 106L313 108ZM990 70L1008 88L998 86L990 93L982 86L973 88Z"/></svg></div>
+ <div class="op-m m2" aria-hidden="true"><svg viewBox="0 0 1440 400" preserveAspectRatio="none"><path d="M0 200L140 110L260 170L380 80L500 150L640 60L760 140L900 70L1040 150L1180 80L1300 140L1440 90V400H0Z"/></svg></div>
+ <div class="op-mist a" aria-hidden="true"></div><div class="op-mist b" aria-hidden="true"></div>
+ <div class="op-m m3" aria-hidden="true"><svg viewBox="0 0 1440 400" preserveAspectRatio="none"><path d="M0 180Q200 60 380 140T760 120T1120 130T1440 90V400H0Z"/></svg></div>
+ <div class="op-m m4" aria-hidden="true"><svg viewBox="0 0 1440 300" preserveAspectRatio="none" id="opPines"><path d="M0 150Q360 60 720 130T1440 100V300H0Z"/></svg></div>
+ <svg class="toran" id="toran" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"></svg>
+ <div class="op-copy">
+  <div class="op-bless" lang="hi">॥ श्री गणेशाय नमः ॥</div>
+  <p class="op-dear" id="opDear" hidden>Dear <span class="gname"></span>,</p>
+  <div class="op-t">A WEDDING IN THE HILLS</div>
+  <h1 class="op-names" id="opNames">Naman<i>&amp;</i>Aaradhya</h1>
+  <div class="op-date">11 – 13 FEBRUARY 2027 · MUSSOORIE</div>
+  <div class="op-acts">
+   <button class="btn op-enter" data-music="1">Enter with music</button>
+   <button class="linkbtn op-enter" data-music="0">Enter without music</button>
+  </div>
+ </div>
+ <button class="linkbtn op-skip op-enter" data-music="0">Skip intro</button>
+</div>
+
+<!-- chrome: progress, chapter rail, mobile chapters, music, snow -->
+<style>
+.progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:60;pointer-events:none}
+.progress i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--mari),var(--rhodo));transform-origin:left;transform:scaleX(0)}
+.rail{position:fixed;left:18px;top:50%;transform:translateY(-50%);z-index:50}
+.rail ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.rail a{display:flex;align-items:center;gap:10px;text-decoration:none;height:22px;color:var(--pine)}
+.rail a b{width:8px;height:8px;border-radius:50%;border:1px solid currentColor;transition:transform .3s,background .3s}
+.rail a span{font:500 12px var(--sans);opacity:0;transform:translateX(-6px);transition:.3s;white-space:nowrap;background:rgba(247,245,240,.9);padding:2px 8px;border-radius:99px}
+.rail a:hover span,.rail a.on span{opacity:1;transform:none}
+.rail a.on b{background:currentColor;transform:scale(1.3)}
+.rail.dk a{color:var(--snow)}.rail.dk a span{background:rgba(20,32,43,.8)}
+@media (max-width:1100px){.rail{display:none}}
+.fab{position:fixed;z-index:55;bottom:16px;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(31,58,51,.86);color:var(--snow);display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.fab svg{width:20px;height:20px}
+#musicBtn{right:16px}#snowBtn{right:72px}
+.fab[aria-pressed=true]{background:var(--mari);color:#2a1a05;border-color:var(--mari)}
+.chbtn{position:fixed;left:16px;bottom:16px;z-index:55;display:none;align-items:center;gap:8px;min-height:48px;padding:0 18px;border-radius:999px;border:0;background:rgba(31,58,51,.88);color:var(--snow);font:500 14px var(--sans);backdrop-filter:blur(8px);cursor:pointer}
+.chbtn b{font:500 13px var(--cin);color:var(--sun)}
+@media (max-width:1100px){.chbtn{display:flex}}
+.sheet{position:fixed;inset:0;z-index:80;background:rgba(14,22,30,.96);color:var(--snow);display:none;overflow:auto;padding:70px 24px 30px}
+.sheet.open{display:block}
+.sheet ol{list-style:none;padding:0;margin:0 auto;max-width:520px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sheet a{display:block;padding:12px 14px;border:1px solid rgba(255,255,255,.15);border-radius:10px;text-decoration:none;font:500 18px var(--serif)}
+.sheet a small{display:block;font:500 11px var(--cin);letter-spacing:.2em;color:var(--sun)}
+.sheet .x{position:absolute;top:16px;right:16px}
+#snow{position:fixed;inset:0;z-index:40;pointer-events:none;width:100%;height:100%}
+.toast{position:fixed;left:50%;bottom:80px;transform:translate(-50%,20px);z-index:90;background:var(--slate);color:var(--snow);padding:10px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.4s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+<div class="progress" aria-hidden="true"><i id="prog"></i></div>
+<nav class="rail" id="rail" aria-label="Chapters"><ol></ol></nav>
+<button class="chbtn" id="chBtn" aria-controls="sheet" aria-expanded="false"><b id="chNum">01</b><span id="chName">Chapters</span></button>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Chapters"><button class="fab x" id="sheetX" aria-label="Close chapters" style="position:absolute"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg></button><ol></ol></div>
+<button class="fab" id="snowBtn" aria-pressed="true" aria-label="Falling snow on or off"><svg><use href="#flake"/></svg></button>
+<button class="fab" id="musicBtn" aria-pressed="false" aria-label="Play music"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></button>
+<canvas id="snow" aria-hidden="true"></canvas>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<main id="film">
+
+<!-- 01 · SUNRISE BEGINNING -->
+<style>
+.beg{min-height:100svh;display:grid;align-items:end;color:var(--snow);overflow:hidden;padding-bottom:clamp(48px,7vw,90px);background:var(--slate)}
+.beg>.ph{position:absolute;inset:0;border-radius:0}
+.beg .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,32,43,.55),rgba(20,32,43,.05) 35%,rgba(20,32,43,.25) 60%,rgba(20,32,43,.9))}
+.mistband{position:absolute;left:-10%;right:-10%;height:30%;pointer-events:none;background:radial-gradient(ellipse at 30% 50%,rgba(255,255,255,.35),transparent 60%),radial-gradient(ellipse at 75% 60%,rgba(255,255,255,.28),transparent 55%);filter:blur(8px);animation:drift 26s ease-in-out infinite alternate}
+.mistband.b2{animation-duration:34s;animation-direction:alternate-reverse;opacity:.7}
+@keyframes drift{to{transform:translateX(8%)}}
+.birds{position:absolute;top:18%;left:-10%;width:160px;color:rgba(20,32,43,.55);animation:fly 38s linear infinite}
+@keyframes fly{to{transform:translate(130vw,-8vh)}}
+.birds path{animation:flap .9s ease-in-out infinite alternate;transform-origin:center}
+@keyframes flap{to{transform:scaleY(.4)}}
+.beg-in{position:relative;z-index:3;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(24px,5vw,80px);align-items:end}
+.beg h2{font:400 clamp(64px,11vw,150px)/.95 var(--script);color:#fff;text-shadow:0 6px 40px rgba(0,0,0,.35)}
+.beg h2 i{display:block;font:italic 400 .32em/1.4 var(--serif);color:var(--sun);padding-left:.4em}
+.beg .lead{font:italic 400 clamp(19px,2vw,23px)/1.5 var(--serif);max-width:40ch;margin-top:14px}
+.beg .when{font:500 13.5px var(--cin);letter-spacing:.26em;color:var(--sun);margin-top:6px}
+.cd{display:flex;gap:clamp(14px,3vw,32px);margin-top:28px}
+.cd b{display:block;font:500 clamp(30px,4vw,44px)/1 var(--cin);color:#fff}.cd span{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;opacity:.75}
+.arch{aspect-ratio:3/4;border-radius:999px 999px 6px 6px/260px 260px 6px 6px;box-shadow:0 30px 80px -20px rgba(0,0,0,.6);outline:1px solid rgba(255,255,255,.5);outline-offset:8px;margin:0 8px 8px}
+@media (max-width:760px){.beg-in{grid-template-columns:1fr}.beg .arch{display:none}.beg{padding-bottom:110px}.cue{display:none}}
+.cue{position:absolute;z-index:3;left:50%;bottom:18px;transform:translateX(-50%);font:500 11px var(--cin);letter-spacing:.3em;opacity:.8;text-decoration:none}
+</style>
+<section class="ch beg dark" id="beginning" data-title="The Sunrise">
+ <figure class="ph" data-p="sangla" data-size="2000" data-eager="1" data-sizes="100vw"></figure>
+ <div class="shade"></div>
+ <div class="mistband" style="bottom:22%" aria-hidden="true"></div><div class="mistband b2" style="bottom:6%" aria-hidden="true"></div>
+ <svg class="birds" viewBox="0 0 160 50" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 20q8-8 16 0q8-8 16 0"/><path d="M60 10q6-6 12 0q6-6 12 0"/><path d="M96 30q7-7 14 0q7-7 14 0"/></svg>
+ <div class="wrap beg-in">
+  <div>
+   <p class="num">01 · THE SUNRISE</p>
+   <h2>Naman<i>&amp; Aaradhya</i></h2>
+   <p class="lead">With the blessings of our elders and the mountains as our witness, two families invite you to a wedding above the clouds.</p>
+   <p class="when">SATURDAY · 13 FEBRUARY 2027 · MUSSOORIE</p>
+   <div class="cd" role="timer" aria-label="Countdown to the pheras"><div><b data-cd="d">00</b><span>Days</span></div><div><b data-cd="h">00</b><span>Hours</span></div><div><b data-cd="m">00</b><span>Minutes</span></div><div><b data-cd="s">00</b><span>Seconds</span></div></div>
+  </div>
+  <figure class="ph arch" data-p="garlands" data-size="900"></figure>
+ </div>
+ <a class="cue" href="#invitation">SCROLL ↓</a>
+</section>
+
+<!-- 02 · INVITATION CARD -->
+<style>
+.inv{background:var(--snow);text-align:center;overflow:hidden}
+.inv .num{justify-content:center}
+.inv .sub{margin:0 auto}
+.stage{perspective:1600px;width:min(420px,92vw);aspect-ratio:5/7;margin:48px auto 0;position:relative;touch-action:pan-y;cursor:grab}
+.stage:active{cursor:grabbing}
+.card{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.3,.7,.2,1)}
+.card.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;padding-bottom:12%!important;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#fffdf8;border-radius:6px;box-shadow:0 40px 70px -30px rgba(20,32,43,.45);padding:clamp(26px,6vw,40px) clamp(20px,5vw,34px);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--pine);overflow:hidden}
+.face::before{content:"";position:absolute;inset:10px;border:1px solid rgba(198,161,91,.7);border-radius:3px;pointer-events:none}
+.face .hills{position:absolute;left:0;right:0;bottom:0;height:13%;color:#dfe8ea}
+.face .hills2{position:absolute;left:0;right:0;bottom:0;height:7%;color:var(--pine)}
+.face .hills svg,.face .hills2 svg{width:100%;height:100%;display:block}
+.face .hills svg,.face .hills2 svg{fill:currentColor}
+.face.back{transform:rotateY(180deg)}
+.c-bl{font:400 15px var(--deva);color:var(--gold)}
+.c-s{font:italic 400 16px/1.5 var(--serif);color:var(--soft);margin:10px 0}
+.c-par{font:500 15.5px/1.5 var(--serif)}
+.c-n{font:400 clamp(40px,8vw,52px)/1.05 var(--script);color:var(--pine)}
+.c-w{font:italic 400 18px var(--serif);color:var(--rhodo)}
+.c-d{font:500 12.5px/1.9 var(--cin);letter-spacing:.16em;margin-top:12px;position:relative;z-index:1}
+.c-list{list-style:none;padding:0;margin:14px 0;width:100%;text-align:left;position:relative;z-index:1}
+.c-list li{display:flex;justify-content:space-between;gap:10px;padding:9px 2px;border-bottom:1px dashed rgba(31,58,51,.25);font-size:14px}
+.c-list b{font:500 19px var(--serif)}
+.inv .acts{justify-content:center;margin-top:34px}
+.dear{font:italic 400 18px var(--serif);color:var(--rhodo)}
+</style>
+<section class="ch inv" id="invitation" data-title="The Invitation">
+ <div class="wrap">
+  <p class="num rv">02 · THE INVITATION</p>
+  <h2 class="title rv">A letter from the hills</h2>
+  <p class="sub rv">Drag the card to turn it, or use the button to see the other side.</p>
+  <div class="stage rv" id="stage">
+   <div class="card" id="card" tabindex="0" aria-label="Wedding invitation card">
+    <article class="face front">
+     <div class="hills" aria-hidden="true"><svg viewBox="0 0 1440 400" preserveAspectRatio="none"><use href="#ridge"/></svg></div>
+     <div class="hills2" aria-hidden="true"><svg viewBox="0 0 1440 300" preserveAspectRatio="none"><path d="M0 150Q360 60 720 130T1440 100V300H0Z"/></svg></div>
+     <div class="c-bl" lang="hi">॥ श्री गणेशाय नमः ॥</div>
+     <p class="dear" hidden>Dear <span class="gname"></span>,</p>
+     <p class="c-s">With joy, the families of</p>
+     <p class="c-par">Smt. Kavita &amp; Shri Raghav Mathur<br><i>and</i><br>Smt. Sunita &amp; Shri Arvind Sharma</p>
+     <p class="c-s">invite you to the wedding of</p>
+     <div class="c-n">Aaradhya</div><div class="c-w">with</div><div class="c-n">Naman</div>
+     <div class="c-d">SATURDAY · 13 FEBRUARY 2027<br>PHERAS AT 10:30 AM<br>THE RIDGE ESTATE · MUSSOORIE</div>
+    </article>
+    <article class="face back">
+     <div class="hills" aria-hidden="true"><svg viewBox="0 0 1440 400" preserveAspectRatio="none"><use href="#ridge"/></svg></div>
+     <p class="c-s" style="margin-top:0">The celebrations</p>
+     <ol class="c-list" id="cardList"></ol>
+     <p class="c-s">Kindly reply by 10 January 2027</p>
+    </article>
+   </div>
+  </div>
+  <div class="acts"><button class="btn ghost" id="turn">Turn the card</button><button class="btn ghost" id="printBtn">Print invitation</button></div>
+ </div>
+</section>
+
+<!-- 03–04 · BRIDE & GROOM -->
+<style>
+.pr{background:linear-gradient(180deg,var(--snow),#eef2f2)}
+.pr-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:center}
+.pr-g.rev>.pv{order:2}
+.pv{position:relative;padding-bottom:40px}
+.pv .main{aspect-ratio:4/5;border-radius:999px 999px 4px 4px/300px 300px 4px 4px}
+.pv .det{position:absolute;width:42%;aspect-ratio:1;right:-4%;bottom:0;border:6px solid var(--snow);border-radius:50%;box-shadow:0 20px 40px -20px rgba(0,0,0,.4)}
+.pr-g.rev .pv .det{right:auto;left:-4%}
+.pine-row{position:absolute;left:-6%;bottom:-6px;display:flex;align-items:flex-end;gap:2px;color:var(--pine);pointer-events:none;z-index:2}
+.pine-row svg{width:26px;height:70px}.pine-row svg:nth-child(2n){height:50px;width:20px}
+.pr h2 .script{font-size:clamp(66px,9vw,110px);color:var(--pine);line-height:.9}
+.pr .full{font:500 13.5px var(--cin);letter-spacing:.22em;color:var(--rhodo);margin:6px 0 4px}
+.pr .par{font:italic 400 18px var(--serif);color:var(--soft)}
+.loves{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:18px 0 0}
+.loves li{padding:6px 14px;border-radius:999px;background:#e3ebe9;color:var(--pine);font-size:14px}
+@media (max-width:820px){.pr-g{grid-template-columns:1fr}.pr-g.rev>.pv{order:0}}
+</style>
+<section class="ch pr" id="bride" data-title="The Bride">
+ <div class="wrap pr-g">
+  <div class="pv rv">
+   <figure class="ph main" data-p="snow_bride" data-size="1100"></figure>
+   <figure class="ph det" data-p="red_fan" data-size="500" data-nocr="1"></figure>
+   <div class="pine-row" aria-hidden="true"><svg><use href="#pine"/></svg><svg><use href="#pine"/></svg><svg><use href="#pine"/></svg></div>
+  </div>
+  <div class="rv">
+   <p class="num">03 · MEET THE BRIDE</p>
+   <h2><span class="script">Aaradhya</span></h2>
+   <p class="full">AARADHYA MATHUR</p>
+   <p class="par">Daughter of Smt. Kavita &amp; Shri Raghav Mathur · Ajmer</p>
+   <p>An architect who restores old havelis and secretly sketches every mountain she sees. She chose the hills for the wedding after a winter trek, when she saw the sunrise touch Bandarpunch and decided that was where she would say yes.</p>
+   <ul class="loves"><li>Winter sunrises</li><li>Pahadi folk songs</li><li>Chai in a steel tumbler</li></ul>
+  </div>
+ </div>
+</section>
+<section class="ch pr" id="groom" data-title="The Groom">
+ <div class="wrap pr-g rev">
+  <div class="pv rv">
+   <figure class="ph main" data-p="couple_sofa" data-size="1100"></figure>
+   <figure class="ph det" data-p="groom_lift" data-size="500" data-nocr="1"></figure>
+  </div>
+  <div class="rv">
+   <p class="num">04 · MEET THE GROOM</p>
+   <h2><span class="script">Naman</span></h2>
+   <p class="full">NAMAN SHARMA</p>
+   <p class="par">Son of Smt. Sunita &amp; Shri Arvind Sharma · Jaipur</p>
+   <p>He builds software by day and travel itineraries that are far too ambitious by night. He promised Aaradhya a wedding with a view. Then he planned the whole thing around the hour the mist lifts off the valley.</p>
+   <ul class="loves"><li>Long mountain drives</li><li>Old Kishore Kumar songs</li><li>Maggi at 2,000 metres</li></ul>
+  </div>
+ </div>
+</section>
+
+<!-- 05 · FAMILIES -->
+<style>
+.fam{background:#eef2f2}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:40px}
+.split button{position:relative;padding:0;border:0;background:none;cursor:pointer;text-align:left;color:var(--snow);border-radius:4px;overflow:hidden}
+.split .ph{aspect-ratio:4/3}
+.split button:hover img{transform:scale(1.05)}
+.split .cap{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 16px;background:linear-gradient(transparent,rgba(20,32,43,.85));z-index:2}
+.split .cap b{display:block;font:500 26px var(--serif)}
+.split .cap small{font-size:13px;opacity:.85}
+.split button[aria-pressed=true]{outline:3px solid var(--mari);outline-offset:3px}
+.tabs{display:flex;gap:8px;margin:30px 0 20px;flex-wrap:wrap}
+.tabs button{min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--pine);background:none;color:var(--pine);font:500 14px var(--sans);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--pine);color:var(--snow)}
+.tree{display:grid;gap:18px}
+.tier{text-align:center}
+.tier p{font:500 11.5px var(--cin);letter-spacing:.24em;color:var(--pine2);margin:0 auto 8px}
+.row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.mem{min-height:44px;padding:10px 16px;border-radius:12px;border:1px solid rgba(31,58,51,.25);background:#fff;cursor:pointer;text-align:center;transition:.3s;font-family:var(--sans)}
+.mem b{display:block;font:500 18px var(--serif);color:var(--ink)}
+.mem small{color:var(--soft);font-size:12.5px}
+.mem[aria-pressed=true]{background:var(--pine);border-color:var(--pine)}.mem[aria-pressed=true] b,.mem[aria-pressed=true] small{color:var(--snow)}
+.tline{width:1px;height:22px;background:rgba(31,58,51,.3);margin:0 auto}
+.couple-node{display:inline-block;padding:10px 26px;border-radius:999px;background:var(--rhodo);color:#fff;font:400 30px var(--script)}
+.fbless{font:italic 400 clamp(20px,2.2vw,24px)/1.5 var(--serif);color:var(--pine);text-align:center;margin:26px auto 0;max-width:44ch}
+@media (max-width:600px){.split{grid-template-columns:1fr}}
+</style>
+<section class="ch fam" id="families" data-title="Two Families">
+ <div class="wrap">
+  <p class="num rv">05 · TWO FAMILIES</p>
+  <h2 class="title rv">Two families, one valley</h2>
+  <p class="sub rv">Choose a family to see its tree, then tap anyone to highlight them.</p>
+  <div class="split rv">
+   <button data-side="bride" aria-pressed="true"><figure class="ph" data-p="families" data-size="900" data-nocr="1"></figure><span class="cap"><b>The Mathur family</b><small>Ajmer, Rajasthan</small></span></button>
+   <button data-side="groom" aria-pressed="false"><figure class="ph" data-p="guests" data-size="900" data-nocr="1"></figure><span class="cap"><b>The Sharma family</b><small>Jaipur, Rajasthan</small></span></button>
+  </div>
+  <div class="tabs" role="tablist"><button role="tab" id="t-bride" aria-selected="true" data-side="bride">The Mathur family</button><button role="tab" id="t-groom" aria-selected="false" data-side="groom">The Sharma family</button></div>
+  <div id="tree" class="tree" role="tabpanel" aria-live="polite"></div>
+  <p class="fbless" id="fbless"></p>
+ </div>
+</section>
+
+<!-- 06 · OUR STORY (sticky photo + steps) -->
+<style>
+.story{background:var(--slate);color:var(--snow)}
+.st-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);margin-top:40px}
+.st-stage{position:sticky;top:12vh;height:76vh;border-radius:999px 999px 6px 6px/260px 260px 6px 6px;overflow:hidden}
+.st-stage .ph{position:absolute;inset:0;opacity:0;transition:opacity 1s ease,transform 1.6s ease;transform:scale(1.06);border-radius:0}
+.st-stage .ph.on{opacity:1;transform:none}
+.st-steps{list-style:none;margin:0;padding:0}
+.st-steps li{min-height:70vh;display:flex;flex-direction:column;justify-content:center;opacity:.3;transition:opacity .6s}
+.st-steps li.on{opacity:1}
+.st-steps .yr{font:500 64px/1 var(--cin);color:transparent;-webkit-text-stroke:1px var(--sun)}
+.st-steps h3{font:500 clamp(30px,3.6vw,40px)/1.1 var(--serif);margin:12px 0}
+.st-steps p{color:rgba(247,245,240,.8)}
+.st-steps .mph{display:none;aspect-ratio:4/5;margin-top:16px}
+@media (max-width:820px){.st-g{grid-template-columns:1fr}.st-stage{display:none}.st-steps li{min-height:0;padding:30px 0;opacity:1}.st-steps .mph{display:block}}
+</style>
+<section class="ch story dark" id="story" data-title="Our Story">
+ <div class="wrap">
+  <p class="num rv">06 · OUR STORY</p>
+  <h2 class="title rv">A story in four winters</h2>
+  <div class="st-g">
+   <div class="st-stage" aria-hidden="true">
+    <figure class="ph on" data-p="temple_hands" data-size="1100"></figure>
+    <figure class="ph" data-p="kiss" data-size="1100"></figure>
+    <figure class="ph" data-p="ritual_plant" data-size="1100"></figure>
+    <figure class="ph" data-p="red_steps" data-size="1100"></figure>
+   </div>
+   <ol class="st-steps" id="steps">
+    <li class="on"><span class="yr">2021</span><h3>A shared table at Landour</h3><p>The bakery was full and only one table was free. Two strangers shared it, then the apricot pie, and then the walk all the way down to Char Dukan.</p><figure class="ph mph" data-p="temple_hands" data-size="800"></figure></li>
+    <li><span class="yr">2022</span><h3>Letters across the plains</h3><p>Ajmer and Jaipur were never really far apart. Still, there was one phone call every night and a playlist that grew to four hundred songs.</p><figure class="ph mph" data-p="kiss" data-size="800"></figure></li>
+    <li><span class="yr">2025</span><h3>The question at the viewpoint</h3><p>On a snow day at Lal Tibba, before the tea had even cooled, he asked. She said yes before he finished the sentence.</p><figure class="ph mph" data-p="ritual_plant" data-size="800"></figure></li>
+    <li><span class="yr">2027</span><h3>Back to the hills</h3><p>The elders gave their blessing, the pandit chose the muhurat, and the mountains said they were free that weekend.</p><figure class="ph mph" data-p="red_steps" data-size="800"></figure></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<!-- 07 · THE HILLS (horizontal pinned journey) -->
+<style>
+.land{background:var(--mist);overflow:hidden;padding-bottom:clamp(48px,6vw,80px)}
+.land .wrap{z-index:1}
+.track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:36px max(5vw,18px) 24px;margin:0 calc(-1*max(5vw,18px));scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.pin .track{overflow:visible;scroll-snap-type:none}
+.lc{flex:0 0 min(80vw,420px);scroll-snap-align:start;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 30px 60px -36px rgba(20,32,43,.5)}
+.lc .ph{aspect-ratio:4/3;border-radius:0}
+.lc .tx{padding:20px 22px 24px}
+.lc h3{font:500 27px/1.1 var(--serif);color:var(--pine);margin-bottom:8px}
+.lc p{font-size:15px;color:var(--soft);margin:0}
+.lc.illus .ph{background:linear-gradient(180deg,#f6d8b8,#e9eef0)}
+.land .ctrl{display:flex;gap:10px;justify-content:flex-end}
+.rb{width:46px;height:46px;border-radius:50%;border:1px solid var(--pine);background:none;color:var(--pine);cursor:pointer;display:grid;place-items:center}
+.pin .ctrl{display:none}
+</style>
+<section class="ch land" id="hills" data-title="The Hills">
+ <div class="wrap">
+  <p class="num rv">07 · THE LAND OF OUR CELEBRATION</p>
+  <h2 class="title rv">Where the deodars meet the snow</h2>
+  <p class="sub rv">Mussoorie, the "queen of the hills", sits on a ridge with the Doon valley on one side and the Himalaya on the other. Here is a small tour.</p>
+  <div class="track" id="landTrack">
+   <article class="lc illus"><figure class="ph" aria-label="Illustration of a pahadi house with a slate roof among pines"><svg viewBox="0 0 400 300" style="position:absolute;inset:0;width:100%;height:100%" aria-hidden="true"><path d="M0 170L70 110L120 140L190 70L250 130L320 90L400 130V300H0Z" fill="#c9d6e0"/><path d="M182 78L190 70L200 80L191 77Z" fill="#fff"/><path d="M0 230Q200 180 400 220V300H0Z" fill="#7d9a87"/><g fill="#1F3A33"><use href="#pine" x="20" y="150" width="34" height="90"/><use href="#pine" x="330" y="140" width="40" height="100"/><use href="#pine" x="300" y="175" width="26" height="70"/></g><path d="M130 205L200 160L270 205Z" fill="#6b7f86"/><path d="M128 205L200 158L272 205" stroke="#3e4c52" stroke-width="4" fill="none"/><rect x="145" y="205" width="110" height="62" fill="#e8d3b0"/><rect x="145" y="205" width="110" height="8" fill="#5A3E2B"/><rect x="186" y="228" width="28" height="39" fill="#5A3E2B"/><rect x="156" y="222" width="20" height="18" fill="#F2B880"/><rect x="224" y="222" width="20" height="18" fill="#F2B880"/><path d="M150 248h100" stroke="#5A3E2B" stroke-width="3"/><path d="M228 178v-14h10v20" fill="#6b7f86"/></svg></figure><div class="tx"><h3>A pahadi home</h3><p>Slate roofs, deodar beams and a window that always faces the mountains. Every guest cottage at the venue is built this way.</p></div></article>
+   <article class="lc"><figure class="ph" data-p="shimla" data-size="900"></figure><div class="tx"><h3>The snowline at dawn</h3><p>On clear February mornings the whole range turns pink, then gold. We've scheduled the pheras so you'll be outside to see it.</p></div></article>
+   <article class="lc"><figure class="ph" data-p="temple_wood" data-size="900"></figure><div class="tx"><h3>Temples of wood and stone</h3><p>The hill temples are carved in cedar, with balconies stacked like pagodas. Our Ganesh puja follows their old rhythm.</p></div></article>
+   <article class="lc"><figure class="ph" data-p="pines" data-size="900"></figure><div class="tx"><h3>The deodar forest</h3><p>Deodar means "timber of the gods". Some of the trees behind the mehendi garden are over a hundred years old.</p></div></article>
+   <article class="lc"><figure class="ph" data-p="meadow" data-size="900"></figure><div class="tx"><h3>The bugyal meadows</h3><p>High grasslands where shepherds summer their flocks. Our wedding morning brunch looks out over one.</p></div></article>
+   <article class="lc"><figure class="ph" data-p="peak_cloud" data-size="900"></figure><div class="tx"><h3>Peaks above the clouds</h3><p>Some mornings the valley fills with cloud and the peaks float above it, like an island you could walk to.</p></div></article>
+  </div>
+  <div class="ctrl"><button class="rb" id="lPrev" aria-label="Previous place"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M15 5l-7 7 7 7"/></svg></button><button class="rb" id="lNext" aria-label="Next place"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 5l7 7-7 7"/></svg></button></div>
+ </div>
+</section>
+
+<!-- 08 · HALDI -->
+<style>
+.ev{overflow:hidden}
+.ev-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,90px);align-items:center}
+.ev .ev-tx{font-size:17px}
+.haldi{background:linear-gradient(180deg,#fff3d6,#f9d98c);}
+.haldi .num{color:#9a5a00}.haldi .title{color:#5a3300}
+.haldi .ph.big{aspect-ratio:4/5;border-radius:999px 999px 4px 4px/280px 280px 4px 4px;box-shadow:0 30px 60px -30px rgba(120,70,0,.5)}
+.sunburst{position:absolute;right:-10vw;top:-10vw;width:50vw;aspect-ratio:1;border-radius:50%;background:repeating-conic-gradient(rgba(255,255,255,.35) 0 6deg,transparent 6deg 18deg);animation:spin 80s linear infinite;pointer-events:none;-webkit-mask:radial-gradient(circle,#000 30%,transparent 70%);mask:radial-gradient(circle,#000 30%,transparent 70%)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.marigolds{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.marigolds i{position:absolute;top:-30px;width:13px;height:16px;border-radius:70% 0 70% 0;background:radial-gradient(circle at 30% 30%,#ffd36b,#e8790c);animation:fall linear infinite}
+.marigolds i:nth-child(3n){background:radial-gradient(circle at 30% 30%,#fff1a8,#f2b705)}
+@keyframes fall{to{transform:translate(var(--dx),115vh) rotate(var(--r))}}
+.haldi .meta,.haldi .meta dt{border-color:rgba(90,51,0,.2);color:#7a4500}
+@media (max-width:820px){.ev-g{grid-template-columns:1fr}}
+</style>
+<section class="ch ev haldi" id="haldi" data-title="Haldi">
+ <div class="sunburst" aria-hidden="true"></div>
+ <div class="marigolds" id="marigolds" aria-hidden="true"></div>
+ <div class="wrap ev-g">
+  <figure class="ph big rv" data-p="ritual_fruit" data-size="1000"></figure>
+  <div class="rv">
+   <p class="num">08 · TURMERIC ON THE TERRACE</p>
+   <h2 class="title">Haldi</h2>
+   <p class="ev-tx">The elders bring turmeric, sandalwood and rosewater out into the winter sun. The couple is blessed, painted and very thoroughly teased. Kumaoni folk drummers set the pace, and somebody will definitely start a turmeric fight.</p>
+   <div data-ev="haldi"></div>
+  </div>
+ </div>
+</section>
+
+<!-- 09 · MEHENDI -->
+<style>
+.meh{background:var(--pine);color:var(--snow)}
+.meh .title{color:var(--snow)}
+.meh-strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:30px max(5vw,18px);margin:0 calc(-1*max(5vw,18px));scrollbar-width:thin}
+.mi{flex:0 0 min(72vw,300px);scroll-snap-align:start}
+.mi .ph,.mi .art{aspect-ratio:3/4;border-radius:6px}
+.mi p{font:italic 400 17px var(--serif);color:rgba(247,245,240,.8);margin:10px 0 0}
+.mi .art{display:grid;place-items:center;background:#28473f;border:1px solid rgba(233,162,59,.35)}
+.mi .art svg{width:82%}
+.henna path,.henna circle{stroke-dasharray:var(--l,600);stroke-dashoffset:var(--l,600)}
+.henna.in path,.henna.in circle{stroke-dashoffset:0;transition:stroke-dashoffset 3.2s ease}
+.meh .evc{max-width:760px}
+</style>
+<section class="ch ev meh dark" id="mehendi" data-title="Mehendi">
+ <div class="wrap">
+  <p class="num rv">09 · HENNA AMONG THE DEODARS</p>
+  <h2 class="title rv">Mehendi</h2>
+  <p class="sub rv">Henna cones and hot pakoras under a canopy strung between the pines. In the evening the aunts hold a singing contest, and none of them will admit to taking it seriously.</p>
+  <div class="meh-strip rv" role="list" aria-label="Mehendi moments — swipe">
+   <div class="mi" role="listitem"><div class="art"><svg class="henna" id="henna" viewBox="0 0 200 200" fill="none" stroke="#E9A23B" stroke-width="1.6" stroke-linecap="round" aria-label="A henna mandala drawing itself" role="img"></svg></div><p>A mandala for the palm</p></div>
+   <div class="mi" role="listitem"><figure class="ph" data-p="henna" data-size="700"></figure><p>Garlands and henna</p></div>
+   <div class="mi" role="listitem"><figure class="ph" data-p="bride_red" data-size="700"></figure><p>The bride, waiting for it to dry</p></div>
+   <div class="mi" role="listitem"><figure class="ph" data-p="balcony" data-size="700"></figure><p>The old balcony where the singing starts</p></div>
+  </div>
+  <div class="evc rv" data-ev="mehendi"></div>
+ </div>
+</section>
+
+<!-- 10 · SANGEET (bonfire night) -->
+<style>
+.sg{background:radial-gradient(ellipse at 50% 100%,#3a2a1f 0,#141d2a 45%,#0b111a 100%);color:var(--snow);text-align:center}
+.sg .num{justify-content:center}.sg .sub{margin:0 auto}
+.stars{position:absolute;inset:0 0 40%;background-image:radial-gradient(1.3px 1.3px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 28% 40%,#fff,transparent),radial-gradient(1.2px 1.2px at 47% 12%,#fff,transparent),radial-gradient(1px 1px at 64% 32%,#fff,transparent),radial-gradient(1.4px 1.4px at 82% 16%,#fff,transparent),radial-gradient(1px 1px at 92% 44%,#fff,transparent),radial-gradient(1px 1px at 6% 52%,#fff,transparent);animation:tw 4s ease-in-out infinite alternate;pointer-events:none}
+@keyframes tw{to{opacity:.4}}
+#embers{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.fire{width:150px;margin:30px auto 0;position:relative}
+.fl{transform-box:fill-box;transform-origin:50% 100%;animation:flick .5s ease-in-out infinite alternate}
+.fl+.fl{animation-duration:.7s}
+@keyframes flick{to{transform:scaleY(1.12) skewX(3deg)}}
+.glow{position:absolute;left:50%;bottom:-30px;width:420px;height:200px;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(255,150,60,.35),transparent 65%);pointer-events:none}
+.sg .ph{aspect-ratio:16/9;max-width:980px;margin:40px auto 0;border-radius:8px}
+.eqz{display:flex;justify-content:center;align-items:flex-end;gap:4px;height:50px;margin:30px auto 12px}
+.eqz i{width:3px;height:20%;background:var(--mari);border-radius:2px}
+.playing .eqz i{animation:eq .8s ease-in-out infinite alternate}
+@keyframes eq{to{height:100%}}
+.sg .evc{max-width:760px;margin:36px auto 0;text-align:left}
+@media (max-width:600px){.sg .ph{aspect-ratio:4/5}}
+</style>
+<section class="ch ev sg dark" id="sangeet" data-title="Sangeet">
+ <div class="stars" aria-hidden="true"></div>
+ <canvas id="embers" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <p class="num rv">10 · BONFIRE UNDER THE STARS</p>
+  <h2 class="title rv">Sangeet</h2>
+  <p class="sub rv">We'll light a bonfire on the ridge with the Doon valley glittering below. Both families perform, the dhol never quite stops, and there's hot jalebi at midnight.</p>
+  <div class="fire" aria-hidden="true">
+   <div class="glow"></div>
+   <svg viewBox="0 0 150 150"><path class="fl" d="M75 20C55 55 40 70 45 105c3 20 22 30 30 30s27-10 30-30c5-35-10-50-30-85z" fill="#E9A23B"/><path class="fl" d="M75 60c-10 20-18 30-15 50 2 10 10 16 15 16s13-6 15-16c3-20-5-30-15-50z" fill="#FFE2A6"/><path d="M30 140l90-14M30 126l90 14" stroke="#5A3E2B" stroke-width="9" stroke-linecap="round"/></svg>
+  </div>
+  <div class="eqz" aria-hidden="true" id="eqz"></div>
+  <button class="btn warm" id="raga" aria-pressed="false">Play Raga Pahadi</button>
+  <figure class="ph rv" data-p="guests_dance" data-size="1600" data-sizes="(max-width: 1000px) 100vw, 980px"></figure>
+  <div class="evc rv" data-ev="sangeet"></div>
+ </div>
+</section>
+
+<!-- 11 · THE WEDDING -->
+<style>
+.wed{padding:0;background:var(--slate);color:var(--snow)}
+.wed-hero{position:relative;min-height:92svh;display:grid;place-items:center;text-align:center;overflow:hidden}
+.wed-hero>.ph{position:absolute;inset:0;border-radius:0}
+.wed-hero .shade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(20,32,43,.35),rgba(20,32,43,.88))}
+.wed-in{position:relative;z-index:2;padding:110px 20px 80px}
+.wed-in .num{justify-content:center}
+.wed-in h2{font:400 clamp(60px,10vw,128px)/1 var(--script);color:#fff}
+.wed-in .muh{font:500 15px var(--cin);letter-spacing:.24em;color:var(--sun);margin:14px 0 4px}
+.wed-in .cd{justify-content:center}
+.wed-body{padding:clamp(60px,8vw,110px) max(5vw,18px)}
+.rit{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px max(5vw,18px) 18px;margin:0 calc(-1*max(5vw,18px));scrollbar-width:thin}
+.rc{flex:0 0 min(76vw,290px);scroll-snap-align:start;background:#1c2b38;border:1px solid rgba(247,245,240,.12);border-radius:8px;overflow:hidden}
+.rc .ph{aspect-ratio:4/3;border-radius:0}
+.rc .tx{padding:16px 18px 20px}
+.rc .n{font:500 12px var(--cin);letter-spacing:.2em;color:var(--sun)}
+.rc h3{font:500 25px/1.1 var(--serif);margin:6px 0}
+.rc p{font-size:14.5px;color:rgba(247,245,240,.75);margin:0}
+.wed .evc{max-width:760px;margin:30px auto 0}
+</style>
+<section class="ch ev wed dark" id="wedding" data-title="The Pheras">
+ <div class="wed-hero">
+  <figure class="ph" data-p="procession" data-size="2000" data-sizes="100vw"></figure>
+  <div class="shade"></div>
+  <div class="wed-in rv">
+   <p class="num">11 · THE WEDDING CEREMONY</p>
+   <h2>The Pheras</h2>
+   <p class="muh">MUHURAT · 10:30 AM – 12:15 PM</p>
+   <p style="margin:0 auto 26px">Saturday, 13 February 2027 · The Himalayan Mandap</p>
+   <div class="cd" role="timer" aria-label="Countdown to the pheras"><div><b data-cd="d">00</b><span>Days</span></div><div><b data-cd="h">00</b><span>Hours</span></div><div><b data-cd="m">00</b><span>Minutes</span></div><div><b data-cd="s">00</b><span>Seconds</span></div></div>
+  </div>
+ </div>
+ <div class="wed-body">
+  <div class="wrap">
+   <p class="sub rv" style="margin:0 auto;text-align:center">The baraat walks up the ridge to the dhol. Then, with snow peaks as witness, the couple circles the sacred fire seven times. Each round is a promise.</p>
+   <div class="rit rv" id="rit" role="list" aria-label="Order of the ceremony — swipe"></div>
+   <div class="evc rv" data-ev="wedding"></div>
+  </div>
+ </div>
+</section>
+
+<!-- 12 · THE MANDAP (interactive layered scene) -->
+<style>
+.mand{background:linear-gradient(180deg,#14202B,#2a3d4d);color:var(--snow);text-align:center}
+.mand .num{justify-content:center}.mand .sub{margin:0 auto}
+.scene{position:relative;max-width:980px;margin:40px auto 0;aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:linear-gradient(180deg,#f7c89b,#f3e2c6 55%,#dfe8ea);touch-action:pan-y}
+.scene .ly{position:absolute;inset:-4%;will-change:transform}
+.scene svg{width:100%;height:100%;display:block}
+.hs{position:absolute;z-index:5;width:44px;height:44px;margin:-22px;border-radius:50%;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.hs span{width:16px;height:16px;border-radius:50%;background:var(--mari);box-shadow:0 0 0 6px rgba(233,162,59,.35);animation:ping 2s ease-out infinite}
+.hs.on span{background:var(--rhodo);box-shadow:0 0 0 6px rgba(179,38,62,.35)}
+@keyframes ping{50%{box-shadow:0 0 0 12px rgba(233,162,59,0)}}
+.minfo{max-width:620px;margin:26px auto 0;min-height:120px}
+.minfo h3{font:500 30px var(--serif);color:var(--sun);margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.chips button{min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid rgba(247,245,240,.35);background:none;color:var(--snow);font:500 14px var(--sans);cursor:pointer}
+.chips button.on{background:var(--mari);border-color:var(--mari);color:#2a1a05}
+</style>
+<section class="ch mand dark" id="mandap" data-title="The Mandap">
+ <div class="wrap">
+  <p class="num rv">12 · THE HIMALAYAN MANDAP</p>
+  <h2 class="title rv">A mandap with a view</h2>
+  <p class="sub rv">Move your pointer over the scene to look around, then tap a glowing point to learn what each part means.</p>
+  <div class="scene rv" id="scene" aria-label="Illustrated wedding mandap of deodar wood against snow peaks">
+   <div class="ly" data-d="8"><svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="560" cy="150" r="60" fill="#fff3dc" opacity=".8"/><path d="M0 300L90 200L150 240L240 130L320 210L410 110L500 200L590 150L680 230L800 160V500H0Z" fill="#c9d6e0"/><path d="M240 130L262 152L250 150L240 160L230 150L218 152ZM410 110L432 132L420 130L410 140L400 130L388 132Z" fill="#fff"/><path d="M0 360L120 300L240 340L380 290L520 340L660 300L800 330V500H0Z" fill="#8aa0ae"/></svg></div>
+   <div class="ly" data-d="18"><svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 420Q200 370 400 410T800 400V500H0Z" fill="#4e6b6a"/><g fill="#1F3A33"><use href="#pine" x="10" y="290" width="50" height="130"/><use href="#pine" x="60" y="320" width="36" height="100"/><use href="#pine" x="720" y="280" width="56" height="140"/><use href="#pine" x="680" y="330" width="34" height="90"/></g>
+    <path d="M200 140L400 80L600 140Z" fill="#5A3E2B"/><path d="M215 138L400 92L585 138" fill="none" stroke="#C6A15B" stroke-width="4"/><rect x="190" y="138" width="420" height="16" fill="#7a5638"/><rect x="190" y="152" width="420" height="5" fill="#C6A15B"/>
+    <g id="mTor"></g>
+    <rect x="210" y="156" width="22" height="280" fill="#7a5638"/><rect x="568" y="156" width="22" height="280" fill="#7a5638"/><g fill="#C6A15B"><rect x="206" y="210" width="30" height="7"/><rect x="206" y="290" width="30" height="7"/><rect x="206" y="370" width="30" height="7"/><rect x="564" y="210" width="30" height="7"/><rect x="564" y="290" width="30" height="7"/><rect x="564" y="370" width="30" height="7"/></g>
+    <g id="mStr"></g></svg></div>
+   <div class="ly" data-d="30"><svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><ellipse cx="400" cy="460" rx="230" ry="30" fill="#3c2a1d"/><g transform="translate(400 440)"><path d="M-46 0H46L36-22H-36Z" fill="#B3263E"/><path d="M-36-22H36L28-30H-28Z" fill="#8a1d30"/><path class="fl" d="M0-28C-26-50-12-92 0-120 12-92 26-50 0-28Z" fill="#E9A23B"/><path class="fl" d="M0-34C-11-50-5-72 0-88 5-72 11-50 0-34Z" fill="#FFE2A6"/></g><g transform="translate(290 445)"><path d="M-20 0Q-28-30 0-36 28-30 20 0Z" fill="#C6A15B"/><circle cy="-44" r="10" fill="#7d9a87"/><path d="M-12-40Q0-70 12-40" fill="#4e6b6a"/></g><g transform="translate(510 445)"><path d="M-20 0Q-28-30 0-36 28-30 20 0Z" fill="#C6A15B"/><circle cy="-44" r="10" fill="#7d9a87"/><path d="M-12-40Q0-70 12-40" fill="#4e6b6a"/></g></svg></div>
+  </div>
+  <div class="minfo" aria-live="polite"><h3 id="mH"></h3><p id="mP" style="margin:0 auto"></p></div>
+  <div class="chips" id="mChips"></div>
+ </div>
+</section>
+
+<!-- 13 · RECEPTION -->
+<style>
+.rec{background:linear-gradient(180deg,#2b2f4f,#4a3a5c 55%,#7a5468);color:var(--snow)}
+.fairy{position:absolute;top:0;left:0;right:0;height:180px;pointer-events:none}
+.fairy svg{position:absolute;inset:0;width:100%;height:100%}
+.fairy path{stroke:rgba(255,255,255,.25);fill:none}
+.fairy circle{fill:#ffe7a8;animation:tw 1.6s ease-in-out infinite alternate;animation-delay:var(--d)}
+.rec .ph.round{aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 10px rgba(255,231,168,.12),0 40px 80px -30px rgba(0,0,0,.6)}
+</style>
+<section class="ch ev rec dark" id="reception" data-title="Reception">
+ <div class="fairy" id="fairy" aria-hidden="true"></div>
+ <div class="wrap ev-g">
+  <figure class="ph round rv" data-p="couple_chairs" data-size="1000"></figure>
+  <div class="rv">
+   <p class="num">13 · LANTERNS ON THE RIDGE</p>
+   <h2 class="title">Reception</h2>
+   <p class="ev-tx">The glasshouse ballroom looks out over the lights of Dehradun. There'll be a live band, a long buffet of pahadi and Rajasthani dishes, and our first dance as a married couple, which we've practised exactly twice.</p>
+   <div data-ev="reception"></div>
+  </div>
+ </div>
+</section>
+
+<!-- 14 · TRAVEL & STAY -->
+<style>
+.trav{background:var(--snow)}
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.tc{background:#fff;border:1px solid rgba(31,58,51,.15);border-radius:10px;padding:24px 24px 26px}
+.tc h3{font:500 26px/1.1 var(--serif);color:var(--pine);margin:10px 0 8px}
+.tc p,.tc li{font-size:15px;color:var(--soft)}
+.tc ul{padding-left:18px;margin:0}
+.tc svg.ic{width:34px;height:34px;color:var(--rhodo)}
+.weather{grid-column:span 3;display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;background:var(--pine);color:var(--snow);border:0}
+.weather h3{color:var(--snow)}
+.weather p{color:rgba(247,245,240,.8)}
+.therm{display:flex;gap:18px;align-items:flex-end}
+.therm div{text-align:center}
+.therm b{display:block;font:500 46px/1 var(--cin)}
+.therm span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
+.pack{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pack label{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 14px;border-radius:999px;background:rgba(247,245,240,.12);cursor:pointer;font-size:14px}
+.pack input{accent-color:var(--mari);width:18px;height:18px}
+@media (max-width:900px){.tgrid{grid-template-columns:1fr}.weather{grid-column:auto;grid-template-columns:1fr}}
+</style>
+<section class="ch trav" id="travel" data-title="Travel & Stay">
+ <div class="wrap">
+  <p class="num rv">14 · TRAVEL &amp; STAY</p>
+  <h2 class="title rv">Getting up the mountain</h2>
+  <div class="tgrid">
+   <article class="tc weather rv">
+    <div class="therm"><div><b>12°</b><span>Day</span></div><div><b>2°</b><span>Night</span></div></div>
+    <div><h3>February in Mussoorie</h3><p style="margin:0">Expect crisp sunny days and nights near freezing, with a real chance of snow. These are typical temperatures, not a forecast. Pack layers and tick them off as you go:</p>
+     <div class="pack" id="pack"></div></div>
+   </article>
+   <article class="tc rv"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 16l20-6-2-3-6 2-6-6-2 1 3 7-5 2-2-2-1 1z"/></svg><h3>By air</h3><p>Fly into Dehradun's Jolly Grant Airport, about 60 km away. Our shuttles take around two hours up the hill.</p></article>
+   <article class="tc rv"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M8 21l2-4M16 21l-2-4"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/></svg><h3>By train</h3><p>The Shatabdi and overnight trains from Delhi reach Dehradun station, about 35 km away. Our shuttles meet the morning arrivals.</p></article>
+   <article class="tc rv"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg><h3>Where you'll stay</h3><ul><li>Cottages at The Ridge Estate are held for both families.</li><li>Rooms at partner hotels on Landour Road are held for everyone else.</li><li>Tell us your dates in the RSVP and we'll confirm your room.</li></ul></article>
+  </div>
+  <div class="acts" style="margin-top:26px"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Landour+Mussoorie+Uttarakhand" target="_blank" rel="noopener">Open the map ↗</a></div>
+ </div>
+</section>
+
+<!-- 15 · GALLERY -->
+<style>
+.gal{background:#eef2f2}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:30px 0}
+.filters button{min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--pine);background:none;color:var(--pine);font:500 14px var(--sans);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--pine);color:var(--snow)}
+.mas{columns:4 230px;column-gap:14px}
+.mas button{display:block;width:100%;margin:0 0 14px;padding:0;border:0;background:none;break-inside:avoid;cursor:zoom-in;position:relative;border-radius:4px;overflow:hidden}
+.mas button[hidden]{display:none}
+.mas button:hover img{transform:scale(1.05)}
+.mas .gc{position:absolute;left:0;right:0;bottom:0;padding:24px 12px 10px;background:linear-gradient(transparent,rgba(20,32,43,.8));color:#fff;font:italic 400 16px var(--serif);text-align:left;opacity:0;transition:.4s;z-index:3}
+.mas button:hover .gc,.mas button:focus-visible .gc{opacity:1}
+.lb{position:fixed;inset:0;z-index:95;background:rgba(10,16,22,.96);display:none;align-items:center;justify-content:center;padding:64px 60px;touch-action:pan-y}
+.lb.open{display:flex}
+.lb .ph{width:min(1100px,100%);height:100%;background:#1b2731;border-radius:4px}
+.lb .ph img{object-fit:contain;transition:transform .4s}
+.lb.zoom .ph img{transform:scale(1.8);cursor:zoom-out}
+.lb .fab{position:absolute;bottom:auto}
+.lbx{top:14px;right:14px}.lbz{top:14px;right:72px}.lbp{left:10px;top:50%}.lbn{right:10px;top:50%}
+.lbc{position:absolute;left:0;right:0;bottom:16px;text-align:center;color:#fff;font:italic 400 18px var(--serif)}
+@media (max-width:600px){.lb{padding:64px 8px}.lbp,.lbn{top:auto!important;bottom:56px}}
+</style>
+<section class="ch gal" id="gallery" data-title="Moments">
+ <div class="wrap">
+  <p class="num rv">15 · OUR MOMENTS</p>
+  <h2 class="title rv">Moments, kept</h2>
+  <p class="sub rv">Filter by category and tap a photo to see it full-screen. You can swipe, zoom or use the arrow keys.</p>
+  <div class="filters rv" id="filters" role="toolbar" aria-label="Gallery categories"></div>
+  <div class="mas" id="mas"></div>
+ </div>
+</section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+ <figure class="ph" id="lbF"></figure>
+ <button class="fab lbx" id="lbX" aria-label="Close viewer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+ <button class="fab lbz" id="lbZ" aria-label="Zoom" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5M11 8v6M8 11h6"/></svg></button>
+ <button class="fab lbp" id="lbP" aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+ <button class="fab lbn" id="lbN" aria-label="Next photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
+ <p class="lbc" id="lbC"></p>
+</div>
+
+<!-- 16 · RSVP -->
+<style>
+.rsvp{background:linear-gradient(180deg,var(--snow),var(--mist))}
+.rcard{max-width:680px;margin:40px auto 0;background:#fff;border-radius:12px;padding:clamp(26px,5vw,50px);box-shadow:0 40px 80px -50px rgba(20,32,43,.5)}
+.f{display:grid;gap:6px;margin-bottom:20px}
+.f>label,.f legend,.lbl{font:500 12px var(--cin);letter-spacing:.18em;color:var(--pine)}
+.f input[type=text],.f input[type=tel],.f select,.f textarea{font:400 16px var(--sans);padding:12px 14px;border:1px solid rgba(31,58,51,.25);border-radius:8px;background:#fbfcfc;color:var(--ink)}
+.f textarea{min-height:90px;resize:vertical}
+fieldset.f{border:0;padding:0;margin:0 0 20px}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.seg label{position:relative}
+.seg input{position:absolute;opacity:0}
+.seg span{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid rgba(31,58,51,.35);cursor:pointer;font-size:14.5px}
+.seg input:checked+span{background:var(--pine);color:#fff;border-color:var(--pine)}
+.seg input:focus-visible+span{outline:2px solid var(--mari);outline-offset:2px}
+.step{display:flex;align-items:center;gap:14px}
+.step button{width:44px;height:44px;border-radius:50%;border:1px solid var(--pine);background:none;color:var(--pine);font-size:20px;cursor:pointer}
+.step output{font:500 28px var(--cin);min-width:2ch;text-align:center;color:var(--pine)}
+.err{color:var(--rhodo);font-size:14px;min-height:1.3em;margin:0}
+.done{display:none;text-align:center}
+.done.show{display:block}
+.done h3{font:400 54px var(--script);color:var(--pine)}
+.sum{background:#f1f5f4;border-radius:8px;padding:14px 16px;text-align:left;white-space:pre-line;font-size:14.5px;margin:16px 0}
+</style>
+<section class="ch rsvp" id="rsvp" data-title="RSVP">
+ <div class="wrap">
+  <p class="num rv" style="justify-content:center">16 · RSVP</p>
+  <h2 class="title rv" style="text-align:center">Will you climb up with us?</h2>
+  <p class="sub rv" style="text-align:center;margin:0 auto">Kindly reply by 10 January 2027, so we can book your room and your shuttle up the hill.</p>
+  <div class="rcard rv">
+   <form id="rf" novalidate>
+    <div class="f"><label for="rn">Your name</label><input type="text" id="rn" autocomplete="name"></div>
+    <fieldset class="f"><legend>Attending?</legend><div class="seg"><label><input type="radio" name="att" value="yes" checked><span>Joyfully accept</span></label><label><input type="radio" name="att" value="no"><span>Regretfully decline</span></label></div></fieldset>
+    <div id="more">
+     <div class="f"><span class="lbl" id="gl">Number of guests, including you</span><div class="step" role="group" aria-labelledby="gl"><button type="button" id="gm" aria-label="One fewer">−</button><output id="gv" aria-live="polite">2</output><button type="button" id="gp" aria-label="One more">+</button></div></div>
+     <fieldset class="f"><legend>Which events?</legend><div class="seg" id="revs"></div></fieldset>
+     <fieldset class="f"><legend>Arriving by</legend><div class="seg"><label><input type="radio" name="via" value="Air (Jolly Grant)" checked><span>Air</span></label><label><input type="radio" name="via" value="Train (Dehradun)"><span>Train</span></label><label><input type="radio" name="via" value="Own car"><span>Own car</span></label></div></fieldset>
+     <div class="f"><label for="rd">Food preference</label><select id="rd"><option>Vegetarian</option><option>Jain</option><option>Vegan</option><option>No preference</option></select></div>
+     <div class="f"><label for="rph">Phone / WhatsApp (optional)</label><input type="tel" id="rph" inputmode="tel" autocomplete="tel"></div>
+    </div>
+    <div class="f"><label for="rm">A blessing or message (optional)</label><textarea id="rm"></textarea></div>
+    <p class="err" id="rerr" role="alert"></p>
+    <button class="btn" type="submit" style="width:100%">Send RSVP</button>
+   </form>
+   <div class="done" id="rdone" tabindex="-1"><h3 id="rdh">Thank you</h3><p style="margin:0 auto">Your reply is ready. Send it to the family on WhatsApp so it reaches them.</p><div class="sum" id="rsum"></div><div class="acts" style="justify-content:center"><a class="btn" id="rwa" target="_blank" rel="noopener">Send on WhatsApp ↗</a><button class="btn ghost" id="rcopy" type="button">Copy reply</button><button class="btn ghost" id="redit" type="button">Edit</button></div></div>
+  </div>
+ </div>
+</section>
+
+<!-- 17 · FINAL BLESSING -->
+<style>
+.fin{min-height:100svh;color:var(--snow);text-align:center;display:grid;place-items:center;overflow:hidden;padding-bottom:40px}
+.fin>.ph{position:absolute;inset:0;border-radius:0}
+.fin .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,32,43,.5),rgba(20,32,43,.88))}
+.fin .in{position:relative;z-index:2;max-width:760px}
+.fin .num{justify-content:center}
+.fin h2{font:400 clamp(64px,11vw,128px)/1 var(--script);color:#fff}
+.fin .msg{font:italic 400 clamp(20px,2.3vw,25px)/1.5 var(--serif);margin:16px auto}
+.fin .sig{font:500 13px var(--cin);letter-spacing:.3em;color:var(--sun)}
+.fin .acts{justify-content:center;margin-top:30px}
+.maker{margin:30px auto 0;max-width:520px;text-align:left}
+.maker label{font:500 12px var(--cin);letter-spacing:.18em;color:var(--sun)}
+.mrow{display:flex;gap:8px;margin-top:8px}
+.mrow input{flex:1;font:400 16px var(--sans);padding:11px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.1);color:#fff}
+.mrow input::placeholder{color:rgba(255,255,255,.6)}
+.tag{font:500 14px var(--cin);letter-spacing:.2em;margin-top:24px;color:var(--sun)}
+.foot{position:relative;z-index:2;font-size:13px;color:rgba(247,245,240,.7);margin-top:40px}
+.foot details{margin-top:8px}.foot summary{cursor:pointer;min-height:44px;display:inline-flex;align-items:center}
+.foot ul{list-style:none;padding:0;margin:8px 0;columns:2 220px;text-align:left}
+.qr{position:fixed;inset:0;z-index:96;background:rgba(10,16,22,.9);display:none;place-items:center}
+.qr.open{display:grid}
+.qr .box{background:#fff;color:var(--ink);border-radius:12px;padding:28px;text-align:center;max-width:320px}
+#qrc{width:220px;height:220px;margin:14px auto;display:grid;place-items:center}
+#qrc img,#qrc canvas{width:220px;height:220px}
+</style>
+<section class="ch fin dark" id="farewell" data-title="Final Blessing">
+ <figure class="ph" data-p="peak_sun" data-size="2000" data-sizes="100vw"></figure>
+ <div class="shade"></div>
+ <div class="in rv">
+  <p class="num">17 · THE FINAL BLESSING</p>
+  <h2>Dhanyavaad</h2>
+  <p class="msg">We hope you'll come for the wedding and stay for the mountains. Thank you for every mile you'll travel and every blessing you'll bring.</p>
+  <p class="sig">WITH LOVE · AARADHYA &amp; NAMAN</p>
+  <div class="acts">
+   <a class="btn warm" id="shWa" target="_blank" rel="noopener">Share on WhatsApp</a>
+   <button class="btn ghost l" id="shCopy">Copy link</button>
+   <button class="btn ghost l" id="shQr">QR code</button>
+   <button class="btn ghost l" id="shNative" hidden>Share</button>
+  </div>
+  <form class="maker" id="maker"><label for="mk">CREATE A PERSONAL INVITATION LINK</label><div class="mrow"><input id="mk" placeholder="Guest name, e.g. Bhatia family" maxlength="60" autocomplete="off"><button class="btn warm sm" type="submit">Create</button></div><div class="mrow" id="mkOut" hidden><input id="mkLink" readonly aria-label="Personal invitation link"><a class="btn ghost l sm" id="mkWa" target="_blank" rel="noopener">WhatsApp</a></div></form>
+  <p class="tag">#NamanKiAaradhya</p>
+  <div class="foot">
+   <p style="margin:0 auto">Sample invitation: names, dates, venue and stories are placeholders. The photographs are from Unsplash and show other couples and real places, not Naman &amp; Aaradhya.</p>
+   <details><summary>Photo credits</summary><ul id="credits"></ul><p style="margin:0 auto">All photographs via <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a>, free under the Unsplash License.</p></details>
+  </div>
+ </div>
+</section>
+</main>
+<div class="qr" id="qr" role="dialog" aria-modal="true" aria-labelledby="qrH"><div class="box"><h3 id="qrH" style="font:500 24px var(--serif)">Scan to open the invitation</h3><div id="qrc"></div><p id="qrU" style="font-size:12px;word-break:break-all"></p><button class="btn" id="qrX">Close</button></div></div>
+
+<!-- print-only invitation -->
+<style>
+.printcard{display:none}
+@media print{body>*:not(.printcard){display:none!important}.printcard{display:block;font-family:Georgia,serif;text-align:center;padding:40px;color:#1F3A33}.printcard h1{font:400 48px var(--script)}.printcard table{margin:20px auto;border-collapse:collapse;text-align:left}.printcard td,.printcard th{padding:6px 12px;border-bottom:1px solid #ccc}}
+</style>
+<article class="printcard" id="printcard" aria-hidden="true"></article>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+<script>
+{
+/* ───────── CONTENT — edit here ───────── */
+const WEDDING = new Date("2027-02-13T10:30:00+05:30");
+const RSVP_PHONE = "";            // family WhatsApp number with country code, e.g. "9198XXXXXXXX"
+const VENUE = "The Ridge Estate, Landour Road, Mussoorie, Uttarakhand";
+const MAPS = "https://www.google.com/maps/search/?api=1&query=Landour+Mussoorie+Uttarakhand";
+// key: [unsplash id, alt text, photographer, username, photo page slug]
+const P = {
+ sangla:["1768054110013-a6104347cf79","Snow-capped mountains above a green hillside in Sangla, Himachal Pradesh","Mustafa Fatemi","solaticace","snow-capped-mountains-rise-above-a-lush-green-hillside-G9DG58EO4Ss"],
+ shimla:["1633453183486-639164d71687","The snow-capped Himalayan range seen across a valley","UnKknown Traveller","kushlav","a-view-of-a-mountain-range-with-snow-capped-mountains-in-the-distance-qB8mVTFr3C0"],
+ temple_wood:["1766123181274-77a6e5fc5f1b","A hill temple of stone with ornate wooden balconies","Shadow Frames Photography","shadowframesin","ancient-stone-temple-with-ornate-wooden-balconies-OYntXG83E-c"],
+ pines:["1766123181393-4311752b1bca","Tall pine trees against a bright teal sky","Shadow Frames Photography","shadowframesin","tall-pine-trees-against-a-bright-teal-sky-3YDf-IOFrOk"],
+ balcony:["1766123179989-fa08f0082d65","An old wooden balcony with a tin roof under trees","Shadow Frames Photography","shadowframesin","old-wooden-balcony-with-rusty-roof-under-trees-biLQREPd5Ps"],
+ meadow:["1761820228631-a6a6a600a333","A grassy meadow with trees under a cloudy sky","Shadow Frames Photography","shadowframesin","grassy-field-with-trees-under-a-cloudy-sky-GdC8j84Mgik"],
+ peak_cloud:["1760277872659-a632dbcf3490","A snow-capped peak emerging from clouds","Shadow Frames Photography","shadowframesin","snow-capped-mountain-peak-emerges-from-clouds-Jg8xcCo6jA4"],
+ peak_sun:["1760277873078-cbdfbcb1f3b6","A snow-capped peak bathed in sunlight","Shadow Frames Photography","shadowframesin","snow-capped-mountain-peak-bathed-in-sunlight-soX4-gTn3vE"],
+ range:["1735569299361-8a341ea44ccd","A mountain range seen from a distance","Shadow Frames Photography","shadowframesin","a-view-of-a-mountain-range-from-a-distance-PsH3dKVGJDU"],
+ snow_bride:["1630526720753-aa4e71acf67d","A bride in red and white standing on snow","Sean Williams","studiowilliams","woman-in-red-and-white-dress-standing-on-snow-covered-ground-during-daytime-d-jyMeP6uNQ"],
+ garlands:["1794599093982-25d249b04c00","A couple in traditional attire wearing large floral garlands","Sabesh Photography","sabesh","wedding-couple-in-traditional-attire-with-garlands-gout06xmndk"],
+ kiss:["1794599093910-94be7852d9c0","A groom in a cream sherwani kissing his bride","Sabesh Photography","sabesh","bride-and-groom-in-traditional-attire-TUmjuM2MZd4"],
+ couple_sofa:["1794599093984-aa41cc84756a","A bride and groom in traditional attire on an ornate sofa","Sabesh Photography","sabesh","bride-and-groom-in-wedding-attire-vXZqSn3dw-U"],
+ ritual_fruit:["1794599094235-e97b301b5817","A couple performing a ritual with fruit and flower petals","Sabesh Photography","sabesh","bride-and-groom-performing-wedding-ritual-Jfk3CqsOGeE"],
+ ritual_plant:["1794599094476-a71887ab38ea","A couple performing a ritual with a small sapling","Sabesh Photography","sabesh","bride-and-groom-performing-wedding-ritual-hDjdfZPeCko"],
+ couple_chairs:["1794599094083-db2a19668f81","A bride and groom seated on carved chairs","Sabesh Photography","sabesh","bride-and-groom-in-traditional-wedding-attire-k6ZqrYzqePY"],
+ procession:["1794599094138-e7b917377208","A bride and groom walking in, flanked by women in green saris","Sabesh Photography","sabesh","bride-and-groom-at-wedding-ceremony-uQzBe6_sDto"],
+ toe_ring:["1794599094235-395c916e9f00","The groom placing a toe ring on the bride's foot","Sabesh Photography","sabesh","groom-placing-ring-on-brides-toe-EkKvBXWiNJs"],
+ guests:["1794599094412-2c56937f7268","The couple surrounded by family and guests","Sabesh Photography","sabesh","bride-and-groom-at-wedding-ceremony-wd8DB7Wtg0E"],
+ ritual_pot:["1794599094522-e98ce4acd07a","A ritual with a decorated brass pot","Sabesh Photography","sabesh","bride-and-groom-performing-wedding-ritual-DViT7vNWt0M"],
+ families:["1794599094286-5604ec4fc420","Both families gathered in traditional attire","Sabesh Photography","sabesh","traditional-hindu-wedding-ceremony-celebration-oQayz-bdegY"],
+ henna:["1794599094045-00ae2c983c15","A couple with floral garlands and henna-patterned hands","Sabesh Photography","sabesh","bride-and-groom-in-traditional-wedding-B1BuSxY9Zjk"],
+ golden_pot:["1794599094209-0f24a6dedc2b","A ritual with a golden kalash","Sabesh Photography","sabesh","bride-and-groom-performing-wedding-ritual-IpKNvlxWGgM"],
+ temple_hands:["1794597876576-f76adb6118f1","A couple holding hands inside a temple","Sabesh Photography","sabesh","couple-in-traditional-wedding-attire-SwUal1iN1mA"],
+ bride_red:["1794599017950-4108c7bb5a94","A bride in a red silk saree on a decorated couch","Sabesh Photography","sabesh","woman-in-red-sari-at-wedding-ceremony-ePhG2VJ0k-4"],
+ red_steps:["1792659804038-6da9d8385a60","A bride in a red sari and veil on white temple steps","Sabesh Photography","sabesh","person-in-red-sari-at-temple-oSNHTnNawdo"],
+ red_fan:["1792659804098-151fa815826a","A woman in a maroon sari holding a red fan against autumn leaves","Sabesh Photography","sabesh","woman-in-sari-holding-red-fan-Fs0jp56zt_0"],
+ groom_lift:["1795450175355-5a7a12e80578","The groom lifted high by his friends","Sabesh Photography","sabesh","men-lifting-man-on-green-grass-dEiapqi6bN4"],
+ guests_dance:["1765881274684-b3c89dd44882","Guests in silk sarees celebrating together","Sabesh Photography","sabesh","group-of-women-in-purple-sarees-standing-in-a-circle-C1GZW27Aan4"]
+};
+const EVENTS = [
+ {k:"haldi",n:"Haldi",s:"2027-02-11T10:00:00+05:30",h:3,v:"The Sun Terrace",d:"Yellows & whites, plus a light woollen"},
+ {k:"mehendi",n:"Mehendi",s:"2027-02-11T15:30:00+05:30",h:3.5,v:"The Deodar Garden",d:"Greens & pastels, plus a warm shawl"},
+ {k:"sangeet",n:"Sangeet",s:"2027-02-12T19:00:00+05:30",h:5,v:"The Ridge Lawn, by the bonfire",d:"Festive: velvet & sequins welcome"},
+ {k:"wedding",n:"Baraat & Pheras",s:"2027-02-13T09:30:00+05:30",h:4,t:"Baraat 9:30 AM · Pheras 10:30 AM",v:"The Himalayan Mandap",d:"Traditional, layered for the morning chill"},
+ {k:"reception",n:"Reception",s:"2027-02-13T19:30:00+05:30",h:4,v:"The Glasshouse Ballroom",d:"Evening formal: bandhgala, saree, gown"}
+];
+const FAMILIES = {
+ bride:{bless:"May your home be as steady as the mountains and as warm as a winter fire.",tiers:[["Grandparents",[["Smt. Shanti Devi Mathur","Dadi"],["Shri Gopal Mathur","Nanaji"]]],["Parents",[["Smt. Kavita Mathur","Mother"],["Shri Raghav Mathur","Father"]]],["Siblings",[["Ishaan Mathur","Brother"]]],["Family",[["Mr. & Mrs. Vikram Saxena","Mama & Mami"],["Ms. Tara Mathur","Cousin"]]]]},
+ groom:{bless:"Like the river that begins in the snow, may your love only grow as it travels.",tiers:[["Grandparents",[["Shri Mahendra Nath Sharma","Dadaji"],["Smt. Pushpa Sharma","Dadi"]]],["Parents",[["Smt. Sunita Sharma","Mother"],["Shri Arvind Sharma","Father"]]],["Siblings",[["Riya Sharma","Sister"]]],["Family",[["Mr. & Mrs. Rakesh Joshi","Chacha & Chachi"],["Mr. Kunal Sharma","Cousin"]]]]}
+};
+const RITUALS = [
+ ["Ganesh Puja","The day begins with prayers to Ganesha, remover of obstacles, in the old hill-temple way.","golden_pot"],
+ ["Baraat","The groom and his family dance their way up the ridge to the dhol and the shehnai.","guests"],
+ ["Jaimala","Garlands of marigold and rose are exchanged, with both sides trying to lift their side higher.","garlands"],
+ ["Kanyadaan","The bride's parents place her hand in the groom's: the most emotional moment of the day.","temple_hands"],
+ ["Saat Phere","Seven rounds of the sacred fire. Each one is a vow, and the seventh is friendship.","ritual_pot"],
+ ["Sindoor & Mangalsutra","Vermilion and the sacred necklace mark the start of married life.","toe_ring"],
+ ["Vidaai","A tearful, joyful farewell. The bride throws rice back over her shoulder to bless the home she leaves.","red_steps"]
+];
+const MANDAP = [
+ ["The view",50,22,"We chose the mandap's site for one reason: on a clear morning the snow peaks line up right behind it. The mountains are our first witness."],
+ ["Deodar pillars",27,55,"The four pillars are deodar cedar, the hill tree of the gods. They stand for the four aims of life: dharma, artha, kama and moksha."],
+ ["Marigold toran",50,36,"Strings of marigold and mango leaves hang across the entrance. They are said to keep bad luck out and let joy in."],
+ ["Agni",50,80,"The sacred fire is the eternal witness. Every vow of the pheras is taken around it, and its smoke carries the prayers upward."],
+ ["Kalash",36,86,"Brass pots of water topped with leaves and coconut stand for abundance and a full life."]
+];
+const GALLERY = [["garlands","Couple"],["snow_bride","Couple"],["kiss","Couple"],["shimla","The Hills"],["procession","Ceremony"],["henna","Mehendi"],["temple_wood","The Hills"],["ritual_fruit","Ceremony"],["guests_dance","Celebrations"],["peak_cloud","The Hills"],["couple_chairs","Couple"],["groom_lift","Celebrations"],["pines","The Hills"],["toe_ring","Ceremony"],["red_fan","Couple"],["families","Celebrations"]];
+const PACK = ["Thermal layers","Warm shawl","Puffer jacket","Gloves","Comfortable shoes for slopes","Lip balm","Sunglasses"];
+
+/* ───────── helpers ───────── */
+const $ = (s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc = s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const small = innerWidth<700;
+const G = window.gsap && window.ScrollTrigger ? window.gsap : null;
+if(G) G.registerPlugin(ScrollTrigger);
+document.documentElement.classList.add("js");
+const url = (id,w)=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=70`;
+const credit = k=>{const p=P[k];return p?`Photo: <a href="https://unsplash.com/photos/${p[4]}" target="_blank" rel="noopener">${esc(p[2])}</a> / Unsplash`:""};
+const fmtD = d=>new Date(d).toLocaleDateString("en-IN",{timeZone:"Asia/Kolkata",weekday:"long",day:"numeric",month:"long",year:"numeric"});
+const fmtT = d=>new Date(d).toLocaleTimeString("en-IN",{timeZone:"Asia/Kolkata",hour:"numeric",minute:"2-digit"});
+const toast = m=>{const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("on"),2200)};
+
+/* photos: build <img> into every figure[data-p]; keep the illustrated fallback if a photo can't load */
+function photo(fig){
+  const k=fig.dataset.p, p=P[k]; if(!p||fig.querySelector("img")) return;
+  const w=+fig.dataset.size||1000, im=new Image();
+  im.alt=p[1]; im.decoding="async"; im.loading=fig.dataset.eager?"eager":"lazy";
+  im.srcset=[.5,1,1.5].map(f=>`${url(p[0],Math.round(w*f))} ${Math.round(w*f)}w`).join(", ");
+  im.sizes=fig.dataset.sizes||"(max-width: 800px) 100vw, 50vw";
+  im.src=url(p[0],w);
+  im.addEventListener("load",()=>im.classList.add("ok"));
+  im.addEventListener("error",()=>im.remove());
+  fig.prepend(im);
+  if(!fig.dataset.nocr){const c=document.createElement("figcaption");c.className="cr";c.innerHTML=credit(k);fig.appendChild(c)}
+}
+
+/* ───────── render data-driven parts ───────── */
+const calLink=e=>{const s=new Date(e.s),en=new Date(s.getTime()+e.h*36e5),z=d=>d.toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,"");return "https://calendar.google.com/calendar/render?"+new URLSearchParams({action:"TEMPLATE",text:`${e.n} · Naman & Aaradhya`,dates:`${z(s)}/${z(en)}`,location:`${e.v}, ${VENUE}`,details:`Dress: ${e.d}`})};
+$$("[data-ev]").forEach(el=>{const e=EVENTS.find(x=>x.k===el.dataset.ev); if(!e) return;
+  el.innerHTML=`<dl class="meta"><div><dt>DATE</dt><dd>${esc(fmtD(e.s))}</dd></div><div><dt>TIME</dt><dd>${esc(e.t||fmtT(e.s))}</dd></div><div><dt>VENUE</dt><dd>${esc(e.v)}</dd></div><div><dt>DRESS</dt><dd>${esc(e.d)}</dd></div></dl>
+  <div class="acts"><a class="btn sm" href="${esc(calLink(e))}" target="_blank" rel="noopener">Add to Google Calendar</a><button class="btn ghost sm" data-ics="${e.k}">Apple / Outlook (.ics)</button><a class="btn ghost sm" href="${MAPS}" target="_blank" rel="noopener">Directions</a></div>`});
+$("#cardList").innerHTML=EVENTS.map(e=>`<li><b>${esc(e.n)}</b><span>${esc(new Date(e.s).toLocaleDateString("en-IN",{timeZone:"Asia/Kolkata",weekday:"short",day:"numeric",month:"short"}))} · ${esc(e.t?e.t.split("·")[1].replace("Pheras","").trim():fmtT(e.s))}</span></li>`).join("");
+$("#rit").innerHTML=RITUALS.map((r,i)=>`<article class="rc" role="listitem"><figure class="ph" data-p="${r[2]}" data-size="600" data-nocr="1"></figure><div class="tx"><span class="n">${String(i+1).padStart(2,"0")}</span><h3>${esc(r[0])}</h3><p>${esc(r[1])}</p></div></article>`).join("");
+$("#revs").innerHTML=EVENTS.map(e=>`<label><input type="checkbox" name="ev" value="${esc(e.n)}" checked><span>${esc(e.n)}</span></label>`).join("");
+$("#pack").innerHTML=PACK.map((p,i)=>`<label><input type="checkbox" data-i="${i}">${esc(p)}</label>`).join("");
+const cats=["All",...new Set(GALLERY.map(g=>g[1]))];
+$("#filters").innerHTML=cats.map((c,i)=>`<button data-c="${esc(c)}" aria-pressed="${i===0}">${esc(c)}</button>`).join("");
+$("#mas").innerHTML=GALLERY.map((g,i)=>`<button data-i="${i}" data-c="${esc(g[1])}" aria-label="Open: ${esc(P[g[0]][1])}"><figure class="ph" data-p="${g[0]}" data-size="600" data-nocr="1" style="aspect-ratio:${["3/4","4/5","1/1","4/3"][i%4]}"></figure><span class="gc">${esc(P[g[0]][1])}</span></button>`).join("");
+$("#credits").innerHTML=Object.keys(P).map(k=>`<li>${credit(k)}</li>`).join("");
+$$("figure[data-p]").forEach(photo);
+
+/* personal greeting via ?to=Name (or #to-Name) */
+const guest=(new URLSearchParams(location.search).get("to")||(location.hash.startsWith("#to-")?decodeURIComponent(location.hash.slice(4)).replace(/-/g," "):"")).trim().slice(0,60);
+if(guest){$$(".gname").forEach(s=>s.textContent=guest);$("#opDear").hidden=false;$$(".dear").forEach(d=>d.hidden=false)}
+
+/* ───────── opening ───────── */
+(function(){
+  let pines="";for(let i=0;i<34;i++){const x=i*44+(i*37%20),h=60+(i*53%60);pines+=`<use href="#pine" x="${x}" y="${150-h+(i%3)*12}" width="${h*.42}" height="${h}" fill="#1F3A33"/>`}
+  $("#opPines").insertAdjacentHTML("beforeend",pines);
+  let t="";const n=small?8:16,w=1200/n;for(let i=0;i<n;i++){const x=i*w+w/2,len=36+(i*29%4)*10;for(let y=8;y<len;y+=8)t+=`<circle cx="${x}" cy="${y}" r="4.5" fill="${(y/8)%2?"#F2A900":"#E8790C"}"/>`;t+=`<path d="M${x} ${len}l-5 9h10z" fill="#1F3A33"/>`}
+  $("#toran").innerHTML=`<path d="M0 5Q300 26 600 5T1200 5" stroke="#5A3E2B" stroke-width="3" fill="none"/><g id="torG">${t}</g>`;
+})();
+const op=$(".opening");
+if(G&&!reduce){
+  G.timeline({defaults:{ease:"power3.out"}})
+   .from(".op-dawn",{opacity:0,duration:3.2,ease:"sine.inOut"},0)
+   .to(".op-stars",{opacity:0,duration:2.6},.6)
+   .from(".op-sun",{yPercent:90,scale:.7,duration:3.4,ease:"sine.out"},.2)
+   .from(".m1",{yPercent:30,duration:2.4},.2).from(".m2",{yPercent:40,duration:2.4},.35).from(".m3",{yPercent:50,duration:2.4},.5).from(".m4",{yPercent:60,duration:2.4},.65)
+   .from(".op-mist.a",{x:-200,opacity:0,duration:3},.4).from(".op-mist.b",{x:200,opacity:0,duration:3},.5)
+   .from("#torG",{y:-90,duration:1.6,ease:"bounce.out"},1.2)
+   .from(".op-copy>*",{y:30,opacity:0,stagger:.16,duration:1.1},1.5);
+  G.to(".op-mist.a",{x:"+=80",duration:9,yoyo:true,repeat:-1,ease:"sine.inOut"});
+  G.to(".op-mist.b",{x:"-=80",duration:11,yoyo:true,repeat:-1,ease:"sine.inOut"});
+}
+function enter(music){
+  if(music) startMusic(true);
+  const done=()=>{op.classList.add("gone");document.body.classList.remove("is-opening");introHero();window.ScrollTrigger&&ScrollTrigger.refresh()};
+  if(G&&!reduce){G.timeline({onComplete:done}).to(".op-copy",{opacity:0,y:-30,duration:.6}).to(".m4",{yPercent:100,duration:1.1,ease:"power3.in"},.1).to(".m3",{yPercent:100,duration:1.1,ease:"power3.in"},.2).to([".op-mist.a",".op-mist.b"],{scale:3,opacity:1,duration:1.2},.2).to(op,{opacity:0,duration:.8},1)}
+  else done();
+}
+$$(".op-enter").forEach(b=>b.addEventListener("click",()=>enter(b.dataset.music==="1")));
+function introHero(){ if(!G||reduce) return; G.from(".beg h2, .beg .lead, .beg .when, .beg .cd",{y:40,opacity:0,stagger:.12,duration:1.2,ease:"power3.out"}); G.from(".beg .arch",{y:60,opacity:0,scale:.95,duration:1.4,ease:"power3.out"},.2) }
+
+/* ───────── reveal on scroll ───────── */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12,rootMargin:"0px 0px -40px 0px"});
+$$(".rv").forEach(el=>io.observe(el));
+
+/* ───────── chapter rail, sheet, progress ───────── */
+const secs=$$("main>section[data-title]");
+const items=secs.map((s,i)=>`<li><a href="#${s.id}" data-id="${s.id}"><b></b><span>${String(i+1).padStart(2,"0")} · ${esc(s.dataset.title)}</span></a></li>`).join("");
+$("#rail ol").innerHTML=items;
+$("#sheet ol").innerHTML=secs.map((s,i)=>`<li><a href="#${s.id}"><small>${String(i+1).padStart(2,"0")}</small>${esc(s.dataset.title)}</a></li>`).join("");
+const railLinks=$$("#rail a");
+const sio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const i=secs.indexOf(e.target);railLinks.forEach(a=>a.classList.toggle("on",a.dataset.id===e.target.id));$("#rail").classList.toggle("dk",e.target.classList.contains("dark"));$("#chNum").textContent=String(i+1).padStart(2,"0");$("#chName").textContent=e.target.dataset.title}),{rootMargin:"-48% 0px -50% 0px"});
+secs.forEach(s=>sio.observe(s));
+const sheet=$("#sheet"),chBtn=$("#chBtn");
+chBtn.addEventListener("click",()=>{sheet.classList.add("open");chBtn.setAttribute("aria-expanded","true");$("#sheetX").focus()});
+const closeSheet=()=>{sheet.classList.remove("open");chBtn.setAttribute("aria-expanded","false")};
+$("#sheetX").addEventListener("click",closeSheet);sheet.addEventListener("click",e=>{if(e.target.closest("a"))closeSheet()});
+addEventListener("scroll",()=>{const h=document.documentElement.scrollHeight-innerHeight;$("#prog").style.transform=`scaleX(${h>0?scrollY/h:0})`},{passive:true});
+
+/* ───────── countdown ───────── */
+function tick(){let ms=Math.max(0,WEDDING-new Date());const v={d:Math.floor(ms/864e5)};ms-=v.d*864e5;v.h=Math.floor(ms/36e5);ms-=v.h*36e5;v.m=Math.floor(ms/6e4);v.s=Math.floor((ms-v.m*6e4)/1e3);
+  $$("[data-cd]").forEach(b=>b.textContent=b.dataset.cd==="d"?v.d:String(v[b.dataset.cd]).padStart(2,"0"))}
+tick();setInterval(tick,1000);
+
+/* ───────── invitation card: drag to turn ───────── */
+const card=$("#card"),stage=$("#stage");let rot=0,drag=null;
+const setRot=(r,anim)=>{rot=r;card.style.transition=anim?"":"none";card.style.transform=`rotateY(${r}deg)`};
+stage.addEventListener("pointerdown",e=>{drag={x:e.clientX,r:rot};stage.setPointerCapture(e.pointerId)});
+stage.addEventListener("pointermove",e=>{if(!drag)return;setRot(drag.r+(e.clientX-drag.x)*.6,false)});
+const endDrag=()=>{if(!drag)return;drag=null;setRot(Math.round(rot/180)*180,true)};
+stage.addEventListener("pointerup",endDrag);stage.addEventListener("pointercancel",endDrag);
+$("#turn").addEventListener("click",()=>setRot(rot+180,true));
+card.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();setRot(rot+180,true)}});
+if(G&&!reduce) G.to(stage,{y:-10,duration:3,yoyo:true,repeat:-1,ease:"sine.inOut"});
+$("#printBtn").addEventListener("click",()=>{
+  $("#printcard").innerHTML=`<p>॥ श्री गणेशाय नमः ॥</p>${guest?`<p>For ${esc(guest)}</p>`:""}<p>The families of Smt. Kavita &amp; Shri Raghav Mathur and Smt. Sunita &amp; Shri Arvind Sharma request the pleasure of your company at the wedding of</p><h1>Aaradhya &amp; Naman</h1><table>${EVENTS.map(e=>`<tr><th>${esc(e.n)}</th><td>${esc(fmtD(e.s))}<br>${esc(e.t||fmtT(e.s))}</td><td>${esc(e.v)}<br><i>${esc(e.d)}</i></td></tr>`).join("")}</table><p>${esc(VENUE)}</p>`;
+  try{window.print()}catch(err){toast("Printing isn't available here")}
+});
+
+/* ───────── families ───────── */
+function showFam(side){
+  const f=FAMILIES[side];
+  $$(".split button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.side===side));
+  $$(".tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.side===side));
+  $("#tree").setAttribute("aria-labelledby","t-"+side);
+  $("#tree").innerHTML=f.tiers.map(([t,m])=>`<div class="tier"><p>${esc(t)}</p><div class="row">${m.map(x=>`<button class="mem" aria-pressed="false"><b>${esc(x[0])}</b><small>${esc(x[1])}</small></button>`).join("")}</div></div><div class="tline"></div>`).join("")+`<div class="tier"><span class="couple-node">${side==="bride"?"Aaradhya":"Naman"}</span></div>`;
+  $("#fbless").textContent="“"+f.bless+"”";
+  if(G&&!reduce) G.from("#tree .mem",{y:16,opacity:0,stagger:.05,duration:.5,ease:"power2.out"});
+}
+$$(".split button,.tabs button").forEach(b=>b.addEventListener("click",()=>showFam(b.dataset.side)));
+$("#tree").addEventListener("click",e=>{const m=e.target.closest(".mem");if(m)m.setAttribute("aria-pressed",m.getAttribute("aria-pressed")!=="true")});
+showFam("bride");
+
+/* ───────── story: swap the sticky photo as each step arrives ───────── */
+const stepEls=$$("#steps li"),frames=$$(".st-stage .ph");
+const stio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const i=stepEls.indexOf(e.target);stepEls.forEach((s,j)=>s.classList.toggle("on",j===i));frames.forEach((f,j)=>f.classList.toggle("on",j===i))}),{rootMargin:"-45% 0px -45% 0px"});
+stepEls.forEach(s=>stio.observe(s));
+
+/* ───────── the hills: pinned horizontal journey on desktop ───────── */
+const lt=$("#landTrack");
+$("#lPrev").addEventListener("click",()=>lt.scrollBy({left:-lt.clientWidth*.8,behavior:"smooth"}));
+$("#lNext").addEventListener("click",()=>lt.scrollBy({left:lt.clientWidth*.8,behavior:"smooth"}));
+if(G&&!reduce){
+  G.matchMedia().add("(min-width: 901px)",()=>{
+    const sec=$("#hills"); sec.classList.add("pin");
+    const dist=()=>Math.max(0,lt.scrollWidth-sec.clientWidth+80);
+    const tw=G.to(lt,{x:()=>-dist(),ease:"none",scrollTrigger:{trigger:sec,start:"top top",end:()=>"+="+dist(),pin:true,scrub:.8,invalidateOnRefresh:true}});
+    return()=>{sec.classList.remove("pin");G.set(lt,{x:0})};
+  });
+}
+
+/* ───────── haldi petals ───────── */
+$("#marigolds").innerHTML=reduce?"":Array.from({length:small?10:20},(_,i)=>`<i style="left:${(i*41)%100}%;animation-duration:${7+(i*7)%8}s;animation-delay:${-(i*1.3)%10}s;--dx:${(i%2?1:-1)*(40+(i*13)%90)}px;--r:${360+(i*47)%360}deg"></i>`).join("");
+
+/* ───────── mehendi: henna mandala draws itself ───────── */
+(function(){
+  let s=`<circle cx="100" cy="100" r="12"/><circle cx="100" cy="100" r="30"/><circle cx="100" cy="100" r="62"/><circle cx="100" cy="100" r="88"/>`;
+  for(let i=0;i<12;i++){const a=i*Math.PI/6,b=a+Math.PI/12,c=a-Math.PI/12;const P2=(r,t)=>`${(100+Math.cos(t)*r).toFixed(1)} ${(100+Math.sin(t)*r).toFixed(1)}`;
+    s+=`<path d="M${P2(30,c)} Q${P2(48,a)} ${P2(62,a)} Q${P2(48,a)} ${P2(30,b)}"/><path d="M${P2(62,a)} Q${P2(80,b)} ${P2(88,a)} Q${P2(80,c)} ${P2(62,a)}"/>`;
+    s+=`<circle cx="${(100+Math.cos(b)*75).toFixed(1)}" cy="${(100+Math.sin(b)*75).toFixed(1)}" r="2.4"/>`}
+  const h=$("#henna"); h.innerHTML=s;
+  $$("path,circle",h).forEach(el=>{try{el.style.setProperty("--l",Math.ceil(el.getTotalLength()+2))}catch(e){}});
+  io.observe(h);
+})();
+
+/* ───────── sangeet: rising embers (only while visible) ───────── */
+(function(){
+  const c=$("#embers"),x=c.getContext("2d");let W,H,run=false,raf,E=[];
+  const N=reduce?0:(small?40:80);
+  const size=()=>{W=c.clientWidth;H=c.clientHeight;c.width=W;c.height=H};
+  const mk=()=>({x:W/2+(Math.random()-.5)*120,y:H*.62+Math.random()*40,v:.4+Math.random()*1.2,r:.8+Math.random()*2,dx:(Math.random()-.5)*.6,life:0,max:200+Math.random()*200});
+  function f(){x.clearRect(0,0,W,H);for(const e of E){e.y-=e.v;e.x+=e.dx+Math.sin(e.life/20)*.3;e.life++;if(e.life>e.max||e.y<0)Object.assign(e,mk());const a=1-e.life/e.max;x.fillStyle=`rgba(255,${150+Math.round(80*a)},80,${a})`;x.beginPath();x.arc(e.x,e.y,e.r,0,6.28);x.fill()}raf=requestAnimationFrame(f)}
+  size();E=Array.from({length:N},()=>{const e=mk();e.life=Math.random()*e.max;return e});
+  new ResizeObserver(size).observe(c);
+  if(N) new IntersectionObserver(([en])=>{if(en.isIntersecting&&!run){run=true;f()}else if(!en.isIntersecting&&run){run=false;cancelAnimationFrame(raf)}}).observe(c);
+})();
+$("#eqz").innerHTML=Array.from({length:28},(_,i)=>`<i style="animation-delay:${-(i%7)/7}s;animation-duration:${.5+(i*13%10)/14}s"></i>`).join("");
+
+/* ───────── mandap: layered parallax + hotspots ───────── */
+(function(){
+  let tor="";for(let i=0;i<14;i++){const x=232+i*24.5;tor+=`<path d="M${x} 157q-3 14 0 24q3 8 0 16" stroke="#E9A23B" stroke-width="5" fill="none"/>`}
+  $("#mTor").innerHTML=tor;
+  let str="";[221,579].forEach(px=>{for(let y=170;y<430;y+=10)str+=`<circle cx="${(px+Math.sin(y/14)*12).toFixed(1)}" cy="${y}" r="4" fill="${y%20?"#F2A900":"#E8790C"}"/>`});
+  $("#mStr").innerHTML=str;
+  const scene=$("#scene"),layers=$$(".ly",scene);
+  scene.insertAdjacentHTML("beforeend",MANDAP.map((m,i)=>`<button class="hs${i?"":" on"}" data-i="${i}" style="left:${m[1]}%;top:${m[2]}%" aria-label="${esc(m[0])}"><span></span></button>`).join(""));
+  $("#mChips").innerHTML=MANDAP.map((m,i)=>`<button data-i="${i}" class="${i?"":"on"}">${esc(m[0])}</button>`).join("");
+  const show=i=>{$("#mH").textContent=MANDAP[i][0];$("#mP").textContent=MANDAP[i][3];$$(".hs,#mChips button").forEach(b=>b.classList.toggle("on",+b.dataset.i===i))};
+  scene.addEventListener("click",e=>{const b=e.target.closest(".hs");if(b)show(+b.dataset.i)});
+  $("#mChips").addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(+b.dataset.i)});
+  show(0);
+  if(G&&!reduce){
+    const qs=layers.map(l=>({x:G.quickTo(l,"x",{duration:.9,ease:"power3"}),y:G.quickTo(l,"y",{duration:.9,ease:"power3"}),d:+l.dataset.d}));
+    scene.addEventListener("pointermove",e=>{const r=scene.getBoundingClientRect(),nx=(e.clientX-r.left)/r.width-.5,ny=(e.clientY-r.top)/r.height-.5;qs.forEach(q=>{q.x(-nx*q.d);q.y(-ny*q.d*.5)})});
+    scene.addEventListener("pointerleave",()=>qs.forEach(q=>{q.x(0);q.y(0)}));
+    layers.forEach(l=>G.fromTo(l,{yPercent:+l.dataset.d/6},{yPercent:-l.dataset.d/6,ease:"none",scrollTrigger:{trigger:scene,start:"top bottom",end:"bottom top",scrub:true}}));
+  }
+})();
+
+/* ───────── reception fairy lights ───────── */
+$("#fairy").innerHTML=[0,1,2].map(t=>`<svg viewBox="0 0 1200 180" preserveAspectRatio="none"><path d="M0 10Q600 ${150-t*36} 1200 10"/>${Array.from({length:31},(_,n)=>{const r=n/30;return `<circle cx="${r*1200}" cy="${(10+2*r*(1-r)*(140-t*36)).toFixed(1)}" r="3.6" style="--d:${(n%6)*.3}s"/>`}).join("")}</svg>`).join("");
+
+/* ───────── packing list (remembered on this device) ───────── */
+let packed=[];try{packed=JSON.parse(localStorage.getItem("hillsPack")||"[]")}catch(e){}
+$$("#pack input").forEach(c=>{c.checked=packed.includes(+c.dataset.i);c.addEventListener("change",()=>{packed=$$("#pack input").filter(x=>x.checked).map(x=>+x.dataset.i);try{localStorage.setItem("hillsPack",JSON.stringify(packed))}catch(e){}})});
+
+/* ───────── gallery + lightbox ───────── */
+let cur="All",li=0;
+const visible=()=>$$("#mas button").filter(b=>!b.hidden);
+$("#filters").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.c;$$("#filters button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+  $$("#mas button").forEach(x=>x.hidden=!(cur==="All"||x.dataset.c===cur));
+  if(G&&!reduce)G.from(visible(),{opacity:0,y:20,stagger:.04,duration:.5})});
+const lb=$("#lb"),lbF=$("#lbF");let last=null;
+function showLb(i){const v=visible();li=(i+v.length)%v.length;const k=GALLERY[+v[li].dataset.i][0];lbF.innerHTML="";lbF.removeAttribute("data-nocr");lbF.dataset.p=k;lbF.dataset.size="1800";lbF.dataset.sizes="100vw";lbF.dataset.eager="1";photo(lbF);$("#lbC").textContent=`${P[k][1]} · ${li+1} / ${v.length}`;lb.classList.remove("zoom");$("#lbZ").setAttribute("aria-pressed","false")}
+const openLb=i=>{last=document.activeElement;showLb(i);lb.classList.add("open");document.body.style.overflow="hidden";$("#lbX").focus()};
+const closeLb=()=>{lb.classList.remove("open");document.body.style.overflow="";last&&last.focus()};
+$("#mas").addEventListener("click",e=>{const b=e.target.closest("button");if(b)openLb(visible().indexOf(b))});
+$("#lbX").addEventListener("click",closeLb);$("#lbP").addEventListener("click",()=>showLb(li-1));$("#lbN").addEventListener("click",()=>showLb(li+1));
+$("#lbZ").addEventListener("click",()=>{const z=lb.classList.toggle("zoom");$("#lbZ").setAttribute("aria-pressed",z)});
+lb.addEventListener("click",e=>{if(e.target===lb)closeLb()});
+let sx=null;lb.addEventListener("pointerdown",e=>sx=e.clientX);lb.addEventListener("pointerup",e=>{if(sx===null)return;const d=e.clientX-sx;sx=null;if(Math.abs(d)>50)showLb(li+(d<0?1:-1))});
+addEventListener("keydown",e=>{if(e.key==="Escape"){closeSheet();if(lb.classList.contains("open"))closeLb();$("#qr").classList.remove("open")}if(!lb.classList.contains("open"))return;if(e.key==="ArrowRight")showLb(li+1);if(e.key==="ArrowLeft")showLb(li-1)});
+
+/* ───────── .ics for Apple / Outlook ───────── */
+document.addEventListener("click",e=>{const b=e.target.closest("[data-ics]");if(!b)return;const ev=EVENTS.find(x=>x.k===b.dataset.ics);const z=d=>d.toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,"");const s=new Date(ev.s),en=new Date(s.getTime()+ev.h*36e5);
+  const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//NamanAaradhya//EN","BEGIN:VEVENT",`UID:${ev.k}-naman-aaradhya`,`DTSTAMP:${z(new Date())}`,`DTSTART:${z(s)}`,`DTEND:${z(en)}`,`SUMMARY:${ev.n} · Naman & Aaradhya`,`LOCATION:${ev.v}\\, ${VENUE.replace(/,/g,"\\,")}`,`DESCRIPTION:Dress: ${ev.d}`,"END:VEVENT","END:VCALENDAR"].join("\r\n");
+  try{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([ics],{type:"text/calendar"}));a.download=`${ev.k}-naman-aaradhya.ics`;document.body.append(a);a.click();a.remove();toast("Calendar file downloaded")}catch(err){toast("Download isn't available here")}});
+
+/* ───────── RSVP ───────── */
+const rf=$("#rf");let gv=2;const KEY="hillsRsvp";
+const setG=n=>{gv=Math.max(1,Math.min(10,n));$("#gv").textContent=gv};
+$("#gm").addEventListener("click",()=>{setG(gv-1);save()});$("#gp").addEventListener("click",()=>{setG(gv+1);save()});
+const data=()=>({n:$("#rn").value,a:rf.att.value,g:gv,ev:$$("[name=ev]:checked",rf).map(x=>x.value),via:rf.via.value,d:$("#rd").value,ph:$("#rph").value,m:$("#rm").value});
+function save(){try{localStorage.setItem(KEY,JSON.stringify(data()))}catch(e){}}
+const sync=()=>{$("#more").style.display=rf.att.value==="no"?"none":""};
+rf.addEventListener("input",()=>{sync();save()});rf.addEventListener("change",sync);
+try{const d=JSON.parse(localStorage.getItem(KEY)||"null");if(d){$("#rn").value=d.n||guest||"";[...rf.att].forEach(r=>r.checked=r.value===d.a);setG(d.g||2);$$("[name=ev]",rf).forEach(x=>x.checked=(d.ev||[]).includes(x.value));[...rf.via].forEach(r=>r.checked=r.value===d.via);$("#rd").value=d.d||"Vegetarian";$("#rph").value=d.ph||"";$("#rm").value=d.m||""}else if(guest)$("#rn").value=guest}catch(e){}
+sync();
+let reply="";
+rf.addEventListener("submit",e=>{e.preventDefault();const d=data();
+  if(!d.n.trim()){$("#rerr").textContent="Please tell us your name.";$("#rn").focus();return}
+  if(d.a==="yes"&&!d.ev.length){$("#rerr").textContent="Please choose at least one event.";return}
+  $("#rerr").textContent="";const yes=d.a==="yes";
+  reply=`RSVP · Naman & Aaradhya, Mussoorie\nName: ${d.n.trim()}\n${yes?"Joyfully accepts":"Regretfully declines"}`+(yes?`\nGuests: ${d.g}\nEvents: ${d.ev.join(", ")}\nArriving by: ${d.via}\nFood: ${d.d}`+(d.ph.trim()?`\nPhone: ${d.ph.trim()}`:""):"")+(d.m.trim()?`\nMessage: ${d.m.trim()}`:"");
+  $("#rsum").textContent=reply;$("#rdh").textContent=yes?"See you in the hills":"You'll be missed";
+  $("#rwa").href="https://wa.me/"+RSVP_PHONE+"?text="+encodeURIComponent(reply);
+  rf.style.display="none";$("#rdone").classList.add("show");$("#rdone").focus();
+});
+$("#redit").addEventListener("click",()=>{$("#rdone").classList.remove("show");rf.style.display=""});
+$("#rcopy").addEventListener("click",async function(){try{await navigator.clipboard.writeText(reply);this.textContent="Copied ✓"}catch(e){this.textContent="Select the text above to copy"}});
+
+/* ───────── share, personal links, QR ───────── */
+const base=location.href.split(/[?#]/)[0];
+const shareText=`You're invited to Naman & Aaradhya's wedding in the hills of Mussoorie, 11–13 February 2027. `;
+$("#shWa").href="https://wa.me/?text="+encodeURIComponent(shareText+base);
+$("#shCopy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(base);toast("Link copied")}catch(e){toast("Copy isn't available here")}});
+if(navigator.share){$("#shNative").hidden=false;$("#shNative").addEventListener("click",()=>navigator.share({title:"Naman & Aaradhya",text:shareText,url:base}).catch(()=>{}))}
+$("#maker").addEventListener("submit",e=>{e.preventDefault();const n=$("#mk").value.trim();if(!n){$("#mk").focus();return}const link=`${base}?to=${encodeURIComponent(n)}`;$("#mkLink").value=link;$("#mkWa").href="https://wa.me/?text="+encodeURIComponent(`Dear ${n}, ${shareText}${link}`);$("#mkOut").hidden=false});
+$("#shQr").addEventListener("click",()=>{const box=$("#qrc");box.innerHTML="";$("#qrU").textContent=base;
+  if(window.QRCode){try{new QRCode(box,{text:base,width:220,height:220,colorDark:"#1F3A33",colorLight:"#ffffff"})}catch(e){box.textContent="QR unavailable"}}else box.textContent="QR library didn't load";
+  $("#qr").classList.add("open");$("#qrX").focus()});
+$("#qrX").addEventListener("click",()=>$("#qr").classList.remove("open"));
+
+/* ───────── falling snow (toggle) ───────── */
+(function(){
+  const c=$("#snow"),x=c.getContext("2d");let W,H,F=[],on=!reduce,raf;
+  const N=small?40:90;
+  const size=()=>{W=innerWidth;H=innerHeight;c.width=W;c.height=H};
+  const mk=()=>({x:Math.random()*W,y:-10-Math.random()*H,r:.8+Math.random()*2.4,v:.3+Math.random()*.9,s:Math.random()*6.28});
+  function f(){x.clearRect(0,0,W,H);x.fillStyle="rgba(255,255,255,.85)";for(const p of F){p.y+=p.v;p.s+=.01;p.x+=Math.sin(p.s)*.4;if(p.y>H+5)Object.assign(p,mk(),{y:-5});x.beginPath();x.arc(p.x,p.y,p.r,0,6.28);x.fill()}raf=requestAnimationFrame(f)}
+  size();F=Array.from({length:N},()=>{const p=mk();p.y=Math.random()*H;return p});addEventListener("resize",size);
+  const btn=$("#snowBtn");const set=v=>{on=v;btn.setAttribute("aria-pressed",v);cancelAnimationFrame(raf);x.clearRect(0,0,W,H);if(v)f()};
+  btn.addEventListener("click",()=>set(!on));set(on);
+  document.addEventListener("visibilitychange",()=>{if(document.hidden)cancelAnimationFrame(raf);else if(on)f()});
+})();
+
+/* ───────── music: Raga Pahadi — the hills' own raga, played on a soft synth flute over a drone ───────── */
+let ac=null,master=null,melT=null;
+const NOTES=[261.63,293.66,329.63,392,440,523.25,587.33]; // Sa Re Ga Pa Dha Sa' Re'
+const PHRASE=[4,3,2,3,1,0,1,2,3,4,5,4,3,2,3,0];
+function startMusic(fromEnter){
+  try{
+    ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();
+    master=ac.createGain();master.gain.value=0;master.connect(ac.destination);master.gain.linearRampToValueAtTime(.18,ac.currentTime+2);
+    [130.81,196,261.63].forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain();o.type="sine";o.frequency.value=f;g.gain.value=i?.05:.12;o.connect(g);g.connect(master);o.start()});
+    let i=0;const play=()=>{const t=ac.currentTime,f=NOTES[PHRASE[i++%PHRASE.length]],o=ac.createOscillator(),v=ac.createOscillator(),vg=ac.createGain(),g=ac.createGain();
+      o.type="sine";o.frequency.value=f;v.frequency.value=5;vg.gain.value=f*.006;v.connect(vg);vg.connect(o.frequency);
+      g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.16,t+.12);g.gain.exponentialRampToValueAtTime(.001,t+1.5);o.connect(g);g.connect(master);o.start(t);v.start(t);o.stop(t+1.6);v.stop(t+1.6)};
+    play();melT=setInterval(play,760);
+    setPlaying(true);
+  }catch(e){if(!fromEnter)toast("Audio isn't available here")}
+}
+function stopMusic(){if(!master)return;const m=master;m.gain.cancelScheduledValues(ac.currentTime);m.gain.setValueAtTime(m.gain.value,ac.currentTime);m.gain.linearRampToValueAtTime(0,ac.currentTime+.8);setTimeout(()=>m.disconnect(),900);clearInterval(melT);master=null;setPlaying(false)}
+function setPlaying(v){$("#musicBtn").setAttribute("aria-pressed",v);$("#musicBtn").setAttribute("aria-label",v?"Pause music":"Play music");$("#raga").setAttribute("aria-pressed",v);$("#raga").textContent=v?"Pause Raga Pahadi":"Play Raga Pahadi";$("#sangeet").classList.toggle("playing",v)}
+const toggleMusic=()=>master?stopMusic():startMusic(false);
+$("#musicBtn").addEventListener("click",toggleMusic);$("#raga").addEventListener("click",toggleMusic);
+
+/* ───────── scroll motion (GSAP) ───────── */
+if(G&&!reduce){
+  G.to(".beg>.ph",{yPercent:12,scale:1.08,ease:"none",scrollTrigger:{trigger:".beg",start:"top top",end:"bottom top",scrub:true}});
+  G.to(".beg-in",{yPercent:-18,opacity:.2,ease:"none",scrollTrigger:{trigger:".beg",start:"top top",end:"bottom top",scrub:true}});
+  $$(".wed-hero>.ph,.fin>.ph").forEach(p=>G.fromTo(p,{yPercent:-8,scale:1.12},{yPercent:8,scale:1.12,ease:"none",scrollTrigger:{trigger:p.parentElement,start:"top bottom",end:"bottom top",scrub:true}}));
+  $$(".pv .main").forEach(p=>G.fromTo(p,{y:40},{y:-40,ease:"none",scrollTrigger:{trigger:p,start:"top bottom",end:"bottom top",scrub:true}}));
+  $$(".pv .det").forEach(p=>G.fromTo(p,{y:80,rotate:-8},{y:-30,rotate:4,ease:"none",scrollTrigger:{trigger:p,start:"top bottom",end:"bottom top",scrub:true}}));
+  G.from(".rc",{x:60,opacity:0,stagger:.08,duration:.8,ease:"power2.out",scrollTrigger:{trigger:"#rit",start:"top 85%"}});
+  G.from(".tc",{y:40,opacity:0,stagger:.1,duration:.8,ease:"power2.out",scrollTrigger:{trigger:".tgrid",start:"top 85%"}});
+  G.fromTo(".haldi .big",{rotate:-3},{rotate:3,ease:"none",scrollTrigger:{trigger:".haldi",start:"top bottom",end:"bottom top",scrub:true}});
+}
+}
+</script>
+</body>
+</html>
