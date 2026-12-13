@@ -2,6 +2,7 @@ import { createHash, randomUUID, timingSafeEqual } from 'node:crypto'
 import { mkdir, readFile, readdir, rename, writeFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import { getPreviewUrl, templates } from '../src/templates.js'
+import { redis, redisCredentials, storageErrorCode } from './redis-rest.js'
 
 const ids = new Set(templates.map(({ id }) => id))
 const directory = resolve(process.env.TEMPLATE_DATA_DIR || '.template-data')
@@ -62,26 +63,8 @@ function validate(body) {
   return { id: body.id, data: { catalog, edits } }
 }
 
-async function redis(command) {
-  const response = await fetch(process.env.UPSTASH_REDIS_REST_URL, {
-    method: 'POST',
-    headers: {
-      Authorization: 'Bearer ' + process.env.UPSTASH_REDIS_REST_TOKEN,
-      'Content-Type': 'application/json',
-    },
-    body: JSON.stringify(command),
-    signal: AbortSignal.timeout(8000),
-  })
-  if (!response.ok) throw new Error('Template storage request failed')
-  const result = await response.json()
-  if (result.error) throw new Error('Template storage command failed')
-  return result.result
-}
-
-const redisConfigured = () => Boolean(process.env.UPSTASH_REDIS_REST_URL && process.env.UPSTASH_REDIS_REST_TOKEN)
-
 async function readStored(id) {
-  if (redisConfigured()) {
+  if (redisCredentials()) {
     const raw = await redis(['HGET', storeKey, id])
     return raw ? JSON.parse(raw) : null
   }
@@ -95,7 +78,7 @@ async function readStored(id) {
 }
 
 async function listCatalog() {
-  if (redisConfigured()) {
+  if (redisCredentials()) {
     const fields = await redis(['HGETALL', storeKey]) || []
     const catalog = {}
     for (let index = 0; index < fields.length; index += 2) {
@@ -115,7 +98,7 @@ async function listCatalog() {
 }
 
 async function save(id, data) {
-  if (redisConfigured()) {
+  if (redisCredentials()) {
     await redis(['HSET', storeKey, id, JSON.stringify(data)])
     return
   }
@@ -141,7 +124,7 @@ async function uploadImage(request, response) {
     return response.status(400).json({ error: 'The uploaded file is not a supported WebP image.' })
   }
   const id = createHash('sha256').update(bytes).digest('hex')
-  if (redisConfigured()) await redis(['SET', imageKey + id, encoded])
+  if (redisCredentials()) await redis(['SET', imageKey + id, encoded])
   else await writeStoredFile(id + '.webp', bytes)
   return response.status(201).json({ url: '/api/template-content?image=' + id })
 }
@@ -149,7 +132,7 @@ async function uploadImage(request, response) {
 async function serveImage(id, response) {
   if (typeof id !== 'string' || !/^[a-f0-9]{64}$/.test(id)) return response.status(404).json({ error: 'Image not found.' })
   let bytes
-  if (redisConfigured()) {
+  if (redisCredentials()) {
     const encoded = await redis(['GET', imageKey + id])
     if (encoded) bytes = Buffer.from(encoded, 'base64')
   } else if (!process.env.VERCEL) {
@@ -183,7 +166,7 @@ export default async function templateContent(request, response) {
   if (request.method !== 'GET' || admin === '1') {
     if ((process.env.STUDIO_ADMIN_TOKEN || '').length < 32) return response.status(503).json({ error: 'Set STUDIO_ADMIN_TOKEN to enable the editor.' })
     if (!authorized(request)) return response.status(401).json({ error: 'Invalid admin access key.' })
-    if (process.env.VERCEL && !redisConfigured()) return response.status(503).json({ error: 'Configure persistent template storage in Vercel to enable editing.' })
+    if (process.env.VERCEL && !redisCredentials()) return response.status(503).json({ error: 'Configure persistent template storage in Vercel to enable editing.' })
   }
 
   try {
@@ -207,7 +190,8 @@ export default async function templateContent(request, response) {
       return response.status(200).json({ edits: stored?.edits || [] })
     }
     return response.status(200).json({ templates: await listCatalog() })
-  } catch {
+  } catch (error) {
+    console.error('Template storage:', storageErrorCode(error))
     return response.status(503).json({ error: 'Template storage is temporarily unavailable.' })
   }
 }

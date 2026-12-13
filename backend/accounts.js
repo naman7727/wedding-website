@@ -2,6 +2,7 @@ import { createHash, randomBytes, randomUUID, scrypt, timingSafeEqual } from 'no
 import { mkdirSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { promisify } from 'node:util'
+import { redis, redisCredentials, storageErrorCode } from './redis-rest.js'
 
 const derive = promisify(scrypt)
 const ttl = 7 * 24 * 60 * 60
@@ -9,28 +10,6 @@ const cookieName = 'studio_customer'
 const digest = (value) => createHash('sha256').update(value).digest('hex')
 const redisPrefix = 'wedding-studio:accounts:'
 let database
-
-function redisCredentials() {
-  const { UPSTASH_REDIS_REST_URL, UPSTASH_REDIS_REST_TOKEN, KV_REST_API_URL, KV_REST_API_TOKEN } = process.env
-  if (UPSTASH_REDIS_REST_URL && UPSTASH_REDIS_REST_TOKEN) {
-    return { url: UPSTASH_REDIS_REST_URL, token: UPSTASH_REDIS_REST_TOKEN }
-  }
-  if (KV_REST_API_URL && KV_REST_API_TOKEN) return { url: KV_REST_API_URL, token: KV_REST_API_TOKEN }
-  return null
-}
-
-async function redis(command) {
-  const { url, token } = redisCredentials()
-  const response = await fetch(url, {
-    method: 'POST',
-    headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' },
-    body: JSON.stringify(command),
-    signal: AbortSignal.timeout(8000),
-  })
-  const data = await response.json()
-  if (!response.ok || data.error) throw new Error('Account database unavailable')
-  return data.result
-}
 
 const redisStore = {
   async user(email) {
@@ -142,8 +121,8 @@ export default async function accounts(request, response) {
     await db.start(digest(next), user)
     response.setHeader('Set-Cookie', cookie(next, ttl))
     return response.status(action === 'register' ? 201 : 200).json({ user })
-  } catch {
-    console.error('Customer accounts: database operation failed. Check the database connection and write permissions.')
+  } catch (error) {
+    console.error('Customer accounts:', storageErrorCode(error))
     return response.status(503).json({ error: 'The account database is temporarily unavailable.' })
   }
 }
