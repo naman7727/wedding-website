@@ -10,10 +10,20 @@ const digest = (value) => createHash('sha256').update(value).digest('hex')
 const redisPrefix = 'wedding-studio:accounts:'
 let database
 
+function redisCredentials() {
+  const { UPSTASH_REDIS_REST_URL, UPSTASH_REDIS_REST_TOKEN, KV_REST_API_URL, KV_REST_API_TOKEN } = process.env
+  if (UPSTASH_REDIS_REST_URL && UPSTASH_REDIS_REST_TOKEN) {
+    return { url: UPSTASH_REDIS_REST_URL, token: UPSTASH_REDIS_REST_TOKEN }
+  }
+  if (KV_REST_API_URL && KV_REST_API_TOKEN) return { url: KV_REST_API_URL, token: KV_REST_API_TOKEN }
+  return null
+}
+
 async function redis(command) {
-  const response = await fetch(process.env.UPSTASH_REDIS_REST_URL, {
+  const { url, token } = redisCredentials()
+  const response = await fetch(url, {
     method: 'POST',
-    headers: { Authorization: 'Bearer ' + process.env.UPSTASH_REDIS_REST_TOKEN, 'Content-Type': 'application/json' },
+    headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' },
     body: JSON.stringify(command),
     signal: AbortSignal.timeout(8000),
   })
@@ -67,7 +77,7 @@ async function openLocal() {
 }
 
 async function store() {
-  if (process.env.UPSTASH_REDIS_REST_URL && process.env.UPSTASH_REDIS_REST_TOKEN) return redisStore
+  if (redisCredentials()) return redisStore
   if (process.env.VERCEL) throw new Error('Configure the production account database')
   database ??= openLocal().catch((error) => { database = undefined; throw error })
   return database
@@ -89,6 +99,10 @@ export default async function accounts(request, response) {
 
   try {
     if (request.method === 'GET' && !session) return response.status(200).json({ user: null })
+    if (process.env.VERCEL && !redisCredentials()) {
+      console.error('Customer accounts: missing production Redis REST URL and write token.')
+      return response.status(503).json({ error: 'Customer accounts are unavailable because the site database has not been connected.' })
+    }
     const db = await store()
     if (request.method === 'GET') return response.status(200).json({ user: await db.session(digest(session)) })
     if (action === 'logout') {
@@ -129,6 +143,7 @@ export default async function accounts(request, response) {
     response.setHeader('Set-Cookie', cookie(next, ttl))
     return response.status(action === 'register' ? 201 : 200).json({ user })
   } catch {
+    console.error('Customer accounts: database operation failed. Check the database connection and write permissions.')
     return response.status(503).json({ error: 'The account database is temporarily unavailable.' })
   }
 }

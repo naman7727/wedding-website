@@ -87,6 +87,8 @@ The dashboard source lives in `admin/` and the server and API implementations li
 
 ### Customer accounts
 
+On Vercel, the Upstash Marketplace integration supplies `KV_REST_API_URL` and `KV_REST_API_TOKEN`. The account API accepts these names as well as the `UPSTASH_REDIS_REST_*` pair. Connect the database to the Production environment and redeploy after changing variables. For versions deployed before this compatibility change, add the `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` aliases with the same values.
+
 The public site provides **Register**, **Sign in**, and **My account**. Run the Vite frontend and Express backend. The local backend requires Node.js 22.13 or newer and creates the SQLite database at `.account-data/customers.sqlite`. Keep that directory between restarts to preserve accounts. Vercel stores accounts and expiring sessions in the Redis database configured with the existing `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN`. Local and hosted account data are separate unless both use the same configured Redis database. Customer accounts have no template administration permissions.
 
 Set a private `STUDIO_ADMIN_TOKEN` of at least 32 characters in `.env`. To generate a random key, run `node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"` and save its output as the token. Start the frontend and local Express server, then open `/admin` on the frontend and sign in with the key.
