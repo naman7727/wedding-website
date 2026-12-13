@@ -3,6 +3,8 @@ import crypto from 'node:crypto'
 import express from 'express'
 import multer from 'multer'
 import nodemailer from 'nodemailer'
+import templateContent from './template-content.js'
+import accounts from './accounts.js'
 
 const app = express()
 const port = Number(process.env.PORT) || 3001
@@ -17,7 +19,10 @@ const upload = multer({
   fileFilter: (request, file, callback) => callback(null, file.mimetype.startsWith('image/') || file.mimetype.startsWith('video/')),
 })
 
+app.post('/api/template-content', express.json({ limit: '610kb' }), templateContent)
 app.use(express.json({ limit: '100kb' }))
+app.all('/api/template-content', templateContent)
+app.all('/api/accounts', accounts)
 
 const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (character) => ({
   '&': '&amp;',
@@ -74,7 +79,7 @@ app.post('/api/submit', upload.array('files', 10), async (request, response) => 
     detail: cleanText(body.detail),
     color: cleanText(body.color, 30),
     notes: cleanText(body.notes),
-    files: request.files.map((file) => cleanText(file.originalname, 160)),
+    files: (request.files ?? []).map((file) => cleanText(file.originalname, 160)),
   }
 
   if (!submission.templateId || !submission.templateName || !submission.name || !submission.email || !submission.main) {
@@ -116,7 +121,7 @@ app.post('/api/submit', upload.array('files', 10), async (request, response) => 
       subject: `New wedding website request - ${submission.templateName}`,
       text: `A new wedding website request was submitted.\n\n${detailLines.join('\n')}`,
       html: createEmailHtml(submission, submissionId, submittedAt),
-      attachments: request.files.map((file) => ({ filename: file.originalname, content: file.buffer, contentType: file.mimetype })),
+      attachments: (request.files ?? []).map((file) => ({ filename: file.originalname, content: file.buffer, contentType: file.mimetype })),
     })
     return response.status(201).json({ ok: true, submissionId })
   } catch (error) {

@@ -12,6 +12,8 @@ dist
 dist-ssr
 *.local
 .env
+.template-data/
+.account-data/
 
 # Editor directories and files
 .vscode/*

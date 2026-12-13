@@ -81,6 +81,22 @@ This should return a `400` response for missing required fields. Do not claim an
 
 Preview files remain plain HTML/CSS/JS under `public/templates/<template-id>/`. They are opened directly in a new browser tab, so they are not converted into React components. Add assets inside the same template directory and use relative paths from its `index.html`.
 
+## Template admin
+
+The dashboard source lives in `admin/` and the server and API implementations live in `backend/`. Vercel uses the entry points in `api/`. Run both npm commands from this project directory.
+
+### Customer accounts
+
+The public site provides **Register**, **Sign in**, and **My account**. Run the Vite frontend and Express backend. The local backend requires Node.js 22.13 or newer and creates the SQLite database at `.account-data/customers.sqlite`. Keep that directory between restarts to preserve accounts. Vercel stores accounts and expiring sessions in the Redis database configured with the existing `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN`. Local and hosted account data are separate unless both use the same configured Redis database. Customer accounts have no template administration permissions.
+
+Set a private `STUDIO_ADMIN_TOKEN` of at least 32 characters in `.env`. To generate a random key, run `node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"` and save its output as the token. Start the frontend and local Express server, then open `/admin` on the frontend and sign in with the key.
+
+Select a template to edit its catalog name, price, description, screenshot URL and visibility. In the invitation preview, use **Navigate** to open the invitation, then select **Edit text**, **Replace photo** or **Edit link** to edit a visible item. **Publish changes** saves both sets of edits. To replace a photo, click it in the preview and choose a JPG, PNG, WebP, or AVIF file. The editor resizes it and applies it to the invitation draft after upload. You can also enter a hosted image URL or same-site path. Dates displayed as text can be edited. Countdown logic, embedded media configuration, calendar downloads and RSVP form processing remain in each template's source.
+
+Local edits are stored in the gitignored `.template-data` directory. On Vercel, configure `STUDIO_ADMIN_TOKEN`, `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` as server environment variables, then redeploy. Public pages use the built-in template content until edits are published to that environment.
+
+Use **Download template ZIP** to export the current draft without publishing. It includes the invitation's deployable HTML, CSS, and JavaScript, edited text and links, replacement photos, and catalog metadata. Serve the extracted folder over HTTP or upload it to a static host. Original external media and services keep their existing links. Upload a photo in the editor if its external link blocks downloads.
+
 ## Monitoring notes
 
 The Resource Monitor view is intentionally based on browser Resource Timing data and labels its limitations: cached and cross-origin resources may not be represented, and videos are tracked separately because they may be loaded on demand. The bandwidth calculator is an estimate, not Vercel billing data. Actual Vercel usage should be added behind a server-side Vercel API integration before displaying it as authoritative.
