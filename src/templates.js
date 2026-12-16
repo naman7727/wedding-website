@@ -1,6 +1,8 @@
 export const templatePrice = '₹2,999'
 
 export const templates = [
+  { id: 'gathbandhan', name: 'Gathbandhan — Aarohi & Reyansh', category: 'Wedding', description: 'An interactive wedding invitation for Aarohi and Reyansh’s celebration at Casa Mareia in Goa.', color: 'gold', image: 'linear-gradient(145deg, #4d3329 0%, #af8670 54%, #f2efe9 100%)', stats: 'Goa wedding invitation  RSVP included' },
+  { id: 'lotus-lake', name: 'The Lotus Lake — Riya & Arjun', category: 'Wedding', description: 'A lakeside wedding invitation set on Lake Pichola in Udaipur, with the couple’s story, celebrations, and RSVP.', color: 'blue', image: 'linear-gradient(145deg, #0b1a24 0%, #547480 54%, #d9c5b0 100%)', stats: 'Lakeside invitation  RSVP included' },
   { id: 'royal-passage', name: 'The Royal Passage — Anaya & Kabir', category: 'Wedding', description: 'A cinematic 3D wedding invitation set at Jaipur’s Sheesh Mahal, with celebrations, a photo gallery, and RSVP.', color: 'gold', image: 'linear-gradient(145deg, #29251f 0%, #918373 54%, #eae9e4 100%)', stats: '3D invitation  RSVP included' },
   { id: 'haveli-gramophone', name: 'Haveli Gramophone', category: 'Wedding', description: 'A vintage haveli invitation with a gramophone opening, wedding festivities, a gallery, and RSVP.', color: 'gold', image: 'linear-gradient(145deg, #39221a 0%, #a57043 54%, #e9d4ae 100%)', stats: 'Vintage invitation  RSVP included' },
   { id: 'ivory-pearl', name: 'Ivory Pearl', category: 'Wedding', description: 'An ivory-toned editorial invitation with the couple’s story, celebrations, a gallery, and RSVP.', color: 'rose', image: 'linear-gradient(145deg, #685550 0%, #c6ad9e 54%, #f7efe4 100%)', stats: 'Editorial invitation  RSVP included' },
