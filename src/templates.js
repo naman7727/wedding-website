@@ -1,6 +1,7 @@
 export const templatePrice = '₹2,999'
 
 export const templates = [
+  { id: 'royal-passage', name: 'The Royal Passage — Anaya & Kabir', category: 'Wedding', description: 'A cinematic 3D wedding invitation set at Jaipur’s Sheesh Mahal, with celebrations, a photo gallery, and RSVP.', color: 'gold', image: 'linear-gradient(145deg, #29251f 0%, #918373 54%, #eae9e4 100%)', stats: '3D invitation  RSVP included' },
   { id: 'haveli-gramophone', name: 'Haveli Gramophone', category: 'Wedding', description: 'A vintage haveli invitation with a gramophone opening, wedding festivities, a gallery, and RSVP.', color: 'gold', image: 'linear-gradient(145deg, #39221a 0%, #a57043 54%, #e9d4ae 100%)', stats: 'Vintage invitation  RSVP included' },
   { id: 'ivory-pearl', name: 'Ivory Pearl', category: 'Wedding', description: 'An ivory-toned editorial invitation with the couple’s story, celebrations, a gallery, and RSVP.', color: 'rose', image: 'linear-gradient(145deg, #685550 0%, #c6ad9e 54%, #f7efe4 100%)', stats: 'Editorial invitation  RSVP included' },
   { id: 'royal-garden', name: 'Royal Garden', category: 'Wedding', description: 'A floral invitation cover opens to the couple’s story, wedding events, venue, and RSVP.', color: 'green', image: 'linear-gradient(145deg, #233d2d 0%, #7d8962 54%, #eee2c0 100%)', stats: 'Garden invitation  RSVP included' },
