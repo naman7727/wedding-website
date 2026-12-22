@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Naman and Aaradhya</title>
+<meta name="claude:search" content="A scroll-driven 3D wedding invitation website. Guests walk through a pastel Rajasthani haveli in WebGPU, past an invitation card, five fabric banners for the functions, a mandap with a fire, a countdown and a lake view, then reply through an RSVP panel. Also called a wedding invite, shaadi website or 3D invitation.">
+<meta name="description" content="Naman and Aaradhya are getting married in Ajmer, Rajasthan on 21 February 2027.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 30V15C3 7 11 7 16 1c5 6 13 6 13 14v15z' fill='%234d0c2c'/%3E%3Cpath d='M16 11c5 6 5 11 0 14-5-3-5-8 0-14z' fill='%23f3a127'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#efc3bd">
+  <script type="module" crossorigin src="./assets/index-BGVs_WMX.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CuAXl7IH.css">
+  <script defer src="/invitation-editor.js"></script>
+  </head>
+<body>
+<div id="loader">
+  <p class="names">Naman &amp; Aaradhya</p>
+  <p id="status">Opening the haveli gates</p>
+  <div class="bar"><i id="bar"></i></div>
+</div>
+
+<header>
+  <a class="mark" href="#home">न <span>&amp;</span> आ</a>
+  <nav aria-label="Sections">
+    <a href="#invitation">Invitation</a>
+    <a href="#couple">Couple</a>
+    <a href="#families">Families</a>
+    <a href="#children">Children</a>
+    <a href="#functions">Functions</a>
+    <a href="#mandap">Mandap</a>
+    <a href="#travel">Travel</a>
+  </nav>
+  <button id="sound" aria-pressed="false">Play music</button>
+  <button id="rsvp" class="fill">RSVP</button>
+</header>
+
+<canvas id="stage" aria-hidden="true"></canvas>
+<main id="source"></main>
+<div id="track" aria-hidden="true"></div>
+
+<p id="hint">Scroll to walk in</p>
+<div id="end">
+  <button class="fill" id="rsvp2">Reply to the invitation</button>
+  <a id="map" target="_blank" rel="noopener">Open the map</a>
+</div>
+
+<dialog id="panel" aria-labelledby="panel-title">
+  <form id="form">
+    <h2 id="panel-title">Will you join us?</h2>
+    <p id="by"></p>
+    <label for="name">Your name</label>
+    <input id="name" name="name" autocomplete="name" required>
+    <fieldset>
+      <legend>Are you coming?</legend>
+      <label><input type="radio" id="yes" name="coming" value="yes" checked> Yes, we will be there</label>
+      <label><input type="radio" id="no" name="coming" value="no"> Sorry, we cannot make it</label>
+    </fieldset>
+    <div id="more">
+      <label for="guests">How many people</label>
+      <input id="guests" name="guests" type="number" min="1" max="20" value="2" inputmode="numeric">
+      <fieldset id="which"><legend>Which functions</legend></fieldset>
+    </div>
+    <p id="error" role="alert"></p>
+    <div class="row">
+      <a id="send" class="fill" target="_blank" rel="noopener" href="https://wa.me/">Send on WhatsApp</a>
+      <button type="button" id="copy">Copy reply</button>
+      <button type="button" id="close">Close</button>
+    </div>
+    <p id="sample"></p>
+  </form>
+</dialog>
+</body>
+</html>

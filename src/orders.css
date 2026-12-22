@@ -1,0 +1,12 @@
+.orders-page { max-width: 970px; margin: auto; padding: 28px clamp(16px, 4vw, 36px); color: #282d29; }
+.orders-header, .order-summary { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; }
+.orders-header { margin-bottom: 20px; }
+.orders-header h1, .order-summary h2 { margin: 6px 0; }
+.orders-list { display: grid; gap: 14px; margin-block: 16px; }
+.order-panel { background: #fff; border: 1px solid #dedad4; border-radius: 9px; padding: 18px; }
+.order-panel p { margin: 8px 0; }
+.order-status { font-weight: 600; color: #405448; }
+.order-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; }
+.order-button { display: inline-block; border: 1px solid #cbc7c0; border-radius: 5px; padding: 7px 11px; }
+.order-reference { max-width: 540px; margin-top: 12px; }
+.orders-page button:disabled { opacity: .6; cursor: default; }

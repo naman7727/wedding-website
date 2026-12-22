@@ -85,6 +85,12 @@ Preview files remain plain HTML/CSS/JS under `public/templates/<template-id>/`. 
 
 The dashboard source lives in `admin/` and the server and API implementations live in `backend/`. Vercel uses the entry points in `api/`. Run both npm commands from this project directory.
 
+### Orders and delivery
+
+Signed-in customers place an order from **Use template** and track it at `/my-orders`. Admins open **Orders** in `/admin` to customize that order's invitation, confirm payment, and set the status to **Ready to deliver**. The customer can then preview and download the ZIP. The order keeps its own price, invitation edits, and private replacement photos.
+
+Set `ORDER_PAYMENT_INSTRUCTIONS` if customers should see instructions for offline payments. Customers can submit a payment reference for manual review. For hosted online checkout, set `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, and `STUDIO_PUBLIC_URL` on the server. Configure a Razorpay webhook for `payment_link.paid` at `/api/order-payment-webhook` and set the matching `RAZORPAY_WEBHOOK_SECRET`. The webhook confirms the amount against the saved order. Customers can also use **Check payment** to refresh its status. Use test credentials when testing online checkout.
+
 ### Customer accounts
 
 On Vercel, the Upstash Marketplace integration supplies `KV_REST_API_URL` and `KV_REST_API_TOKEN`. The account API accepts these names as well as the `UPSTASH_REDIS_REST_*` pair. Connect the database to the Production environment and redeploy after changing variables. For versions deployed before this compatibility change, add the `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` aliases with the same values.
@@ -93,7 +99,7 @@ The public site provides **Register**, **Sign in**, and **My account**. Run the 
 
 Set a private `STUDIO_ADMIN_TOKEN` of at least 32 characters in `.env`. To generate a random key, run `node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"` and save its output as the token. Start the frontend and local Express server, then open `/admin` on the frontend and sign in with the key.
 
-Select a template to edit its catalog name, price, description, screenshot URL and visibility. In the invitation preview, use **Navigate** to open the invitation, then select **Edit text**, **Replace photo** or **Edit link** to edit a visible item. **Publish changes** saves both sets of edits. To replace a photo, click it in the preview and choose a JPG, PNG, WebP, or AVIF file. The editor resizes it and applies it to the invitation draft after upload. You can also enter a hosted image URL or same-site path. Dates displayed as text can be edited. Countdown logic, embedded media configuration, calendar downloads and RSVP form processing remain in each template's source.
+Select a template to edit its catalog name, price, description, screenshot URL and visibility. Open the invitation in the preview, then click a name, other text, or a photo in **Edit text and photos** mode. Choose **Edit links** to update a link destination. **Publish changes** saves both sets of edits. To replace a photo, click it in the preview and choose a JPG, PNG, WebP, or AVIF file. The editor resizes it and applies it to the invitation draft after upload. You can also enter a hosted image URL or same-site path. Dates displayed as text can be edited. Countdown logic, embedded media configuration, calendar downloads and RSVP form processing remain in each template's source.
 
 Local edits are stored in the gitignored `.template-data` directory. On Vercel, configure `STUDIO_ADMIN_TOKEN`, `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` as server environment variables, then redeploy. Public pages use the built-in template content until edits are published to that environment.
 

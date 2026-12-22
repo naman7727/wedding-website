@@ -66,9 +66,18 @@ function cookie(value, age) {
   return cookieName + '=' + value + '; Path=/; HttpOnly; SameSite=Lax; Max-Age=' + age + (process.env.VERCEL ? '; Secure' : '')
 }
 
+function sessionToken(request) {
+  return (request.headers.cookie || '').match(/(?:^|;\s*)studio_customer=([a-f0-9]{64})(?:;|$)/)?.[1]
+}
+
+export async function customerFrom(request) {
+  const session = sessionToken(request)
+  return session ? (await store()).session(digest(session)) : null
+}
+
 export default async function accounts(request, response) {
   response.setHeader('Cache-Control', 'no-store')
-  const session = (request.headers.cookie || '').match(/(?:^|;\s*)studio_customer=([a-f0-9]{64})(?:;|$)/)?.[1]
+  const session = sessionToken(request)
   const action = request.body?.action
   if (!['GET', 'POST'].includes(request.method)) return response.status(405).json({ error: 'Method not allowed.' })
   if (request.method === 'POST' &&

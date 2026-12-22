@@ -1,0 +1,1 @@
+var e={COPY_SRC:4,COPY_DST:8,UNIFORM:64,STORAGE:128},t={COPY_SRC:1,COPY_DST:2,TEXTURE_BINDING:4,STORAGE_BINDING:8,RENDER_ATTACHMENT:16},n=()=>globalThis.GPUTextureUsage??t,r=()=>globalThis.GPUBufferUsage??e;export{n,r as t};

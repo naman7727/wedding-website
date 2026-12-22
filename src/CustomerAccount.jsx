@@ -17,6 +17,16 @@ export default function CustomerAccount() {
     return () => controller.abort()
   }, [])
 
+  useEffect(() => {
+    function signIn() {
+      setError('')
+      setAction('login')
+      if (!dialog.current.open) dialog.current.showModal()
+    }
+    window.addEventListener('studio:sign-in', signIn)
+    return () => window.removeEventListener('studio:sign-in', signIn)
+  }, [])
+
   function open(next) {
     setError('')
     setAction(next)
@@ -38,6 +48,7 @@ export default function CustomerAccount() {
       const data = await response.json().catch(() => ({}))
       if (!response.ok) throw new Error(data.error || 'The account service is unavailable.')
       setUser(data.user)
+      window.dispatchEvent(new CustomEvent('studio:account', { detail: data.user }))
       dialog.current.close()
     } catch (failure) {
       setError(failure.message)

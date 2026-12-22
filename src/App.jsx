@@ -2,18 +2,10 @@ import { useEffect, useMemo, useState } from 'react'
 import { Analytics } from '@vercel/analytics/react'
 import './App.css'
 import CustomerAccount from './CustomerAccount.jsx'
+import OrderForm from './OrderForm.jsx'
 import { templates, templatePrice, getPreviewUrl } from './templates.js'
 
 const categories = ['Wedding']
-
-const questions = {
-  Wedding: ['Couple names', 'Wedding date', 'Wedding venue', 'Location', 'Contact email'],
-  Portfolio: ['Full name', 'Profession', 'Skills', 'Projects / case studies', 'Social links'],
-  Restaurant: ['Restaurant name', 'Address', 'Food menu', 'Contact number', 'Opening hours'],
-  Business: ['Company name', 'Services', 'Address', 'Contact details', 'Business description'],
-  'E-commerce': ['Store name', 'Product categories', 'Contact email', 'Shipping information'],
-  Personal: ['Your name', 'About you', 'Contact email', 'Social links'],
-}
 
 function Icon({ name }) {
   const paths = {
@@ -35,12 +27,6 @@ function App() {
   const [category, setCategory] = useState('Wedding')
   const [query, setQuery] = useState('')
   const [selected, setSelected] = useState(null)
-  const [formStep, setFormStep] = useState(0)
-  const [formData, setFormData] = useState({})
-  const [submitted, setSubmitted] = useState(false)
-  const [submitError, setSubmitError] = useState('')
-  const [isSubmitting, setIsSubmitting] = useState(false)
-  const [selectedFiles, setSelectedFiles] = useState([])
   const [calc, setCalc] = useState({ visitors: 10000, html: 180, css: 80, js: 140, images: 30, imageSize: 450, videos: 2, videoSize: 8500, other: 120, loaded: 72, cache: 35, allowance: 100 })
 
   const [overrides, setOverrides] = useState({})
@@ -62,33 +48,7 @@ function App() {
   const monthlyGb = (calc.visitors * visitorKb) / 1024 / 1024
   const usedPercent = (monthlyGb / calc.allowance) * 100
 
-  const openForm = (template) => { setSelected(template); setFormStep(0); setFormData({}); setSelectedFiles([]); setSubmitted(false); setSubmitError(''); setIsSubmitting(false) }
-  const submitForm = async (event) => {
-    event.preventDefault()
-    if (isSubmitting) return
-    if (formStep < 2) { setFormStep(formStep + 1); return }
-    setSubmitError('')
-    setIsSubmitting(true)
-    const submission = { ...formData, templateId: selected.id, templateName: selected.name, websiteType: selected.category }
-    try {
-      const endpoint = import.meta.env.DEV ? '/api/submit' : '/api/website-submission'
-      const requestBody = new FormData()
-      Object.entries(submission).forEach(([key, value]) => {
-        if (key !== 'files') requestBody.append(key, value || '')
-      })
-      selectedFiles.forEach((file) => requestBody.append('files', file))
-      const response = await fetch(endpoint, { method: 'POST', body: requestBody })
-      const result = await response.json().catch(() => ({}))
-      if (!response.ok) throw new Error(result.error || 'Submission failed')
-      setFormData({})
-      setSelectedFiles([])
-      setSubmitted(true)
-    } catch (error) {
-      setSubmitError(error.message || 'We could not send your request. Please try again.')
-    } finally {
-      setIsSubmitting(false)
-    }
-  }
+  const openForm = setSelected
   const updateCalc = (key, value) => setCalc((old) => ({ ...old, [key]: Number(value) || 0 }))
 
   return (
@@ -98,7 +58,7 @@ function App() {
         <nav className="top-nav">
           {['Templates'].map((item) => <button className={`top-nav-item ${active === item ? 'active' : ''}`} onClick={() => setActive(item)} key={item}>{item}</button>)}
         </nav>
-        <div className="navbar-actions"><CustomerAccount /><button className="icon-button"><Icon name="search" /></button></div>
+        <div className="navbar-actions"><a className="top-nav-item" href="/my-orders">My orders</a><CustomerAccount /><button className="icon-button"><Icon name="search" /></button></div>
       </header>
 
       <main className="main">
@@ -141,7 +101,7 @@ function App() {
         </section> : active === 'Bandwidth calculator' ? <Calculator calc={calc} updateCalc={updateCalc} totalKb={totalKb} visitorKb={visitorKb} monthlyGb={monthlyGb} usedPercent={usedPercent} /> : <Monitor active={active} />}
       </main>
 
-      {selected && <div className="modal-backdrop" onMouseDown={(e) => e.target === e.currentTarget && setSelected(null)}><div className="modal"><button className="modal-close" onClick={() => setSelected(null)}></button>{submitted ? <div className="success"><div className="success-icon"></div><div className="eyebrow">SUBMISSION RECEIVED</div><h2>Your story is in motion.</h2><p>Your request was sent successfully. We&apos;ll review your details and email you a preview link shortly.</p><button className="primary-button" onClick={() => setSelected(null)}>Back to templates <Icon name="arrow" /></button></div> : <><div className="modal-intro"><span className="modal-kicker">SET UP YOUR TEMPLATE</span><h2>Make <i>{selected.name}</i> yours.</h2><p>Tell us a little about your project. You can always refine the details later.</p><div className="steps"><span className="step-active">01</span><span></span><span>02</span><span></span><span>03</span></div></div><form onSubmit={submitForm}><div className="step-label">STEP 0{formStep + 1} <small>OF 03</small></div>{formStep === 0 && <><label>Your name<input required value={formData.name || ''} onChange={(e) => setFormData({ ...formData, name: e.target.value })} placeholder="e.g. Alex Morgan" /></label><label>Email address<input required type="email" value={formData.email || ''} onChange={(e) => setFormData({ ...formData, email: e.target.value })} placeholder="you@example.com" /></label><label>{questions[selected.category]?.[0] || 'Project name'}<input required value={formData.main || ''} onChange={(e) => setFormData({ ...formData, main: e.target.value })} placeholder="Tell us what to call it" /></label></>}{formStep === 1 && <><label>{questions[selected.category]?.[1] || 'Description'}<textarea required value={formData.detail || ''} onChange={(e) => setFormData({ ...formData, detail: e.target.value })} placeholder="A few words about your project..." /></label><label>Choose an accent color<div className="color-row">{['#c98476', '#38536d', '#a28c65', '#68856f', '#9d83aa'].map((color) => <button type="button" className={formData.color === color ? 'color-dot chosen' : 'color-dot'} style={{ background: color }} onClick={() => setFormData({ ...formData, color })} key={color} aria-label={`Select ${color}`} />)}</div></label></>}{formStep === 2 && <><label>Upload images and videos<input type="file" accept="image/*,video/*" multiple onChange={(e) => { const files = Array.from(e.target.files); setSelectedFiles(files); setFormData({ ...formData, files: files.map((file) => file.name) }) }} />{formData.files?.length > 0 && <span className="selected-files">{formData.files.join(', ')}</span>}</label><label>Anything else we should know?<textarea value={formData.notes || ''} onChange={(e) => setFormData({ ...formData, notes: e.target.value })} placeholder="Optional notes..." /></label></>}{submitError && <p className="form-error">{submitError}</p>}<div className="form-actions">{formStep > 0 && <button type="button" className="back-button" onClick={() => setFormStep(formStep - 1)}>Back</button>}<button className="primary-button" type="submit" disabled={isSubmitting}>{isSubmitting ? 'Sending...' : formStep === 2 ? 'Submit request' : 'Continue'} <Icon name="arrow" /></button></div></form></>}</div></div>}
+      {selected && <OrderForm key={selected.id} template={selected} onClose={() => setSelected(null)} />}
       <Analytics />
     </div>
   )

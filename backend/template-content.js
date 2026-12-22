@@ -20,7 +20,7 @@ function validUrl(value) {
   }
 }
 
-function validate(body) {
+export function validateTemplateContent(body) {
   if (!body || !ids.has(body.id) || !body.catalog || typeof body.catalog !== 'object' || Array.isArray(body.catalog) ||
       !Array.isArray(body.edits) || body.edits.length > 50) return null
 
@@ -63,7 +63,7 @@ function validate(body) {
   return { id: body.id, data: { catalog, edits } }
 }
 
-async function readStored(id) {
+export async function readStored(id) {
   if (redisCredentials()) {
     const raw = await redis(['HGET', storeKey, id])
     return raw ? JSON.parse(raw) : null
@@ -112,7 +112,7 @@ async function writeStoredFile(filename, data) {
   await rename(temporary, resolve(directory, filename))
 }
 
-async function uploadImage(request, response) {
+export async function uploadImage(request, response, { storageScope = '', imageUrl } = {}) {
   const encoded = request.body?.image
   if (typeof encoded !== 'string' || encoded.length > Math.ceil(maxImageBytes / 3) * 4) {
     return response.status(400).json({ error: 'Choose an image that can be resized to 450 KB.' })
@@ -124,30 +124,30 @@ async function uploadImage(request, response) {
     return response.status(400).json({ error: 'The uploaded file is not a supported WebP image.' })
   }
   const id = createHash('sha256').update(bytes).digest('hex')
-  if (redisCredentials()) await redis(['SET', imageKey + id, encoded])
-  else await writeStoredFile(id + '.webp', bytes)
-  return response.status(201).json({ url: '/api/template-content?image=' + id })
+  if (redisCredentials()) await redis(['SET', imageKey + storageScope + id, encoded])
+  else await writeStoredFile(storageScope + id + '.webp', bytes)
+  return response.status(201).json({ url: imageUrl ? imageUrl(id) : '/api/template-content?image=' + id })
 }
 
-async function serveImage(id, response) {
+export async function serveImage(id, response, storageScope = '') {
   if (typeof id !== 'string' || !/^[a-f0-9]{64}$/.test(id)) return response.status(404).json({ error: 'Image not found.' })
   let bytes
   if (redisCredentials()) {
-    const encoded = await redis(['GET', imageKey + id])
+    const encoded = await redis(['GET', imageKey + storageScope + id])
     if (encoded) bytes = Buffer.from(encoded, 'base64')
   } else if (!process.env.VERCEL) {
-    bytes = await readFile(resolve(directory, id + '.webp')).catch((error) => {
+    bytes = await readFile(resolve(directory, storageScope + id + '.webp')).catch((error) => {
       if (error.code !== 'ENOENT') throw error
     })
   }
   if (!bytes) return response.status(404).json({ error: 'Image not found.' })
   response.setHeader('Content-Type', 'image/webp')
   response.setHeader('X-Content-Type-Options', 'nosniff')
-  response.setHeader('Cache-Control', 'public, max-age=31536000, immutable')
+  response.setHeader('Cache-Control', storageScope ? 'private, no-store' : 'public, max-age=31536000, immutable')
   return response.status(200).end(bytes)
 }
 
-function authorized(request) {
+export function authorized(request) {
   const token = process.env.STUDIO_ADMIN_TOKEN || ''
   const header = request.headers.authorization || ''
   if (token.length < 32 || typeof header !== 'string' || !header.startsWith('Bearer ')) return false
@@ -173,7 +173,7 @@ export default async function templateContent(request, response) {
     if (request.method === 'POST') return await uploadImage(request, response)
     if (request.method === 'GET' && image !== undefined) return await serveImage(image, response)
     if (request.method === 'PUT') {
-      const input = validate(request.body)
+      const input = validateTemplateContent(request.body)
       if (!input) return response.status(400).json({ error: 'Check the template fields and use full HTTP or HTTPS links for images and links.' })
       await save(input.id, input.data)
       return response.status(200).json(input.data)

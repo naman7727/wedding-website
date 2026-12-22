@@ -1,5 +1,6 @@
 (() => {
   const exportData = document.getElementById('studio-export-edits')
+  const orderId = new URLSearchParams(location.search).get('studio-order')
   const preview = location.pathname.split('/')[2]
   if (!preview && !exportData) return
   const editing = !exportData && window.parent !== window && new URLSearchParams(location.search).get('studio-editor') === '1'
@@ -105,7 +106,8 @@
       return
     }
     if (editing) return
-    fetch('/api/template-content?preview=' + encodeURIComponent(preview))
+    const endpoint = orderId ? '/api/orders?id=' + encodeURIComponent(orderId) : '/api/template-content'
+    fetch(endpoint + (orderId ? '&' : '?') + 'preview=' + encodeURIComponent(preview))
       .then((response) => response.ok ? response.json() : {})
       .then((data) => {
         edits = data.edits || []
@@ -131,16 +133,25 @@
   function selectAt(event) {
     const element = event.target
     if (!(element instanceof Element)) return null
-    if (mode === 'image') {
-      const image = element.closest('img') || document.elementsFromPoint(event.clientX, event.clientY).find((item) => item.matches('img'))
-      return { element: image }
-    }
-    if (mode === 'link') return { element: element.closest('a[href]') }
+    if (mode === 'link') return { kind: 'link', element: element.closest('a[href]') }
+    if (mode !== 'content') return null
+    const image = element.closest('img')
+    if (image) return { kind: 'image', element: image }
+
+    // Keep invitation entrances, menus and form controls usable in the editor.
+    if (element.closest('a[href], button, input, select, label, textarea, summary, [role="button"], [contenteditable]')) return null
+
     const point = document.caretRangeFromPoint?.(event.clientX, event.clientY)?.startContainer
     const direct = [...element.childNodes].find(selectableText)
     const node = selectableText(point) && element.contains(point) ? point : direct
-    if (!node) return null
-    return { element: node.parentElement, slot: Array.prototype.indexOf.call(node.parentElement.childNodes, node) }
+    if (node) return { kind: 'text', element: node.parentElement, slot: Array.prototype.indexOf.call(node.parentElement.childNodes, node) }
+
+    // Some templates draw a decorative frame on top of the photo.
+    if (element.closest('svg')) {
+      const framedPhoto = document.elementsFromPoint(event.clientX, event.clientY).find((item) => item.matches('img'))
+      if (framedPhoto) return { kind: 'image', element: framedPhoto }
+    }
+    return null
   }
 
   function mark(element) {
@@ -196,9 +207,9 @@
       return
     }
     if (event.data?.type !== 'studio:state') return
+    if (mode !== event.data.mode) mark(null)
     mode = event.data.mode || ''
     edits = event.data.edits || []
-    if (!mode) mark(null)
     scheduleApply()
   })
 
@@ -206,10 +217,12 @@
     if (mode) mark(selectAt(event)?.element)
   }, true)
   document.addEventListener('click', (event) => {
-    if (!mode) return
+    const selection = selectAt(event)
+    if (!selection) return
+    const edit = describe(selection, selection.kind)
+    if (!edit) return
     event.preventDefault()
     event.stopImmediatePropagation()
-    const edit = describe(selectAt(event), mode)
-    if (edit) window.parent.postMessage({ type: 'studio:selection', edit }, location.origin)
+    window.parent.postMessage({ type: 'studio:selection', edit }, location.origin)
   }, true)
 })()

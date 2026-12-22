@@ -5,6 +5,8 @@ import multer from 'multer'
 import nodemailer from 'nodemailer'
 import templateContent from './template-content.js'
 import accounts from './accounts.js'
+import orders from './orders.js'
+import paymentWebhook from './order-payments.js'
 
 const app = express()
 const port = Number(process.env.PORT) || 3001
@@ -20,6 +22,8 @@ const upload = multer({
 })
 
 app.post('/api/template-content', express.json({ limit: '610kb' }), templateContent)
+app.post('/api/order-payment-webhook', express.raw({ type: 'application/json', limit: '100kb' }), paymentWebhook)
+app.all('/api/orders', express.json({ limit: '610kb' }), orders)
 app.use(express.json({ limit: '100kb' }))
 app.all('/api/template-content', templateContent)
 app.all('/api/accounts', accounts)
