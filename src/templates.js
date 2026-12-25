@@ -1,6 +1,8 @@
 export const templatePrice = '₹2,999'
 
 export const templates = [
+  { id: 'popup', name: 'Pop-up Shaadi Book — Aaradhya & Naman', category: 'Wedding', description: 'A 3D paper pop-up invitation with turnable pages, Rajasthani scenes, and RSVP.', color: 'gold', image: 'linear-gradient(145deg, #bd416a 0%, #e8a013 54%, #fff0c5 100%)', stats: '3D pop-up book  RSVP included' },
+  { id: 'wedding', name: 'Aaradhya Weds Naman — Lake Pavilion', category: 'Wedding', description: 'A cinematic wedding invitation with a wax-sealed envelope, an Ajmer lakeside setting, celebrations, and RSVP.', color: 'rose', image: 'linear-gradient(145deg, #651d32 0%, #a68150 54%, #f7ecd5 100%)', stats: 'Cinematic invitation  RSVP included' },
   { id: 'kahani', name: 'Kahani — Ira & Samar', category: 'Wedding', description: 'A storybook invitation for Ira and Samar’s wedding in Kolkata.', color: 'rose', image: 'linear-gradient(145deg, #6d282d 0%, #ca927b 54%, #fbf7f0 100%)', stats: 'Storybook invitation  RSVP included' },
   { id: 'naman-aaradhya-wedding', name: 'Naman & Aaradhya — Ajmer Haveli', category: 'Wedding', description: 'A scroll-driven 3D invitation that takes guests through a pastel Rajasthani haveli in Ajmer.', color: 'rose', image: 'linear-gradient(145deg, #4d0c2c 0%, #c16065 54%, #efc3bd 100%)', stats: '3D haveli invitation  RSVP included' },
   { id: 'sheesh', name: 'Sheesh Mahal — Saanvi & Rudra', category: 'Wedding', description: 'A palace-inspired invitation for Saanvi and Rudra’s wedding celebrations in Jaipur.', color: 'green', image: 'linear-gradient(145deg, #0b2a24 0%, #577c67 54%, #dfc990 100%)', stats: 'Jaipur invitation  RSVP included' },
