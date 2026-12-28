@@ -54,7 +54,9 @@ function App() {
   return (
     <div className="app-shell">
       <header className="site-navbar">
-        <div className="brand"><div className="brand-mark">W</div><div><strong>Wedding</strong><span>website studio</span></div></div>
+        <a className="brand" href="/">
+          <img className="brand-logo" src="/shubhvivah-logo.png" alt="ShubhVivah" width="122" height="63" />
+        </a>
         <nav className="top-nav">
           {['Templates'].map((item) => <button className={`top-nav-item ${active === item ? 'active' : ''}`} onClick={() => setActive(item)} key={item}>{item}</button>)}
         </nav>
@@ -82,14 +84,18 @@ function App() {
                       loading={index < 3 ? 'eager' : 'lazy'}
                       decoding="async"
                     />
-                    <span className="preview-label"><Icon name="external" /> Preview</span>
                   </a>
                   <div className="card-body">
                     <div><h3>{template.name}</h3><span className="category-pill">{template.category}</span></div>
                     <p>{template.description}</p>
                     <div className="card-footer">
                       <div className="card-details"><strong className="template-price">{template.price == null ? templatePrice : new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 }).format(template.price)}</strong><span>{template.stats}</span></div>
-                      <button className="use-button" onClick={() => openForm(template)}>Use template <Icon name="arrow" /></button>
+                      <div className="card-actions">
+                        <a className="preview-button" href={previewUrl} target="_blank" rel="noopener noreferrer" aria-label={`Live Demo for ${template.name} (opens in a new tab)`}>
+                          Live Demo <Icon name="external" />
+                        </a>
+                        <button className="use-button" onClick={() => openForm(template)}>Use template <Icon name="arrow" /></button>
+                      </div>
                     </div>
                   </div>
                 </article>
@@ -100,6 +106,19 @@ function App() {
           <div className="load-more"><span>Showing {filtered.length} of {visibleTemplates.length} templates</span><button>Load more <Icon name="plus" /></button></div>
         </section> : active === 'Bandwidth calculator' ? <Calculator calc={calc} updateCalc={updateCalc} totalKb={totalKb} visitorKb={visitorKb} monthlyGb={monthlyGb} usedPercent={usedPercent} /> : <Monitor active={active} />}
       </main>
+
+      <footer className="site-footer">
+        <div className="site-footer-inner">
+          <a className="site-footer-brand" href="/">
+            <img className="brand-logo" src="/shubhvivah-logo.png" alt="ShubhVivah" width="122" height="63" />
+          </a>
+          <nav className="site-footer-nav" aria-label="Footer">
+            <a href="/#wedding-templates">Templates</a>
+            <a href="/my-orders">My Orders</a>
+          </nav>
+          <small>© {new Date().getFullYear()} ShubhVivah</small>
+        </div>
+      </footer>
 
       {selected && <OrderForm key={selected.id} template={selected} onClose={() => setSelected(null)} />}
       <Analytics />

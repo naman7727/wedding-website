@@ -139,7 +139,7 @@ export default function MyOrders() {
   return (
     <main className="orders-page">
       <header className="orders-header">
-        <div><a href="/">← Wedding Website Studio</a><h1>My orders</h1></div>
+        <div><a href="/">← ShubhVivah</a><h1>My orders</h1></div>
         <CustomerAccount />
       </header>
       {signedOut && <p>Sign in to see your orders and downloads.</p>}

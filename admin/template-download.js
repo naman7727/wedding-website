@@ -98,7 +98,7 @@ export async function downloadTemplate(template, catalog, edits, updateStatus) {
     currency: 'INR',
     stats: catalog.stats || template.stats,
     visible: !catalog.hidden,
-    screenshot: await includeImage(catalog.screenshot || '/template-screenshots/' + template.id + '.webp', 'the catalog screenshot'),
+    screenshot: await includeImage(catalog.screenshot || template.screenshot || '/template-screenshots/' + template.id + '.webp', 'the catalog screenshot'),
   }
 
   const html = strFromU8(files['index.html'])

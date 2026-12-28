@@ -1,6 +1,8 @@
 export const templatePrice = '₹2,999'
 
 export const templates = [
+  { id: 'marigold-lake-wedding', name: 'Marigold Lake Wedding — Aaradhya & Naman', category: 'Wedding', description: 'A marigold-themed invitation for four days of lakeside wedding celebrations in Ajmer.', color: 'gold', image: 'linear-gradient(145deg, #9b451b 0%, #efa836 54%, #fff3cf 100%)', stats: 'Lakeside invitation  RSVP included' },
+  { id: 'palace', name: 'The Palace Wedding — Aaradhya & Naman', category: 'Wedding', description: 'An interactive invitation that guides guests through a Rajasthani palace to discover the celebrations and RSVP.', color: 'rose', image: 'linear-gradient(145deg, #621e32 0%, #c58862 54%, #f7e5c6 100%)', stats: 'Palace invitation  RSVP included', screenshot: '/template-screenshots/palace.png' },
   { id: 'popup', name: 'Pop-up Shaadi Book — Aaradhya & Naman', category: 'Wedding', description: 'A 3D paper pop-up invitation with turnable pages, Rajasthani scenes, and RSVP.', color: 'gold', image: 'linear-gradient(145deg, #bd416a 0%, #e8a013 54%, #fff0c5 100%)', stats: '3D pop-up book  RSVP included' },
   { id: 'wedding', name: 'Aaradhya Weds Naman — Lake Pavilion', category: 'Wedding', description: 'A cinematic wedding invitation with a wax-sealed envelope, an Ajmer lakeside setting, celebrations, and RSVP.', color: 'rose', image: 'linear-gradient(145deg, #651d32 0%, #a68150 54%, #f7ecd5 100%)', stats: 'Cinematic invitation  RSVP included' },
   { id: 'kahani', name: 'Kahani — Ira & Samar', category: 'Wedding', description: 'A storybook invitation for Ira and Samar’s wedding in Kolkata.', color: 'rose', image: 'linear-gradient(145deg, #6d282d 0%, #ca927b 54%, #fbf7f0 100%)', stats: 'Storybook invitation  RSVP included' },

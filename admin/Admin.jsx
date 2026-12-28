@@ -276,7 +276,7 @@ function TemplateEditor({ template, token, onDraftChange, orderId, onBack }) {
           <label>Description<textarea value={catalog.description ?? template.description} maxLength={500} onChange={(event) => update('description', event.target.value)} /></label>
           <label>Price (₹)<input type="number" min="0" max="10000000" step="1" value={catalog.price ?? ''} placeholder="2999" onChange={(event) => update('price', event.target.value)} /></label>
           <label>Card details<input value={catalog.stats ?? template.stats} maxLength={120} onChange={(event) => update('stats', event.target.value)} /></label>
-          <label>Screenshot URL<input value={catalog.screenshot ?? ''} placeholder={'/template-screenshots/' + template.id + '.webp'} maxLength={2048} onChange={(event) => update('screenshot', event.target.value)} /></label>
+          <label>Screenshot URL<input value={catalog.screenshot ?? ''} placeholder={template.screenshot || '/template-screenshots/' + template.id + '.webp'} maxLength={2048} onChange={(event) => update('screenshot', event.target.value)} /></label>
           <label className="admin-checkbox"><input type="checkbox" checked={!catalog.hidden} onChange={(event) => update('hidden', !event.target.checked)} /> Show in catalog</label>
         </fieldset>
         </>}
@@ -440,7 +440,7 @@ export default function Admin() {
   return (
     <main className="studio-admin">
       <header className="admin-header">
-        <div><a href="/">← Wedding Website Studio</a><h1>Template admin</h1></div>
+        <div><a href="/">← ShubhVivah</a><h1>Template admin</h1></div>
         {token && <button type="button" onClick={() => { if (leaveEditor()) { setDraftAtRisk(false); setToken('') } }}>Sign out</button>}
       </header>
       {token ? (
